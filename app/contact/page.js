@@ -540,9 +540,6 @@ export default function ContactPage() {
                   <MapPin className="h-4 w-4 text-[#D71920]" />
                   <span>Chennai Office Location</span>
                 </div>
-                <span className="text-[10px] uppercase font-bold text-neutral-500 bg-neutral-100 px-2 py-0.5 rounded-full border border-neutral-200">
-                  GPS Active
-                </span>
               </div>
 
               <div className="rounded-2xl overflow-hidden border border-neutral-200 aspect-[16/10] bg-neutral-100 relative">
@@ -580,9 +577,6 @@ export default function ContactPage() {
                     <Building2 className="h-4 w-4 text-purple-600" />
                     <span>{secondaryAddressTitle || 'Branch Office'}</span>
                   </div>
-                  <span className="text-[10px] uppercase font-bold text-purple-700 bg-purple-50 px-2.5 py-0.5 rounded-full border border-purple-200">
-                    Regional Office
-                  </span>
                 </div>
 
                 <div className="rounded-2xl overflow-hidden border border-neutral-200 aspect-[16/10] bg-neutral-100 relative">
