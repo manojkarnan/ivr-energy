@@ -52,7 +52,7 @@ export default function Footer({ content }) {
     companyNAP.address.multiline
   const secondaryAddressTitle = content?.contact?.secondaryAddressTitle || 'Hosur Regional Office'
   const secondaryAddress = content?.contact?.secondaryAddress || 'Lig 226, Phase-X,\nRayakottai Road,\nHudco, Hosur,\nKrishnagiri - 635109.'
-  const secondaryAddressPhone = content?.contact?.secondaryAddressPhone || '98408 66269'
+  const secondaryAddressPhone = ''
 
   return (
     <footer className="py-10 px-4 sm:px-6 lg:px-8 bg-black font-sans">

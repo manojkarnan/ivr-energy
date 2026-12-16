@@ -74,7 +74,6 @@ export default function ContactPage() {
     companyNAP.address.multiline
   const secondaryAddressTitle = contactData.secondaryAddressTitle || 'Hosur Regional Office'
   const secondaryAddress = contactData.secondaryAddress || 'Lig 226, Phase-X,\nRayakottai Road,\nHudco, Hosur,\nKrishnagiri - 635109.'
-  const secondaryAddressPhone = contactData.secondaryAddressPhone || '98408 66269'
   const gst = contactData.gstNumber || companyNAP.gstNumber
   const instagramUrl = contactData.instagram || 'https://www.instagram.com/ivrenergy/'
   const linkedinUrl = contactData.linkedin || 'https://www.linkedin.com/company/ivr-energy'
@@ -585,15 +584,6 @@ export default function ContactPage() {
                     Regional Office
                   </span>
                 </div>
-
-                {secondaryAddressPhone && (
-                  <div className="flex items-center gap-2 text-xs">
-                    <span className="text-neutral-500 font-medium">Branch Phone:</span>
-                    <a href={`tel:${secondaryAddressPhone.replace(/\D/g, '')}`} className="font-mono font-bold text-neutral-900 hover:text-[#D71920] transition-colors">
-                      {secondaryAddressPhone}
-                    </a>
-                  </div>
-                )}
 
                 <div className="rounded-2xl overflow-hidden border border-neutral-200 aspect-[16/10] bg-neutral-100 relative">
                   <iframe
