@@ -117,14 +117,20 @@ export default function Footer({ content }) {
           <div className="flex flex-col">
             <div className="min-h-[140px]">
               <h3 className="text-base font-bold text-white tracking-wide mb-2">Sales & Support</h3>
-              <a href={`mailto:${email}`} className="text-sm text-neutral-300 hover:text-white transition-colors block break-all">
-                {email}
-              </a>
-              {secondaryEmail && (
-                <a href={`mailto:${secondaryEmail}`} className="text-sm text-neutral-300 hover:text-white transition-colors block break-all mt-1">
-                  {secondaryEmail}
-                </a>
-              )}
+              <ul className="list-none p-0 m-0 space-y-1">
+                <li>
+                  <a href={`mailto:${email}`} className="text-sm text-neutral-300 hover:text-white transition-colors block break-all">
+                    {email}
+                  </a>
+                </li>{' '}
+                {secondaryEmail && (
+                  <li>
+                    <a href={`mailto:${secondaryEmail}`} className="text-sm text-neutral-300 hover:text-white transition-colors block break-all">
+                      {secondaryEmail}
+                    </a>
+                  </li>
+                )}
+              </ul>
               <a href={`tel:+${phoneRaw}`} className="text-sm text-white font-semibold hover:underline block mt-1.5">
                 {phoneDisplay}
               </a>

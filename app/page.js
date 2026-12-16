@@ -2300,16 +2300,20 @@ function Contact({ content }) {
                 </div>
                 <div>
                   <div className="text-[10px] uppercase font-bold tracking-widest text-neutral-400" >EMAIL</div>
-                  <div className="mt-1 flex flex-col gap-0.5" >
-                    <a href={`mailto:${email}`} className="text-sm font-normal text-neutral-700 hover:text-[#D71920] transition-colors break-all" >
-                      {email}
-                    </a>
-                    {secondaryEmail && (
-                      <a href={`mailto:${secondaryEmail}`} className="text-sm font-normal text-neutral-700 hover:text-[#D71920] transition-colors break-all" >
-                        {secondaryEmail}
+                  <ul className="mt-1 flex flex-col gap-1 list-none p-0 m-0">
+                    <li>
+                      <a href={`mailto:${email}`} className="text-sm font-normal text-neutral-700 hover:text-[#D71920] transition-colors break-all">
+                        {email}
                       </a>
+                    </li>{' '}
+                    {secondaryEmail && (
+                      <li>
+                        <a href={`mailto:${secondaryEmail}`} className="text-sm font-normal text-neutral-700 hover:text-[#D71920] transition-colors break-all">
+                          {secondaryEmail}
+                        </a>
+                      </li>
                     )}
-                  </div>
+                  </ul>
                 </div>
               </div>
             </div>
