@@ -3452,7 +3452,7 @@ const DEFAULT_PRIVACY_HTML = `<section>
   </p>
   <div class="bg-neutral-50 p-5 rounded-2xl border border-neutral-200 text-sm space-y-1.5">
     <p><strong>IVR Energy (OPC) Private Limited</strong></p>
-    <p>3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600122</p>
+    <p>3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600128</p>
     <p>Email: info@ivrenergy.com | ivrenergysolutions@gmail.com | Phone: +91 90477 77936</p>
   </div>
 </section>`

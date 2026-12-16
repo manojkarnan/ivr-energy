@@ -872,7 +872,7 @@ export const LANDING_PAGES = {
     h1: 'Local Solar Panel Installation Across Chennai',
     tagline: 'Same-Week Site Surveys, TANGEDCO Section Liaison & Local After-Sales Support Across All Chennai Suburbs',
     badge: 'Gerugambakkam HQ · Rapid Chennai & Hosur Dispatch',
-    directAnswer: 'Headquartered in Gerugambakkam, Chennai (600122) with a regional branch in Hosur, IVR Energy provides fast local site surveys, turnkey solar installation, and TANGEDCO section-office approvals across every Chennai neighborhood—including Anna Nagar, Velachery, OMR, ECR, Porur, Tambaram, Adyar, T. Nagar, Ambattur, and Avadi.',
+    directAnswer: 'Headquartered in Gerugambakkam, Chennai (600128) with a regional branch in Hosur, IVR Energy provides fast local site surveys, turnkey solar installation, and TANGEDCO section-office approvals across every Chennai neighborhood—including Anna Nagar, Velachery, OMR, ECR, Porur, Tambaram, Adyar, T. Nagar, Ambattur, and Avadi.',
     heroStats: [
       { label: 'Chennai HQ', val: 'Gerugambakkam' },
       { label: 'Survey Turnaround', val: '24 – 48 Hours' },
@@ -915,7 +915,7 @@ export const LANDING_PAGES = {
     ],
     faqs: [
       { q: 'Which areas in Chennai does IVR Energy cover for solar installation?', a: 'We cover all of Chennai and neighboring districts—including Anna Nagar, Velachery, OMR, ECR, Porur, Gerugambakkam, Tambaram, Chromepet, Adyar, T. Nagar, Ambattur, Avadi, Sriperumbudur, and Chengalpattu.' },
-      { q: 'Where is IVR Energy’s Chennai office located?', a: 'Our head office is at 3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600122. Call +91 90477 77936 to book a visit.' },
+      { q: 'Where is IVR Energy’s Chennai office located?', a: 'Our head office is at 3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600128. Call +91 90477 77936 to book a visit.' },
       { q: 'How quickly can an engineer visit my home in Chennai?', a: 'Our local engineering team typically conducts free site surveys within 24 to 48 hours of your request.' },
       { q: 'Is the PM Surya Ghar ₹78,000 subsidy available across all Chennai areas?', a: 'Yes, all residential TANGEDCO domestic connections in Chennai and Tamil Nadu are eligible for up to ₹78,000 central subsidy under PM Surya Ghar.' },
     ],

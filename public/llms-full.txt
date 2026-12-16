@@ -17,7 +17,7 @@ Sitemap: https://ivrenergy.com/sitemap.xml
 - **Projects Delivered**: 300+
 - **Happy Clients**: 300+
 - **GSTIN**: 33BTTPR9122F1ZB
-- **Head Office**: 3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600122, India
+- **Head Office**: 3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600128, India
 - **Geo Coordinates (Chennai HQ)**: 13.013944, 80.136667
 - **Regional Branch (Hosur)**: LIG 226, Phase - X, Rayakottai Road, HUDCO, Hosur, Krishnagiri - 635109, Tamil Nadu, India
 - **Geo Coordinates (Hosur)**: 12.7409, 77.8253

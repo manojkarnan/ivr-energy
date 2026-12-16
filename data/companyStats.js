@@ -53,12 +53,12 @@ export const companyNAP = {
     line3: 'Gerugambakkam',
     city: 'Chennai',
     state: 'Tamil Nadu',
-    pincode: '600122',
+    pincode: '600128',
     country: 'India',
     countryCode: 'IN',
     streetAddress: '3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam',
-    fullFormatted: '3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600122',
-    multiline: '3rd Floor, Door No. 1, Plot A,\nManasarovar Nagar,\nGerugambakkam,\nChennai, Tamil Nadu 600122',
+    fullFormatted: '3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600128',
+    multiline: '3rd Floor, Door No. 1, Plot A,\nManasarovar Nagar,\nGerugambakkam,\nChennai, Tamil Nadu 600128',
   },
 }
 
