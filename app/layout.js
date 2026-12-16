@@ -204,7 +204,7 @@ const geoAndEntityJsonLd = {
         {
           '@type': 'LocalBusiness',
           name: 'IVR Energy — Hosur Regional Office',
-          telephone: '+91 90477 77935',
+          telephone: '+91 95146 05690',
           address: {
             '@type': 'PostalAddress',
             streetAddress: 'LIG 226, Phase - X, Rayakottai Road, HUDCO',

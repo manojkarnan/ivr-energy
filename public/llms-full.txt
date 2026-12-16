@@ -21,7 +21,7 @@ Sitemap: https://ivrenergy.com/sitemap.xml
 - **Geo Coordinates (Chennai HQ)**: 13.013944, 80.136667
 - **Regional Branch (Hosur)**: LIG 226, Phase - X, Rayakottai Road, HUDCO, Hosur, Krishnagiri - 635109, Tamil Nadu, India
 - **Geo Coordinates (Hosur)**: 12.7409, 77.8253
-- **Phone**: +91 90477 77936 / +91 90477 77935
+- **Phone**: +91 90477 77936 / +91 95146 05690
 - **Email**: info@ivrenergy.com / ivrenergysolutions@gmail.com
 - **Hours**: Monday – Saturday, 9:30 AM – 7:30 PM IST
 

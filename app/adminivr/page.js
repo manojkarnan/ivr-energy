@@ -3226,8 +3226,8 @@ function ContactInfoEditor({ content, save }) {
         <div className="grid md:grid-cols-2 gap-4">
         <FieldRow label="Primary Display phone number" hint="Shown to visitors (e.g. +91 90477 77936)"><Input value={f.phone} onChange={e => setF({ ...f, phone: e.target.value, phoneRaw: e.target.value.replace(/\D/g, '') || f.phoneRaw })} className="h-11 rounded-xl" /></FieldRow>
         <FieldRow label="Primary Phone (raw digits)" hint="For tel: & WhatsApp links, e.g. 919047777936"><Input value={f.phoneRaw} onChange={e => setF({ ...f, phoneRaw: e.target.value.replace(/\D/g, '') })} className="h-11 rounded-xl" /></FieldRow>
-        <FieldRow label="Secondary Display phone number" hint="Second hotline on Contact page (e.g. +91 90477 77935)"><Input value={f.secondaryPhone} onChange={e => setF({ ...f, secondaryPhone: e.target.value, secondaryPhoneRaw: e.target.value.replace(/\D/g, '') || f.secondaryPhoneRaw })} className="h-11 rounded-xl" /></FieldRow>
-        <FieldRow label="Secondary Phone (raw digits)" hint="For tel: link, e.g. 919047777935"><Input value={f.secondaryPhoneRaw} onChange={e => setF({ ...f, secondaryPhoneRaw: e.target.value.replace(/\D/g, '') })} className="h-11 rounded-xl" /></FieldRow>
+        <FieldRow label="Secondary Display phone number" hint="Second hotline on Contact page (e.g. +91 95146 05690)"><Input value={f.secondaryPhone} onChange={e => setF({ ...f, secondaryPhone: e.target.value, secondaryPhoneRaw: e.target.value.replace(/\D/g, '') || f.secondaryPhoneRaw })} className="h-11 rounded-xl" /></FieldRow>
+        <FieldRow label="Secondary Phone (raw digits)" hint="For tel: link, e.g. 919514605690"><Input value={f.secondaryPhoneRaw} onChange={e => setF({ ...f, secondaryPhoneRaw: e.target.value.replace(/\D/g, '') })} className="h-11 rounded-xl" /></FieldRow>
         <FieldRow label="Primary Email Address" hint="e.g. ivrengysolutions@gmail.com"><Input value={f.email} onChange={e => setF({ ...f, email: e.target.value })} placeholder="ivrenergysolutions@gmail.com" className="h-11 rounded-xl" /></FieldRow>
         <FieldRow label="Secondary Email Address" hint="e.g. info@ivrenergy.com"><Input value={f.secondaryEmail} onChange={e => setF({ ...f, secondaryEmail: e.target.value })} placeholder="info@ivrenergy.com" className="h-11 rounded-xl" /></FieldRow>
         <FieldRow label="WhatsApp number (raw digits)" hint="For wa.me/ links"><Input value={f.whatsapp} onChange={e => setF({ ...f, whatsapp: e.target.value.replace(/\D/g, '') })} className="h-11 rounded-xl" /></FieldRow>
@@ -3258,7 +3258,7 @@ function ContactInfoEditor({ content, save }) {
           </div>
           <div className="grid md:grid-cols-2 gap-4">
             <FieldRow label="Branch Office Title" hint="e.g. Coimbatore Regional Office"><Input value={f.secondaryAddressTitle} onChange={e => setF({ ...f, secondaryAddressTitle: e.target.value })} placeholder="e.g. Coimbatore Regional Office" className="h-11 rounded-xl" /></FieldRow>
-            <FieldRow label="Branch Phone Number" hint="e.g. +91 90477 77935"><Input value={f.secondaryAddressPhone} onChange={e => setF({ ...f, secondaryAddressPhone: e.target.value })} placeholder="e.g. +91 90477 77935" className="h-11 rounded-xl" /></FieldRow>
+            <FieldRow label="Branch Phone Number" hint="e.g. +91 95146 05690"><Input value={f.secondaryAddressPhone} onChange={e => setF({ ...f, secondaryAddressPhone: e.target.value })} placeholder="e.g. +91 95146 05690" className="h-11 rounded-xl" /></FieldRow>
             <div className="md:col-span-2">
               <FieldRow label="Branch Office Full Address" hint="Full street address & pincode"><Textarea value={f.secondaryAddress} onChange={e => setF({ ...f, secondaryAddress: e.target.value })} placeholder="Enter second branch office address (optional)..." rows={2} className="rounded-xl" /></FieldRow>
             </div>
