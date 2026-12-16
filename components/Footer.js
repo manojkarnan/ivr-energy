@@ -49,14 +49,18 @@ export default function Footer({ content }) {
   const facebook = content?.contact?.facebook || ''
   const youtube = content?.contact?.youtube || ''
   const gstNumber = content?.contact?.gstNumber || companyNAP.gstNumber
-  const address =
+  const rawAddress =
     content?.contact?.address ||
     companyNAP.address.multiline
+  const address = rawAddress.replace(
+    /Chennai,\s*Tamil Nadu\s*-?\s*600128\.?/i,
+    'Chennai, Tamil Nadu - 600128.'
+  )
   const secondaryAddressTitle = content?.contact?.secondaryAddressTitle || 'Hosur Regional Office'
-  const rawSecondaryAddress = content?.contact?.secondaryAddress || 'Lig 226, Phase-X,\nRayakottai Road,\nHudco, Hosur,\nKrishnagiri - 635109.'
+  const rawSecondaryAddress = content?.contact?.secondaryAddress || 'Lig 226, Phase-X,\nRayakottai Road,\nHudco, Hosur,\nKrishnagiri, Tamilnadu - 635109.'
   const secondaryAddress = rawSecondaryAddress
     .replace(/,\s*Rayakottai Road,?\s*/i, ',\nRayakottai Road,\n')
-    .replace(/,\s*Krishnagiri/i, ',\nKrishnagiri')
+    .replace(/,\s*Krishnagiri(?:\s*,\s*Tamil\s*nadu)?\s*-?\s*635109\.?/i, ',\nKrishnagiri, Tamilnadu - 635109.')
     .replace(/\n{2,}/g, '\n')
   const secondaryAddressPhone = ''
 
