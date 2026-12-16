@@ -215,8 +215,8 @@ const geoAndEntityJsonLd = {
           },
           geo: {
             '@type': 'GeoCoordinates',
-            latitude: 12.7409,
-            longitude: 77.8253,
+            latitude: 12.724930,
+            longitude: 77.829431,
           },
         },
       ],
