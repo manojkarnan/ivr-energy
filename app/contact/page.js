@@ -588,7 +588,7 @@ export default function ContactPage() {
                 <div className="rounded-2xl overflow-hidden border border-neutral-200 aspect-[16/10] bg-neutral-100 relative">
                   <iframe
                     title={`IVR Energy ${secondaryAddressTitle || 'Hosur Regional Office'}`}
-                    src={`https://maps.google.com/maps?q=${encodeURIComponent(secondaryAddress.replace(/\n/g, ', '))}&hl=en&z=16&output=embed`}
+                    src="https://maps.google.com/maps?q=12.7136,77.8413&hl=en&z=16&output=embed"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
