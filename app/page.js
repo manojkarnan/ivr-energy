@@ -138,7 +138,7 @@ const WHY_US = [
 
   { icon: Award, title: 'Tier-1 Panels Only', desc: 'Premium modules with 25-year performance warranty.' },
 
-  { icon: Users, title: 'Experienced EPC Team', desc: 'Solar-only specialists with 12+ years of field expertise.' },
+  { icon: Users, title: 'Experienced EPC Team', desc: 'Solar-only specialists with 13+ years of field expertise.' },
 
   { icon: TrendingUp, title: 'High ROI', desc: '3 - 4 year payback and 25+ years of free electricity.' },
 
@@ -920,7 +920,7 @@ const ABOUT_CARDS = [
 
     t: 'Experienced Team.',
 
-    d: 'Solar-only specialists with 12+ years of field engineering expertise.',
+    d: 'Solar-only specialists with 13+ years of field engineering expertise.',
 
     icon: Award
 
@@ -1102,7 +1102,7 @@ function About({ content }) {
 
               <h3 className="text-2xl font-bold text-neutral-900 tracking-tight" >
 
-                {content?.aboutExperienceVal || '12+ Years'}
+                {content?.aboutExperienceVal || '13+ Years'}
 
               </h3>
 

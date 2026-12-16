@@ -114,7 +114,7 @@ const geoAndEntityJsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': ['LocalBusiness', 'SolarEnergy', 'GeneralContractor'],
+      '@type': ['LocalBusiness', 'HomeAndConstructionBusiness', 'GeneralContractor'],
       '@id': `${siteUrl}/#organization`,
       name: 'IVR Energy',
       legalName: 'IVR Energy (OPC) Private Limited',
@@ -125,6 +125,22 @@ const geoAndEntityJsonLd = {
       description: 'Premier Solar EPC company based in Chennai providing turnkey solar power solutions across Residential, Commercial, and Industrial sectors in Tamil Nadu and India.',
       telephone: companyNAP.phone,
       email: companyNAP.primaryEmail,
+      contactPoint: [
+        {
+          '@type': 'ContactPoint',
+          telephone: companyNAP.phone,
+          contactType: 'sales',
+          areaServed: 'IN',
+          availableLanguage: ['English', 'Tamil'],
+        },
+        {
+          '@type': 'ContactPoint',
+          telephone: companyNAP.secondaryPhone,
+          contactType: 'customer support',
+          areaServed: 'IN',
+          availableLanguage: ['English', 'Tamil'],
+        },
+      ],
       priceRange: '₹₹',
       foundingDate: '2014',
       taxID: companyNAP.gstNumber,
@@ -240,6 +256,8 @@ const geoAndEntityJsonLd = {
       '@id': `${siteUrl}/#website`,
       url: siteUrl,
       name: 'IVR Energy',
+      inLanguage: 'en-IN',
+      description: 'Premier Solar EPC & Turnkey Solar Solutions in Chennai & Tamil Nadu',
       publisher: {
         '@id': `${siteUrl}/#organization`,
       },
@@ -250,24 +268,11 @@ const geoAndEntityJsonLd = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${geist.variable} ${inter.variable} ${manrope.variable}`} suppressHydrationWarning>
-      <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
-        <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
-        <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
-        <link rel="icon" type="image/png" sizes="512x512" href="/icon.png" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-        <link rel="manifest" href="/site.webmanifest" />
-        <meta name="geo.region" content="IN-TN" />
-        <meta name="geo.placename" content="Chennai, Tamil Nadu, India" />
-        <meta name="geo.position" content="13.013944;80.136667" />
-        <meta name="ICBM" content="13.013944, 80.136667" />
+      <body className="font-sans antialiased bg-white text-neutral-900" suppressHydrationWarning>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(geoAndEntityJsonLd) }}
         />
-      </head>
-      <body className="font-sans antialiased bg-white text-neutral-900" suppressHydrationWarning>
         {children}
         <Toaster position="top-center" richColors />
       </body>

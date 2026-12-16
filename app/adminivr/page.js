@@ -1359,7 +1359,7 @@ function HeroTextEditor({ content, save }) {
     heroSubheadline: content.heroSubheadline || 'Engineering • Procurement • Construction • Solar Consultancy • Turnkey EPC Solutions across Residential, Commercial & Industrial sectors.',
     heroCtaPrimary: content.heroCtaPrimary || 'Get Free Consultation',
     heroCtaSecondary: content.heroCtaSecondary || 'View Projects',
-    aboutExperienceVal: content.aboutExperienceVal || '12+ Years',
+    aboutExperienceVal: content.aboutExperienceVal || '13+ Years',
     aboutExperienceLabel: content.aboutExperienceLabel || 'Solar Expertise',
   })
   return (
@@ -1378,7 +1378,7 @@ function HeroTextEditor({ content, save }) {
       <hr className="my-6 border-neutral-200"  />
       <div className="text-sm font-bold text-neutral-900 mb-2 border-b pb-2" >About Section Experience Badge</div>
       <div className="grid grid-cols-2 gap-4" >
-        <FieldRow label="Experience Value (e.g. 12+ Years)" ><Input value={f.aboutExperienceVal} onChange={e => setF({ ...f, aboutExperienceVal: e.target.value })} className="h-11 rounded-xl"  /></FieldRow>
+        <FieldRow label="Experience Value (e.g. 13+ Years)" ><Input value={f.aboutExperienceVal} onChange={e => setF({ ...f, aboutExperienceVal: e.target.value })} className="h-11 rounded-xl"  /></FieldRow>
         <FieldRow label="Experience Label (e.g. Solar Expertise)" ><Input value={f.aboutExperienceLabel} onChange={e => setF({ ...f, aboutExperienceLabel: e.target.value })} className="h-11 rounded-xl"  /></FieldRow>
       </div>
 
@@ -1536,7 +1536,7 @@ function AboutSectionEditor({ content, save }) {
     
     // Mission & Narrative
     aboutMissionHeading: content.aboutMissionHeading || 'Our Mission & Purpose',
-    aboutMissionP1: content.aboutMissionP1 || 'At <strong class="font-semibold text-neutral-900">IVR Energy</strong>, we believe the transition to clean solar energy should be transparent, high-yielding, and built to last. With over 12+ years of dedicated solar EPC experience across Tamil Nadu, we treat every installation as a multi-decade critical infrastructure asset.',
+    aboutMissionP1: content.aboutMissionP1 || 'At <strong class="font-semibold text-neutral-900">IVR Energy</strong>, we believe the transition to clean solar energy should be transparent, high-yielding, and built to last. With over 13+ years of dedicated solar EPC experience across Tamil Nadu, we treat every installation as a multi-decade critical infrastructure asset.',
     aboutMissionP2: content.aboutMissionP2 || 'Our engineering methodology eliminates the guesswork from renewable power. By conducting precision 3D shadow simulations, utilizing Tier-1 TOPCon and Mono-PERC modules, and installing hot-dip galvanized structures tested for high-velocity winds, we guarantee maximum kilowatt-hour generation.',
     aboutMissionP3: content.aboutMissionP3 || 'From independent homes securing direct PM Surya Ghar DBT subsidies to multi-megawatt industrial captive power plants, we take complete turnkey ownership—managing DISCOM net-metering liaison, CEIG safety clearances, and lifetime cloud SCADA performance tracking.',
 
@@ -2719,7 +2719,7 @@ function WhyUsSectionEditor({ content, save }) {
   const seedWhyUs = [
     { icon: 'ShieldCheck', title: 'Government Approved', desc: 'Empanelled with nodal agencies & TANGEDCO for subsidy.' },
     { icon: 'Award', title: 'Tier-1 Panels Only', desc: 'Premium modules with 25-year performance warranty.' },
-    { icon: 'Users', title: 'Experienced EPC Team', desc: 'Solar-only specialists with 12+ years of field expertise.' },
+    { icon: 'Users', title: 'Experienced EPC Team', desc: 'Solar-only specialists with 13+ years of field expertise.' },
     { icon: 'TrendingUp', title: 'High ROI', desc: '3 - 4 year payback and 25+ years of free electricity.' },
     { icon: 'Handshake', title: 'End-to-End Execution', desc: 'From feasibility to O&M  — one accountable partner.' },
     { icon: 'Gauge', title: 'Performance Guarantee', desc: 'Monitored generation with SLA-backed uptime.' },
@@ -6336,9 +6336,9 @@ function LandingPagesManager({ token }) {
     directAnswer: '',
     heroStats: [
       { label: 'Installed Capacity', val: '15+ MW' },
-      { label: 'Delivered Projects', val: '250+' },
-      { label: 'Happy Clients', val: '180+' },
-      { label: 'Field Experience', val: '12+ Years' },
+      { label: 'Delivered Projects', val: '300+' },
+      { label: 'Happy Clients', val: '280+' },
+      { label: 'Field Experience', val: '13+ Years' },
     ],
     overviewTitle: 'Why Choose IVR Energy for Solar in Chennai',
     overviewText: 'Chennai enjoys over 300 sunny days each year. IVR Energy designs wind-load certified, corrosion-resistant solar mounting structures paired with high heat-tolerant N-Type TOPCon dual-glass panels.',

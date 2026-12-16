@@ -315,7 +315,7 @@ export const DEFAULT_FAQS = [
     details: `**Waterproofing Safety Measures:**
 • **Ballast Mounting (Zero Piercing):** Heavy pre-cast concrete footings rest securely on the terrace without penetrating the waterproof slab.
 • **Chemical Anchoring:** For elevated high-mast structures, anchor bolts are treated with multi-layer chemical epoxy grouting and bitumen waterproofing coatings.
-• **Weight Distribution:** A 3 kW system exerts only 12–15 kg/m² of static load, well below residential concrete slab design thresholds (250+ kg/m²).`,
+• **Weight Distribution:** A 3 kW system exerts only 12–15 kg/m² of static load, well below residential concrete slab design thresholds (300+ kg/m²).`,
     lastUpdated: '2026',
   },
   {
@@ -344,9 +344,9 @@ export const DEFAULT_FAQS = [
     id: 'why-choose-ivr-energy',
     category: 'Installation',
     q: 'Why should I choose IVR Energy for rooftop solar EPC in Chennai & Tamil Nadu?',
-    directAnswer: 'IVR Energy is a premier Tamil Nadu Solar EPC contractor with 12+ years of engineering experience, 15+ MW installed, 180+ happy clients, and 250+ delivered projects. We provide 100% turnkey execution—from high-clearance structural engineering and Tier-1 DCR modules to guaranteed PM Surya Ghar subsidy clearance and 5-year workmanship warranties.',
+    directAnswer: 'IVR Energy is a premier Tamil Nadu Solar EPC contractor with 13+ years of engineering experience, 15+ MW installed, 280+ happy clients, and 300+ delivered projects. We provide 100% turnkey execution—from high-clearance structural engineering and Tier-1 DCR modules to guaranteed PM Surya Ghar subsidy clearance and 5-year workmanship warranties.',
     details: `**The IVR Energy Advantage:**
-• **12+ Years Field Expertise:** Dedicated in-house team of certified solar electrical and structural engineers.
+• **13+ Years Field Expertise:** Dedicated in-house team of certified solar electrical and structural engineers.
 • **Tier-1 Hardware Exclusively:** TOPCon Bifacial glass-to-glass modules, smart WiFi inverters, and hot-dip galvanized mounting structures.
 • **End-to-End Government Approvals:** Complete handling of TANGEDCO Net Metering, CEIG safety inspections, and National Portal subsidies.
 • **Proactive After-Sales Care:** Fast response service centers in Chennai and Hosur.`,

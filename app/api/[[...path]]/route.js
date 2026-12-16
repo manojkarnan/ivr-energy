@@ -22,6 +22,24 @@ async function ensureLandingPagesSeeded(db) {
       updatedAt: new Date().toISOString(),
     }))
     await writeDb(db)
+    return
+  }
+
+  const existingSlugs = new Set(db.landingPages.map((lp) => lp.slug))
+  const missing = ALL_LANDING_PAGES_LIST.filter((lp) => !existingSlugs.has(lp.slug))
+  if (missing.length > 0) {
+    const now = new Date().toISOString()
+    const baseOrder = db.landingPages.length
+    db.landingPages = [
+      ...db.landingPages,
+      ...missing.map((lp, idx) => ({
+        ...lp,
+        order: baseOrder + idx,
+        createdAt: now,
+        updatedAt: now,
+      })),
+    ]
+    await writeDb(db)
   }
 }
 
@@ -482,9 +500,9 @@ export async function POST(request, { params }) {
         directAnswer: String(body.directAnswer || ''),
         heroStats: Array.isArray(body.heroStats) ? body.heroStats : [
           { label: 'Installed Capacity', val: '15+ MW' },
-          { label: 'Delivered Projects', val: '250+' },
-          { label: 'Happy Clients', val: '180+' },
-          { label: 'Field Experience', val: '12+ Years' }
+          { label: 'Delivered Projects', val: '300+' },
+          { label: 'Happy Clients', val: '280+' },
+          { label: 'Field Experience', val: '13+ Years' }
         ],
         overviewTitle: String(body.overviewTitle || 'Why Choose IVR Energy for Solar'),
         overviewText: String(body.overviewText || ''),

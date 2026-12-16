@@ -224,7 +224,9 @@ export default function SolutionsPage() {
       .then((r) => r.json())
       .then((j) => {
         if (Array.isArray(j.landingPages) && j.landingPages.length > 0) {
-          setLandingPages(j.landingPages)
+          const seen = new Set(j.landingPages.map((lp) => lp.slug))
+          const missing = ALL_LANDING_PAGES_LIST.filter((lp) => !seen.has(lp.slug))
+          setLandingPages([...j.landingPages, ...missing])
         }
       })
       .catch(() => {})

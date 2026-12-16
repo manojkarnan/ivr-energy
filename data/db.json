@@ -403,7 +403,7 @@
       {
         "icon": "Users",
         "title": "Experienced EPC Team",
-        "desc": "Solar-only specialists with 12+ years of field expertise."
+        "desc": "Solar-only specialists with 13+ years of field expertise."
       },
       {
         "icon": "TrendingUp",
@@ -1036,15 +1036,15 @@
         },
         {
           "label": "Delivered Projects",
-          "val": "250+"
+          "val": "300+"
         },
         {
           "label": "Happy Clients",
-          "val": "180+"
+          "val": "280+"
         },
         {
           "label": "Field Experience",
-          "val": "12+ Years"
+          "val": "13+ Years"
         }
       ],
       "overviewTitle": "Why Chennai Homeowners & Businesses Choose IVR Energy for Solar Installation",
@@ -2532,6 +2532,930 @@
       "order": 9,
       "createdAt": "2026-08-27T09:11:24.639Z",
       "updatedAt": "2026-08-27T09:11:24.639Z"
+    },
+    {
+      "slug": "best-solar-company-chennai",
+      "metaTitle": "Best Solar Company in Chennai | Top Rated Solar EPC – IVR Energy",
+      "metaDescription": "Looking for the best solar company in Chennai? IVR Energy brings 13+ years experience, 15+ MW installed, Tier-1 TOPCon panels, ₹78,000 subsidy & 25-year warranty.",
+      "h1": "Best Solar Company in Chennai",
+      "tagline": "Trusted by 280+ Homes, Institutions & Industries Across Chennai & Tamil Nadu for Turnkey Solar EPC",
+      "badge": "15+ MW Installed · 300+ Projects · 13+ Years Experience",
+      "directAnswer": "IVR Energy is one of the best solar companies in Chennai with over 13 years of field engineering experience, 15+ MW installed capacity, and 300+ commissioned rooftop and ground-mounted solar plants. We deliver Tier-1 N-Type TOPCon modules, wind-certified galvanized structures, complete TANGEDCO net metering, and PM Surya Ghar ₹78,000 subsidy processing.",
+      "heroStats": [
+        {
+          "label": "Installed Capacity",
+          "val": "15+ MW"
+        },
+        {
+          "label": "Delivered Projects",
+          "val": "300+"
+        },
+        {
+          "label": "Happy Clients",
+          "val": "280+"
+        },
+        {
+          "label": "Experience",
+          "val": "13+ Years"
+        }
+      ],
+      "overviewTitle": "What Makes IVR Energy the Best Solar Company in Chennai",
+      "overviewText": "Choosing the right solar company in Chennai determines your system’s energy yield and safety for the next 25 years. Unlike unverified aggregators who subcontract installations, IVR Energy executes every project with our in-house engineering, structural, and TANGEDCO liaison teams—ensuring leak-proof waterproofing, 160+ km/h cyclone wind resistance, and responsive after-sales O&M support across Chennai and Tamil Nadu.",
+      "systemSpecs": [
+        {
+          "label": "Solar Modules",
+          "val": "ALMM & DCR Certified Tier-1 N-Type TOPCon / Mono PERC (550Wp–580Wp)"
+        },
+        {
+          "label": "Grid-Tie Inverters",
+          "val": "Dual-MPPT Smart Inverters with Real-Time Mobile WiFi Telemetry"
+        },
+        {
+          "label": "Structural Engineering",
+          "val": "Hot-Dip Galvanized (HDG 80µm) Corrosion-Proof Steel for Coastal Chennai"
+        },
+        {
+          "label": "Electrical Safety",
+          "val": "Dual Chemical Earthing, Class-1 Lightning Arrestor & Type-II AC/DC SPDs"
+        },
+        {
+          "label": "Warranty Coverage",
+          "val": "25–30 Years Linear Power Warranty + 5 Years Comprehensive Workmanship"
+        },
+        {
+          "label": "Government Approvals",
+          "val": "PM Surya Ghar National Portal, TANGEDCO Net Metering & CEIG Safety"
+        }
+      ],
+      "pricingData": {
+        "capacity": "3 kW – 10 kW Residential · 10 kW – 1 MW+ Commercial & Industrial",
+        "priceRange": "₹1,80,000 – ₹6,50,000 (Residential/Small Commercial)",
+        "subsidyAvailable": "Up to ₹78,000 Direct DBT (Residential) · 40% Accelerated Depreciation (Commercial)",
+        "effectiveCost": "Starting ₹1,02,000 Net for 3 kW Residential",
+        "typicalPayback": "3.0 to 3.8 Years (Residential) · 2.8 to 3.3 Years (Commercial)"
+      },
+      "chennaiEngineeringHighlights": [
+        "**In-House EPC Execution:** Zero third-party subcontracting—dedicated Chennai structural, electrical, and DISCOM approval teams.",
+        "**Coastal Corrosion Protection:** Marine-grade stainless steel fasteners and 80µm hot-dip galvanized structures engineered for Chennai humidity.",
+        "**Proven Institutional Track Record:** Trusted by Muthukumaran Medical College (330 kW), Thyrocare (82 kW), and 280+ Chennai & Tamil Nadu clients."
+      ],
+      "processSteps": [
+        {
+          "step": "01",
+          "title": "Free Engineering Survey",
+          "desc": "On-site roof measurement, 3D shading simulation, and TANGEDCO bill audit."
+        },
+        {
+          "step": "02",
+          "title": "Custom Proposal & ROI",
+          "desc": "Transparent BOM with Tier-1 module/inverter brands, subsidy, and payback projection."
+        },
+        {
+          "step": "03",
+          "title": "1–3 Day Installation",
+          "desc": "Clean, non-invasive mounting, DC/AC cabling, earthing, and lightning protection."
+        },
+        {
+          "step": "04",
+          "title": "Net Metering & Subsidy",
+          "desc": "TANGEDCO bi-directional meter commissioning and PM Surya Ghar DBT tracking."
+        }
+      ],
+      "projectExamples": [
+        {
+          "title": "330 kW Institutional Solar",
+          "client": "Muthukumaran Medical College",
+          "loc": "Chennai",
+          "capacity": "330 kW"
+        },
+        {
+          "title": "82 kW Commercial Rooftop",
+          "client": "Thyrocare",
+          "loc": "Chennai / Regional",
+          "capacity": "82 kW"
+        },
+        {
+          "title": "40 kW Industrial Plant",
+          "client": "NU-TECH Parts",
+          "loc": "Gerugambakkam, Chennai",
+          "capacity": "40 kW"
+        },
+        {
+          "title": "5 kW Villa Solar System",
+          "client": "Independent Residence",
+          "loc": "Anna Nagar, Chennai",
+          "capacity": "5 kW"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which is the best solar company in Chennai for home and commercial rooftops?",
+          "a": "IVR Energy is a leading Chennai-based Solar EPC company with 13+ years of experience, 15+ MW installed capacity, and 300+ completed projects, offering end-to-end Tier-1 installation, TANGEDCO net metering, and PM Surya Ghar subsidy support."
+        },
+        {
+          "q": "Does IVR Energy use ALMM-approved solar panels for PM Surya Ghar subsidy?",
+          "a": "Yes. All residential subsidy installations use ALMM-approved and DCR (Domestic Content Requirement) Tier-1 solar modules required for the ₹78,000 PM Surya Ghar DBT subsidy."
+        },
+        {
+          "q": "Do you provide after-sales maintenance and warranty support in Chennai?",
+          "a": "Yes. Our Chennai and Hosur service teams provide remote telemetry monitoring, preventive maintenance, panel cleaning guidance, and OEM warranty coordination."
+        },
+        {
+          "q": "How do I book a free solar site survey in Chennai?",
+          "a": "Call +91 90477 77936 or submit your recent TANGEDCO electricity bill through our contact form for a same-day sizing estimate and free site inspection."
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Solar Panel Installation Chennai",
+          "href": "/solar-panel-installation-chennai"
+        },
+        {
+          "label": "Solar EPC Chennai",
+          "href": "/solar-epc-chennai"
+        },
+        {
+          "label": "Solar Panel Price Chennai",
+          "href": "/solar-panel-price-chennai"
+        },
+        {
+          "label": "PM Surya Ghar Chennai",
+          "href": "/pm-surya-ghar-chennai"
+        }
+      ],
+      "order": 10,
+      "createdAt": "2026-12-15T11:05:55.255Z",
+      "updatedAt": "2026-12-15T11:05:55.255Z"
+    },
+    {
+      "slug": "rooftop-solar-chennai",
+      "metaTitle": "Rooftop Solar in Chennai | Residential & Commercial Systems – IVR Energy",
+      "metaDescription": "Install high-yield rooftop solar in Chennai with IVR Energy. Elevated pergola & flush-mount systems, ₹78,000 PM Surya Ghar subsidy & TANGEDCO net metering.",
+      "h1": "Rooftop Solar in Chennai",
+      "tagline": "High-Yield On-Grid & Elevated Pergola Rooftop Solar Systems Built for Chennai Terraces",
+      "badge": "Elevated Terrace-Friendly Structures · TANGEDCO Approved",
+      "directAnswer": "Rooftop solar in Chennai converts idle RCC terraces and metal factory roofs into clean power plants generating 4 to 4.5 units per kW daily. IVR Energy offers both flush-mount and 8–10 ft elevated pergola rooftop solar structures so homeowners keep full terrace usability while claiming up to ₹78,000 PM Surya Ghar subsidy.",
+      "heroStats": [
+        {
+          "label": "Daily Generation",
+          "val": "4 – 4.5 Units/kW"
+        },
+        {
+          "label": "Roof Space Needed",
+          "val": "80 – 90 Sq.Ft/kW"
+        },
+        {
+          "label": "Bill Savings",
+          "val": "Up to 90%"
+        },
+        {
+          "label": "System Warranty",
+          "val": "25 Years"
+        }
+      ],
+      "overviewTitle": "Maximize Your Terrace with Engineered Rooftop Solar in Chennai",
+      "overviewText": "Chennai rooftops face intense UV exposure, monsoon gusts, and high ambient heat. Whether you have an open RCC residential terrace in Velachery, an apartment roof in Adyar, or an industrial shed in Ambattur, IVR Energy custom-designs flush-mounted or elevated walkable solar pergolas that keep your roof cool, waterproof, and fully usable.",
+      "systemSpecs": [
+        {
+          "label": "Residential Capacities",
+          "val": "3 kW, 4 kW, 5 kW, 8 kW & 10 kW On-Grid Rooftop Systems"
+        },
+        {
+          "label": "Commercial Capacities",
+          "val": "15 kW to 500 kW+ RCC & Tin-Shed Non-Penetrative Clamped Systems"
+        },
+        {
+          "label": "Structure Options",
+          "val": "Flush Mount (Low Profile) or Elevated Walkable Pergola (8–10 ft clearance)"
+        },
+        {
+          "label": "Waterproofing Safety",
+          "val": "Zero-leakage chemical anchoring with elastomeric PU/epoxy sealing"
+        },
+        {
+          "label": "Thermal Advantage",
+          "val": "Shades the terrace slab, lowering top-floor indoor temperatures by 3–4°C"
+        },
+        {
+          "label": "Net Metering",
+          "val": "Complete TANGEDCO bi-directional meter approval & synchronization"
+        }
+      ],
+      "pricingData": {
+        "capacity": "3 kW to 100 kW+ Rooftop Solar",
+        "priceRange": "₹1,80,000 (3 kW) to ₹45,00,000+ (100 kW)",
+        "subsidyAvailable": "Up to ₹78,000 DBT for Homes · 40% Accelerated Depreciation for Businesses",
+        "effectiveCost": "₹1,02,000 Net for 3 kW Residential Rooftop",
+        "typicalPayback": "3.0 to 3.6 Years"
+      },
+      "chennaiEngineeringHighlights": [
+        "**Usable Terrace Pergolas:** Elevated HDG steel structures allow walking, drying clothes, and rooftop gardening underneath the solar array.",
+        "**Tin-Shed Non-Penetrative Clamps:** Standing-seam & trapezoidal roof clamps for commercial/industrial sheds without drilling through roof sheets.",
+        "**High Summer Yield:** N-Type TOPCon bifacial panels capture reflected terrace light for higher afternoon generation."
+      ],
+      "processSteps": [
+        {
+          "step": "01",
+          "title": "Terrace & Shade Audit",
+          "desc": "Measure shadow-free roof area and check parapet/water-tank obstructions."
+        },
+        {
+          "step": "02",
+          "title": "3D Structural Design",
+          "desc": "Select flush-mount or elevated pergola layout engineered for 160+ km/h winds."
+        },
+        {
+          "step": "03",
+          "title": "Turnkey Installation",
+          "desc": "Install modules, string inverter, AC/DC DBs, and dual earthing in 1–3 days."
+        },
+        {
+          "step": "04",
+          "title": "Grid Sync & Monitoring",
+          "desc": "TANGEDCO net meter activation and smartphone generation tracking."
+        }
+      ],
+      "projectExamples": [
+        {
+          "title": "5 kW Elevated Pergola",
+          "client": "Villa Residence",
+          "loc": "ECR, Chennai",
+          "capacity": "5 kW"
+        },
+        {
+          "title": "3 kW Residential Rooftop",
+          "client": "Independent Home",
+          "loc": "Tambaram, Chennai",
+          "capacity": "3 kW"
+        },
+        {
+          "title": "150 kW Shed Rooftop",
+          "client": "Engineering Facility",
+          "loc": "Ambattur, Chennai",
+          "capacity": "150 kW"
+        },
+        {
+          "title": "82 kW Commercial Rooftop",
+          "client": "Thyrocare",
+          "loc": "Chennai",
+          "capacity": "82 kW"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much roof area is needed for rooftop solar in Chennai?",
+          "a": "Modern 550Wp–580Wp TOPCon panels require roughly 80 to 90 sq. ft. per kW. A 3 kW system needs ~240–270 sq. ft., and a 5 kW system needs ~400–450 sq. ft. of shadow-free terrace."
+        },
+        {
+          "q": "Can I still use my terrace after installing rooftop solar?",
+          "a": "Yes! With our elevated solar pergola structure (8 to 10 ft clearance), the entire terrace beneath the panels remains open, shaded, and usable."
+        },
+        {
+          "q": "Does rooftop solar work during Chennai power cuts?",
+          "a": "Standard on-grid rooftop systems shut down during grid outages for lineman safety (anti-islanding). If you need backup power during outages, we offer hybrid solar + lithium battery systems."
+        },
+        {
+          "q": "How much does a rooftop solar system save on TNEB bills?",
+          "a": "A 3 kW rooftop plant saves ₹2,500–₹3,500/month and a 5 kW plant saves ₹4,500–₹6,500/month under TANGEDCO domestic slabs."
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Residential Solar Chennai",
+          "href": "/residential-solar-chennai"
+        },
+        {
+          "label": "3 kW Solar System Chennai",
+          "href": "/3kw-solar-system-chennai"
+        },
+        {
+          "label": "5 kW Solar System Chennai",
+          "href": "/5kw-solar-system-chennai"
+        },
+        {
+          "label": "TANGEDCO Net Metering",
+          "href": "/solar-net-metering-tamil-nadu"
+        }
+      ],
+      "order": 11,
+      "createdAt": "2026-12-15T11:05:55.255Z",
+      "updatedAt": "2026-12-15T11:05:55.255Z"
+    },
+    {
+      "slug": "solar-epc-chennai",
+      "metaTitle": "Solar EPC Company in Chennai | Turnkey Engineering & Construction – IVR Energy",
+      "metaDescription": "Premier Solar EPC contractor in Chennai delivering end-to-end engineering, procurement & construction for commercial & MW-scale industrial solar plants.",
+      "h1": "Solar EPC Company in Chennai",
+      "tagline": "End-to-End Engineering, Procurement & Construction for Commercial & Industrial Solar Plants",
+      "badge": "15+ MW EPC Track Record · CEIG & TANGEDCO Certified",
+      "directAnswer": "IVR Energy is a full-service Solar EPC company in Chennai managing site feasibility, PVsyst yield modeling, Tier-1 procurement, civil/structural construction, CEIG electrical safety certification, and TANGEDCO HT/LT grid synchronization. We deliver 10 kW to multi-MW rooftop and ground-mounted solar power plants.",
+      "heroStats": [
+        {
+          "label": "EPC Capacity",
+          "val": "15+ MW"
+        },
+        {
+          "label": "Completed Plants",
+          "val": "300+"
+        },
+        {
+          "label": "Uptime SLA",
+          "val": "99%+"
+        },
+        {
+          "label": "Industrial Clients",
+          "val": "280+"
+        }
+      ],
+      "overviewTitle": "Turnkey Solar EPC Execution from Design to Grid Commissioning",
+      "overviewText": "Commercial enterprises, hospitals, colleges, and factories require bankable Solar EPC execution—not just equipment supply. IVR Energy handles structural load verification, single-line diagram (SLD) engineering, SCADA/telemetry integration, CEIG statutory approvals, and long-term O&M across Chennai, Sriperumbudur, Oragadam, Ambattur, and Hosur.",
+      "systemSpecs": [
+        {
+          "label": "Engineering & Design",
+          "val": "PVsyst Generation Simulation, 3D Shadow Study, SLD & Structural PE Sign-Off"
+        },
+        {
+          "label": "Procurement Standards",
+          "val": "Tier-1 N-Type TOPCon Bifacial Modules & Industrial String/Central Inverters"
+        },
+        {
+          "label": "Balance of System (BOS)",
+          "val": "CEIG-Compliant AC/DC Panels, Armored XLPE Cabling & LA/Earthing Grid"
+        },
+        {
+          "label": "Statutory Liaison",
+          "val": "TANGEDCO Net Metering / Gross Metering, HT Synchronization & CEIG Approval"
+        },
+        {
+          "label": "Financial Structuring",
+          "val": "CAPEX Turnkey EPC with 40% Accelerated Depreciation & 18% GST Input Credit"
+        },
+        {
+          "label": "Monitoring & O&M",
+          "val": "Cloud SCADA Dashboards, String-Level Fault Alerts & Preventive Maintenance"
+        }
+      ],
+      "pricingData": {
+        "capacity": "50 kW to 5 MW+ Turnkey Solar EPC",
+        "priceRange": "₹38,000 – ₹48,000 per kW (Scale Dependent, Excl. GST)",
+        "subsidyAvailable": "40% Accelerated Depreciation + 18% GST Input Tax Credit",
+        "effectiveCost": "Net IRR 28% – 36% for Commercial & Industrial Tariffs",
+        "typicalPayback": "2.5 to 3.4 Years"
+      },
+      "chennaiEngineeringHighlights": [
+        "**Single-Point EPC Accountability:** One partner for design, civil/structural work, electricals, CEIG inspection, and TANGEDCO commissioning.",
+        "**Industrial Corridor Coverage:** Rapid mobilization across Ambattur, Guindy, Sriperumbudur, Oragadam, Maraimalai Nagar, and Hosur.",
+        "**Bankable Performance:** Engineered for maximum Performance Ratio (PR > 80%) and 25+ year asset life."
+      ],
+      "processSteps": [
+        {
+          "step": "01",
+          "title": "Feasibility & PVsyst Study",
+          "desc": "Load profile analysis, roof/land survey, and bankable kWh yield report."
+        },
+        {
+          "step": "02",
+          "title": "Detailed Engineering",
+          "desc": "Structural GA drawings, electrical SLD, earthing layout, and CEIG submission."
+        },
+        {
+          "step": "03",
+          "title": "EPC Construction",
+          "desc": "Procurement of Tier-1 BOM, precision erection, cabling, and protection testing."
+        },
+        {
+          "step": "04",
+          "title": "CEIG & Grid Commissioning",
+          "desc": "Safety certification, TANGEDCO meter synchronization, and O&M handover."
+        }
+      ],
+      "projectExamples": [
+        {
+          "title": "330 kW Campus Solar EPC",
+          "client": "Muthukumaran Medical College",
+          "loc": "Chennai",
+          "capacity": "330 kW"
+        },
+        {
+          "title": "82 kW Diagnostics Lab EPC",
+          "client": "Thyrocare",
+          "loc": "Chennai",
+          "capacity": "82 kW"
+        },
+        {
+          "title": "40 kW Manufacturing EPC",
+          "client": "NU-TECH Parts",
+          "loc": "Gerugambakkam, Chennai",
+          "capacity": "40 kW"
+        },
+        {
+          "title": "200 kW Industrial Captive",
+          "client": "Precision Components Plant",
+          "loc": "Hosur / Tamil Nadu",
+          "capacity": "200 kW"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is included in a turnkey Solar EPC contract in Chennai?",
+          "a": "Turnkey Solar EPC covers site survey, engineering design, Tier-1 panels, inverters, mounting structures, cabling, earthing, lightning protection, installation, CEIG safety approval, TANGEDCO grid synchronization, and commissioning."
+        },
+        {
+          "q": "How long does it take to commission a 100 kW – 500 kW EPC plant?",
+          "a": "Engineering and procurement take 2–3 weeks, physical installation takes 15–25 days, and CEIG/TANGEDCO approvals take 3–5 weeks depending on LT or HT voltage level."
+        },
+        {
+          "q": "Do you handle CEIG inspection for commercial and industrial solar plants?",
+          "a": "Yes. For commercial and industrial installations requiring Chief Electrical Inspector to Government (CEIG) approval, IVR Energy prepares all drawings, test reports, and manages the inspection."
+        },
+        {
+          "q": "What tax benefits apply to commercial Solar EPC projects?",
+          "a": "Businesses can claim 40% Accelerated Depreciation (AD) in Year 1 under the Income Tax Act along with 18% GST input tax credit."
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "100 kW Solar Plant Cost",
+          "href": "/100kw-solar-plant-cost"
+        },
+        {
+          "label": "Industrial Solar Chennai",
+          "href": "/industrial-solar-chennai"
+        },
+        {
+          "label": "Commercial Solar Chennai",
+          "href": "/commercial-solar-chennai"
+        },
+        {
+          "label": "Solar Maintenance Chennai",
+          "href": "/solar-maintenance-chennai"
+        }
+      ],
+      "order": 12,
+      "createdAt": "2026-12-15T11:05:55.255Z",
+      "updatedAt": "2026-12-15T11:05:55.255Z"
+    },
+    {
+      "slug": "100kw-solar-plant-cost",
+      "metaTitle": "100 kW Solar Plant Cost in Chennai & Tamil Nadu | ROI & Specs – IVR Energy",
+      "metaDescription": "Calculate 100 kW solar plant cost in Chennai (₹38L–₹46L). Generates ~12,000–14,000 units/month, saves ₹1.1L–₹1.4L monthly with 40% Accelerated Depreciation.",
+      "h1": "100 kW Solar Plant Cost in Chennai & Tamil Nadu",
+      "tagline": "Complete Pricing, Generation, Roof Area & ROI Breakdown for 100 kW Commercial & Industrial Solar",
+      "badge": "Commercial & Industrial Benchmark · ~2.8 Year Payback",
+      "directAnswer": "A 100 kW on-grid solar power plant in Chennai typically costs between ₹38,00,000 and ₹46,00,000 (excluding GST), depending on roof type (RCC vs. tin shed) and elevated structure requirements. It requires ~8,500–10,000 sq. ft. of shadow-free roof area, generates 12,000–14,000 units/month, and saves ₹1,10,000 to ₹1,40,000 monthly on commercial/industrial EB bills.",
+      "heroStats": [
+        {
+          "label": "Turnkey Cost",
+          "val": "₹38L – ₹46L"
+        },
+        {
+          "label": "Monthly Generation",
+          "val": "12,000 – 14,000 kWh"
+        },
+        {
+          "label": "Monthly Savings",
+          "val": "₹1.1L – ₹1.4L"
+        },
+        {
+          "label": "Payback Period",
+          "val": "2.6 – 3.2 Years"
+        }
+      ],
+      "overviewTitle": "100 kW Solar Power Plant Financial & Technical Breakdown",
+      "overviewText": "For factories, hospitals, colleges, cold storages, and IT buildings in Chennai, a 100 kW rooftop solar plant is the sweet spot for LT/HT commercial tariff offset. Combining 40% Accelerated Depreciation (AD) tax savings and 18% GST input credit reduces effective net capital outlay by over 30%, delivering 25+ years of near-free daytime power.",
+      "systemSpecs": [
+        {
+          "label": "Solar Modules",
+          "val": "175–182 Nos. × 550Wp–580Wp Tier-1 N-Type TOPCon Bifacial / Mono PERC"
+        },
+        {
+          "label": "Inverter Configuration",
+          "val": "1 × 100 kW (or 2 × 50 kW) Industrial String Inverters with Dual/Multi MPPT"
+        },
+        {
+          "label": "Required Roof Area",
+          "val": "8,500 – 10,000 Sq. Ft. (RCC Flat Roof or Industrial Metal Shed)"
+        },
+        {
+          "label": "Annual Generation",
+          "val": "1,45,000 – 1,65,000 Units (kWh) per Year in Tamil Nadu"
+        },
+        {
+          "label": "Protection & Balance",
+          "val": "CEIG-Compliant ACDB/DCDB, 4+ Chemical Earthing Pits, ESE/Conventional LA"
+        },
+        {
+          "label": "Warranty & Life",
+          "val": "25–30 Years Panel Output Warranty · 5–10 Years Inverter Warranty"
+        }
+      ],
+      "pricingData": {
+        "capacity": "100 kW On-Grid Commercial / Industrial Plant",
+        "priceRange": "₹38,00,000 – ₹46,00,000 (Excl. GST, Site & Structure Dependent)",
+        "subsidyAvailable": "40% Accelerated Depreciation (Income Tax) + 18% GST Input Credit",
+        "effectiveCost": "Effective Net Outlay ~₹28L – ₹33L after Year-1 Tax & Depreciation Benefits",
+        "typicalPayback": "2.6 to 3.2 Years (25+ Years Total Asset Life)"
+      },
+      "chennaiEngineeringHighlights": [
+        "**Tin-Shed vs. RCC Pricing Transparency:** Metal shed installations using non-penetrative aluminum rail clamps sit at the lower end (₹38L–₹41L); elevated RCC structures sit at ₹42L–₹46L.",
+        "**CEIG & TANGEDCO Turnkey:** Full statutory drawings, earthing test reports, and bi-directional/net-feed metering handled in-house.",
+        "**Zero-Downtime Cutover:** Scheduled weekend/non-production LT/HT panel synchronization."
+      ],
+      "processSteps": [
+        {
+          "step": "01",
+          "title": "Load & Roof Assessment",
+          "desc": "Review 12-month TANGEDCO bills, transformer/sanctioned load, and roof structural drawings."
+        },
+        {
+          "step": "02",
+          "title": "PVsyst & Financial Model",
+          "desc": "Detailed BOM, monthly kWh projection, Accelerated Depreciation & IRR sheet."
+        },
+        {
+          "step": "03",
+          "title": "EPC Installation (2–3 Weeks)",
+          "desc": "Structure erection, module mounting, inverter wall, armored cabling & earthing."
+        },
+        {
+          "step": "04",
+          "title": "CEIG & Net Metering",
+          "desc": "Safety inspection clearance, TANGEDCO grid sync, and SCADA monitoring setup."
+        }
+      ],
+      "projectExamples": [
+        {
+          "title": "330 kW Institutional Plant",
+          "client": "Muthukumaran Medical College",
+          "loc": "Chennai",
+          "capacity": "330 kW"
+        },
+        {
+          "title": "82 kW Commercial Plant",
+          "client": "Thyrocare",
+          "loc": "Chennai",
+          "capacity": "82 kW"
+        },
+        {
+          "title": "40 kW Industrial Rooftop",
+          "client": "NU-TECH Parts",
+          "loc": "Gerugambakkam, Chennai",
+          "capacity": "40 kW"
+        },
+        {
+          "title": "100 kW Factory Rooftop",
+          "client": "Manufacturing Unit",
+          "loc": "Sriperumbudur / Chennai",
+          "capacity": "100 kW"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is the exact 100 kW solar plant cost in Chennai?",
+          "a": "A turnkey 100 kW solar plant costs ₹38 lakh to ₹46 lakh (excluding GST). Metal-shed installations are typically ₹38L–₹41L, while RCC rooftop installations with elevated structures range from ₹42L–₹46L."
+        },
+        {
+          "q": "How many units does a 100 kW solar plant generate per day in Chennai?",
+          "a": "In Chennai’s solar irradiance, a 100 kW plant generates an average of 400 to 460 units (kWh) per day, or roughly 12,000 to 14,000 units per month."
+        },
+        {
+          "q": "How much roof area is required for a 100 kW solar plant?",
+          "a": "You need approximately 8,500 to 10,000 sq. ft. of shadow-free RCC terrace or industrial metal shed area."
+        },
+        {
+          "q": "Can a 100 kW solar plant run on a 112 kVA or 150 kVA sanctioned load?",
+          "a": "Yes. Under TANGEDCO norms, your solar capacity can be installed up to your sanctioned demand/load (subject to transformer and feeder feasibility)."
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Commercial Solar Chennai",
+          "href": "/commercial-solar-chennai"
+        },
+        {
+          "label": "Industrial Solar Chennai",
+          "href": "/industrial-solar-chennai"
+        },
+        {
+          "label": "Solar EPC Chennai",
+          "href": "/solar-epc-chennai"
+        },
+        {
+          "label": "Solar Maintenance Chennai",
+          "href": "/solar-maintenance-chennai"
+        }
+      ],
+      "order": 13,
+      "createdAt": "2026-12-15T11:05:55.255Z",
+      "updatedAt": "2026-12-15T11:05:55.255Z"
+    },
+    {
+      "slug": "solar-company-near-me-chennai",
+      "metaTitle": "Solar Company Near Me in Chennai | Local Areas Served – IVR Energy",
+      "metaDescription": "Searching for a reliable solar company near you in Chennai? IVR Energy serves Anna Nagar, Velachery, OMR, ECR, Tambaram, Porur, Adyar & Ambattur with fast site visits.",
+      "h1": "Local Solar Panel Installation Across Chennai",
+      "tagline": "Same-Week Site Surveys, TANGEDCO Section Liaison & Local After-Sales Support Across All Chennai Suburbs",
+      "badge": "Gerugambakkam HQ · Rapid Chennai & Hosur Dispatch",
+      "directAnswer": "Headquartered in Gerugambakkam, Chennai (600122) with a regional branch in Hosur, IVR Energy provides fast local site surveys, turnkey solar installation, and TANGEDCO section-office approvals across every Chennai neighborhood—including Anna Nagar, Velachery, OMR, ECR, Porur, Tambaram, Adyar, T. Nagar, Ambattur, and Avadi.",
+      "heroStats": [
+        {
+          "label": "Chennai HQ",
+          "val": "Gerugambakkam"
+        },
+        {
+          "label": "Survey Turnaround",
+          "val": "24 – 48 Hours"
+        },
+        {
+          "label": "Local Projects",
+          "val": "300+"
+        },
+        {
+          "label": "Service SLA",
+          "val": "Same/Next Day"
+        }
+      ],
+      "overviewTitle": "Local Chennai Solar Engineering & TANGEDCO Section Expertise",
+      "overviewText": "Working with a local Chennai solar company matters: from coordinating physical inspections with your local TANGEDCO section office (CEDC North, Central, South-I & South-II) to reaching your rooftop within hours for maintenance. Our engineering teams operate daily across West, South, Central, and North Chennai, plus Sriperumbudur, Kanchipuram, Chengalpattu, and Hosur.",
+      "systemSpecs": [
+        {
+          "label": "South & OMR / ECR Belt",
+          "val": "Velachery, Adyar, Thiruvanmiyur, Sholinganallur, Medavakkam, Pallikaranai, Perungudi, ECR"
+        },
+        {
+          "label": "West Chennai & Suburbs",
+          "val": "Porur, Gerugambakkam, Valasaravakkam, Mogappair, Maduravoyal, Poonamallee, Kundrathur"
+        },
+        {
+          "label": "Central & North Chennai",
+          "val": "Anna Nagar, T. Nagar, Mylapore, Nungambakkam, Kilpauk, Ambattur, Avadi, Perambur"
+        },
+        {
+          "label": "GST Road & Industrial",
+          "val": "Tambaram, Chromepet, Pallavaram, Guduvanchery, Maraimalai Nagar, Sriperumbudur, Oragadam"
+        },
+        {
+          "label": "Regional Branch",
+          "val": "Hosur, Krishnagiri, Dharmapuri, Vellore, Coimbatore, Salem, Madurai & Trichy"
+        },
+        {
+          "label": "Local Support Advantage",
+          "val": "In-person site visits within 24–48 hours & direct TNEB office follow-ups"
+        }
+      ],
+      "pricingData": {
+        "capacity": "3 kW – 10 kW Homes · 10 kW – 500 kW+ Businesses",
+        "priceRange": "₹1,80,000 (3 kW) · ₹2,90,000 (5 kW) · Custom Commercial Quotes",
+        "subsidyAvailable": "₹78,000 PM Surya Ghar DBT for All Chennai Residential Pin Codes",
+        "effectiveCost": "Starting ₹1,02,000 Net for 3 kW System",
+        "typicalPayback": "3.0 to 3.8 Years"
+      },
+      "chennaiEngineeringHighlights": [
+        "**Local TANGEDCO Coordination:** Experienced with section offices across CEDC South, Central, North, and Chengalpattu circles.",
+        "**Coastal & Inland Engineering:** Tailored anti-corrosion hardware for ECR/Adyar/Thiruvanmiyur coastal homes and dust-shedding tilts for Ambattur/Porur.",
+        "**Transparent Local Visits:** Walk-in consultations welcome at our Gerugambakkam, Chennai HQ or Hosur regional office."
+      ],
+      "processSteps": [
+        {
+          "step": "01",
+          "title": "Call or Request Visit",
+          "desc": "Schedule a 24–48 hour local engineer visit anywhere in Chennai."
+        },
+        {
+          "step": "02",
+          "title": "On-Site Terrace Check",
+          "desc": "Exact shadow study, inverter location check, and TANGEDCO meter inspection."
+        },
+        {
+          "step": "03",
+          "title": "1–2 Day Installation",
+          "desc": "Local Chennai crew completes mounting, wiring, and earthing cleanly."
+        },
+        {
+          "step": "04",
+          "title": "Local Service & Warranty",
+          "desc": "Ongoing support from our Gerugambakkam service desk."
+        }
+      ],
+      "projectExamples": [
+        {
+          "title": "5 kW Villa Rooftop",
+          "client": "Independent Residence",
+          "loc": "Anna Nagar, Chennai",
+          "capacity": "5 kW"
+        },
+        {
+          "title": "40 kW Industrial Rooftop",
+          "client": "NU-TECH Parts",
+          "loc": "Gerugambakkam, Chennai",
+          "capacity": "40 kW"
+        },
+        {
+          "title": "3 kW Subsidy Home",
+          "client": "Residential Terrace",
+          "loc": "Velachery, Chennai",
+          "capacity": "3 kW"
+        },
+        {
+          "title": "10 kW Coastal Villa",
+          "client": "Independent Home",
+          "loc": "ECR, Chennai",
+          "capacity": "10 kW"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which areas in Chennai does IVR Energy cover for solar installation?",
+          "a": "We cover all of Chennai and neighboring districts—including Anna Nagar, Velachery, OMR, ECR, Porur, Gerugambakkam, Tambaram, Chromepet, Adyar, T. Nagar, Ambattur, Avadi, Sriperumbudur, and Chengalpattu."
+        },
+        {
+          "q": "Where is IVR Energy’s Chennai office located?",
+          "a": "Our head office is at 3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600122. Call +91 90477 77936 to book a visit."
+        },
+        {
+          "q": "How quickly can an engineer visit my home in Chennai?",
+          "a": "Our local engineering team typically conducts free site surveys within 24 to 48 hours of your request."
+        },
+        {
+          "q": "Is the PM Surya Ghar ₹78,000 subsidy available across all Chennai areas?",
+          "a": "Yes, all residential TANGEDCO domestic connections in Chennai and Tamil Nadu are eligible for up to ₹78,000 central subsidy under PM Surya Ghar."
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Best Solar Company Chennai",
+          "href": "/best-solar-company-chennai"
+        },
+        {
+          "label": "Solar Panel Installation Chennai",
+          "href": "/solar-panel-installation-chennai"
+        },
+        {
+          "label": "PM Surya Ghar Chennai",
+          "href": "/pm-surya-ghar-chennai"
+        },
+        {
+          "label": "Solar Maintenance Chennai",
+          "href": "/solar-maintenance-chennai"
+        }
+      ],
+      "order": 14,
+      "createdAt": "2026-12-15T11:05:55.255Z",
+      "updatedAt": "2026-12-15T11:05:55.255Z"
+    },
+    {
+      "slug": "solar-maintenance-chennai",
+      "metaTitle": "Solar Panel Maintenance & AMC Services in Chennai | O&M – IVR Energy",
+      "metaDescription": "Professional solar panel maintenance, cleaning, inverter repair & AMC services in Chennai. Restore lost kWh yield with IVR Energy Solar O&M specialists.",
+      "h1": "Solar Panel Maintenance & O&M Services in Chennai",
+      "tagline": "Preventive Maintenance, Inverter Diagnostics, Thermography & Annual Maintenance Contracts (AMC)",
+      "badge": "Residential, Commercial & Industrial Solar O&M · Chennai",
+      "directAnswer": "IVR Energy provides comprehensive solar panel maintenance and O&M services in Chennai—including deep module cleaning, inverter fault diagnostics, DC/AC junction box servicing, earthing resistance testing, and thermal hotspot inspections. Proper O&M recovers 10% to 25% of lost solar generation caused by coastal dust, bird droppings, and loose connections.",
+      "heroStats": [
+        {
+          "label": "Yield Recovery",
+          "val": "+10% to 25%"
+        },
+        {
+          "label": "Response Time",
+          "val": "24 – 48 Hours"
+        },
+        {
+          "label": "Inspection Points",
+          "val": "25+ Checks"
+        },
+        {
+          "label": "Plant Uptime",
+          "val": "99%+ Target"
+        }
+      ],
+      "overviewTitle": "Why Regular Solar Maintenance Matters in Chennai’s Coastal Climate",
+      "overviewText": "Chennai’s high humidity, salt-laden air, construction dust, and summer heat can degrade solar plant output by 15%–25% if neglected—and cause DC arc faults or inverter tripping. Whether your system was installed by IVR Energy or another vendor, our trained solar O&M engineers inspect strings, torque-check fasteners, test earthing, and restore peak generation.",
+      "systemSpecs": [
+        {
+          "label": "Module Care",
+          "val": "De-mineralized / soft-brush module washing, crack & delamination inspection"
+        },
+        {
+          "label": "Inverter & Telemetry",
+          "val": "Firmware checks, MPPT string voltage/current balancing & WiFi logger recovery"
+        },
+        {
+          "label": "Electrical Safety",
+          "val": "MC4 connector inspection, SPD status check, AC/DC isolator & torque tightening"
+        },
+        {
+          "label": "Earthing & LA Audit",
+          "val": "Earth pit resistance measurement (< 2 Ohms) & chemical recharging if needed"
+        },
+        {
+          "label": "Thermal & IV Testing",
+          "val": "Infrared thermography for hotspots & IV-curve diagnostics (Commercial/Industrial)"
+        },
+        {
+          "label": "AMC Plans",
+          "val": "Quarterly, Bi-Annual & Monthly O&M Contracts for 3 kW Homes to MW Plants"
+        }
+      ],
+      "pricingData": {
+        "capacity": "Residential (3–10 kW) · Commercial & Industrial (10 kW – 5 MW)",
+        "priceRange": "On-Demand Service Visits & Custom Annual Maintenance Contracts (AMC)",
+        "subsidyAvailable": "Includes OEM Inverter & Panel Warranty Claim Assistance",
+        "effectiveCost": "Prevents 15–25% annual kWh revenue loss",
+        "typicalPayback": "Immediate kWh Generation Recovery"
+      },
+      "chennaiEngineeringHighlights": [
+        "**Multi-Brand Support:** We service systems with all major Tier-1 solar panels and grid-tie inverters—even if installed by a different contractor.",
+        "**Safety-First Diagnostics:** Identifying corroded MC4 connectors, bird-damaged DC cables, and failed SPDs before they damage your inverter.",
+        "**Detailed Health Reports:** Every AMC visit includes before/after generation logs and a 25-point electrical health checklist."
+      ],
+      "processSteps": [
+        {
+          "step": "01",
+          "title": "Health & Fault Audit",
+          "desc": "Inspect inverter error codes, string voltages, earthing, and module soiling."
+        },
+        {
+          "step": "02",
+          "title": "Deep Cleaning & Torque",
+          "desc": "Safe morning/evening panel washing and structural/electrical tightening."
+        },
+        {
+          "step": "03",
+          "title": "Repair & Warranty Claim",
+          "desc": "Replace faulty MC4s/SPDs or coordinate OEM inverter/module warranty."
+        },
+        {
+          "step": "04",
+          "title": "Performance Report",
+          "desc": "Share kWh recovery metrics and preventive AMC schedule."
+        }
+      ],
+      "projectExamples": [
+        {
+          "title": "330 kW Campus O&M",
+          "client": "Muthukumaran Medical College",
+          "loc": "Chennai",
+          "capacity": "330 kW"
+        },
+        {
+          "title": "82 kW Commercial AMC",
+          "client": "Thyrocare",
+          "loc": "Chennai",
+          "capacity": "82 kW"
+        },
+        {
+          "title": "40 kW Industrial O&M",
+          "client": "NU-TECH Parts",
+          "loc": "Gerugambakkam, Chennai",
+          "capacity": "40 kW"
+        },
+        {
+          "title": "Residential AMC Fleet",
+          "client": "100+ Home Rooftops",
+          "loc": "Across Chennai",
+          "capacity": "3–10 kW"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How often should solar panels be cleaned and serviced in Chennai?",
+          "a": "In Chennai, solar panels should be washed every 2–4 weeks to remove dust and bird droppings, with a full electrical & inverter preventive maintenance check every 6 months (or quarterly for commercial/industrial plants)."
+        },
+        {
+          "q": "Do you service solar systems installed by other companies in Chennai?",
+          "a": "Yes! IVR Energy provides troubleshooting, inverter repair coordination, re-wiring, and Annual Maintenance Contracts (AMC) for existing residential and commercial solar plants regardless of who installed them."
+        },
+        {
+          "q": "Why is my solar inverter showing an error or generating fewer units?",
+          "a": "Common causes in Chennai include grid over-voltage tripping, loose MC4 DC connectors, blown SPDs, shading from new trees/buildings, or heavy panel soiling. Our engineers diagnose and fix these on-site."
+        },
+        {
+          "q": "What is included in a commercial Solar AMC in Chennai?",
+          "a": "Commercial AMCs include scheduled module cleaning, string-level current checks, AC/DC DB thermography, earthing resistance testing, inverter health checks, and monthly generation reports."
+        }
+      ],
+      "relatedLinks": [
+        {
+          "label": "Solar EPC Chennai",
+          "href": "/solar-epc-chennai"
+        },
+        {
+          "label": "100 kW Solar Plant Cost",
+          "href": "/100kw-solar-plant-cost"
+        },
+        {
+          "label": "Best Solar Company Chennai",
+          "href": "/best-solar-company-chennai"
+        },
+        {
+          "label": "Local Solar Near Me",
+          "href": "/solar-company-near-me-chennai"
+        }
+      ],
+      "order": 15,
+      "createdAt": "2026-12-15T11:05:55.255Z",
+      "updatedAt": "2026-12-15T11:05:55.255Z"
     }
   ]
 }

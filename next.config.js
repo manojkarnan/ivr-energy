@@ -1,6 +1,7 @@
 const nextConfig = {
   allowedDevOrigins: ['localhost:3000', '0.0.0.0:3000', '192.168.29.32:3000'],
   devIndicators: false,
+  htmlLimitedBots: /.*/,
   output: 'standalone',
   poweredByHeader: false,
   compress: true,

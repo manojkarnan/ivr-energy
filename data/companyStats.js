@@ -11,27 +11,27 @@ export const companyStats = {
   installedCapacitySuffix: '+ MW',
   installedCapacityLabel: 'MW Installed',
 
-  clients: '180+',
-  clientsValue: 180,
+  clients: '280+',
+  clientsValue: 280,
   clientsSuffix: '+',
   clientsLabel: 'Happy Clients',
 
-  experience: '12+ Years',
-  experienceValue: 12,
+  experience: '13+ Years',
+  experienceValue: 13,
   experienceSuffix: '+',
   experienceLabel: 'Years Experience',
 
-  projects: '250+',
-  projectsValue: 250,
+  projects: '300+',
+  projectsValue: 300,
   projectsSuffix: '+',
   projectsLabel: 'Projects Delivered',
 
   // Formatted array for animated counter grids & cards
   statItems: [
     { value: 15, suffix: '+ MW', label: 'MW Installed' },
-    { value: 180, suffix: '+', label: 'Happy Clients' },
-    { value: 12, suffix: '+', label: 'Years Experience' },
-    { value: 250, suffix: '+', label: 'Projects Delivered' },
+    { value: 280, suffix: '+', label: 'Happy Clients' },
+    { value: 13, suffix: '+', label: 'Years Experience' },
+    { value: 300, suffix: '+', label: 'Projects Delivered' },
   ],
 }
 

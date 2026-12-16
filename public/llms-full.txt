@@ -1,0 +1,82 @@
+# IVR Energy — Comprehensive Solar EPC Reference (llms-full.txt)
+
+> **IVR Energy (OPC) Private Limited** is a Chennai-headquartered Solar Engineering, Procurement, and Construction (EPC) company founded in 2014, delivering turnkey Residential, Commercial, and Industrial solar power plants across Tamil Nadu and India.
+
+Last Updated: December 2026
+Canonical Website: https://ivrenergy.com
+Summary File: https://ivrenergy.com/llms.txt
+Sitemap: https://ivrenergy.com/sitemap.xml
+
+---
+
+## 1. Verified Entity & Contact Details
+- **Legal Entity**: IVR Energy (OPC) Private Limited
+- **Brand Name**: IVR Energy
+- **Founding Year**: 2014 (13+ Years Experience)
+- **Installed Capacity**: 15+ MW
+- **Projects Delivered**: 300+
+- **Happy Clients**: 280+
+- **GSTIN**: 33BTTPR9122F1ZB
+- **Head Office**: 3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600122, India
+- **Geo Coordinates (Chennai HQ)**: 13.013944, 80.136667
+- **Regional Branch (Hosur)**: LIG 226, Phase - X, Rayakottai Road, HUDCO, Hosur, Krishnagiri - 635109, Tamil Nadu, India
+- **Geo Coordinates (Hosur)**: 12.7409, 77.8253
+- **Phone**: +91 90477 77936 / +91 90477 77935
+- **Email**: info@ivrenergy.com / ivrenergysolutions@gmail.com
+- **Hours**: Monday – Saturday, 9:30 AM – 7:30 PM IST
+
+---
+
+## 2. Residential, Commercial & Industrial Solar Offerings
+
+### Residential Rooftop Solar (Chennai & Tamil Nadu)
+- **Capacities**: 3 kW, 4 kW, 5 kW, up to 10 kW on-grid systems.
+- **3 kW Pricing**: ₹1,80,000 – ₹2,20,000 gross; ~₹1,02,000 – ₹1,42,000 net after ₹78,000 PM Surya Ghar subsidy. Generates 360–450 units/month; saves ₹2,500–₹3,500/month.
+- **5 kW Pricing**: ₹2,90,000 – ₹3,50,000 gross; ~₹2,12,000 – ₹2,72,000 net after ₹78,000 PM Surya Ghar subsidy. Generates 600–750 units/month; saves ₹4,500–₹6,500/month.
+- **Subsidy**: PM Surya Ghar: Muft Bijli Yojana — ₹30,000 (1 kW), ₹60,000 (2 kW), ₹78,000 max cap (3 kW and above), credited via Direct Benefit Transfer (DBT) within ~30 days of TANGEDCO net-meter commissioning.
+
+### Commercial Rooftop Solar
+- **Capacities**: 10 kW to 500 kW+ for schools, colleges, hospitals, IT parks, warehouses, and retail centers.
+- **10 kW Pricing**: ₹5,20,000 – ₹6,50,000 before taxes.
+- **Financial Incentives**: 40% Accelerated Depreciation (AD) under the Income Tax Act + 18% GST Input Tax Credit, with typical payback of ~2.8–3.2 years.
+
+### Industrial Captive Solar Plants
+- **Scope**: Multi-MW rooftop and ground-mounted captive solar plants for manufacturing, textile, automotive, and process industries, including CEIG electrical safety approvals and HT grid synchronization.
+
+---
+
+## 3. Turnkey EPC Execution & TANGEDCO Net Metering Workflow
+1. **Site Survey & Shadow Analysis**: Roof area measurement, structural assessment, and shading evaluation.
+2. **Custom Engineering & Proposal**: Capacity sizing based on TANGEDCO bi-monthly/monthly bill history, ROI, and subsidy/tax projections.
+3. **PM Surya Ghar Portal & TANGEDCO Feasibility**: End-to-end online registration, technical feasibility, and DISCOM paperwork.
+4. **Installation & Safety**: Tier-1 TOPCon Bifacial / Mono PERC panels, dual-MPPT smart inverters with WiFi monitoring, 150 km/h wind-rated GI/HDG structures, dual chemical earthing, lightning arrestor, and AC/DC SPDs.
+5. **Bi-Directional Net Meter & Commissioning**: TANGEDCO inspection, net meter installation, and subsidy DBT tracking.
+
+---
+
+## 4. Dedicated City & Topic Pages
+- https://ivrenergy.com/solar-panel-installation-chennai
+- https://ivrenergy.com/residential-solar-chennai
+- https://ivrenergy.com/commercial-solar-chennai
+- https://ivrenergy.com/industrial-solar-chennai
+- https://ivrenergy.com/3kw-solar-system-chennai
+- https://ivrenergy.com/5kw-solar-system-chennai
+- https://ivrenergy.com/solar-panel-price-chennai
+- https://ivrenergy.com/solar-subsidy-chennai
+- https://ivrenergy.com/pm-surya-ghar-chennai
+- https://ivrenergy.com/solar-net-metering-tamil-nadu
+- https://ivrenergy.com/best-solar-company-chennai
+- https://ivrenergy.com/rooftop-solar-chennai
+- https://ivrenergy.com/solar-epc-chennai
+- https://ivrenergy.com/100kw-solar-plant-cost
+- https://ivrenergy.com/solar-company-near-me-chennai
+- https://ivrenergy.com/solar-maintenance-chennai
+- https://ivrenergy.com/services/3kw-solar-system
+- https://ivrenergy.com/services/4kw-solar-system
+- https://ivrenergy.com/services/5kw-solar-system
+- https://ivrenergy.com/services/10kw-solar-system
+- https://ivrenergy.com/projects
+- https://ivrenergy.com/blog
+- https://ivrenergy.com/faqs
+- https://ivrenergy.com/about
+- https://ivrenergy.com/contact
