@@ -53,7 +53,11 @@ export default function Footer({ content }) {
     content?.contact?.address ||
     companyNAP.address.multiline
   const secondaryAddressTitle = content?.contact?.secondaryAddressTitle || 'Hosur Regional Office'
-  const secondaryAddress = content?.contact?.secondaryAddress || 'Lig 226, Phase-X, Rayakottai Road,\nHudco, Hosur, Krishnagiri - 635109.'
+  const rawSecondaryAddress = content?.contact?.secondaryAddress || 'Lig 226, Phase-X,\nRayakottai Road,\nHudco, Hosur,\nKrishnagiri - 635109.'
+  const secondaryAddress = rawSecondaryAddress
+    .replace(/,\s*Rayakottai Road,?\s*/i, ',\nRayakottai Road,\n')
+    .replace(/,\s*Krishnagiri/i, ',\nKrishnagiri')
+    .replace(/\n{2,}/g, '\n')
   const secondaryAddressPhone = ''
 
   return (
