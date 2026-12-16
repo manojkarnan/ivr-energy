@@ -40,6 +40,8 @@ export default function Footer({ content }) {
   const isHomePage = pathname === '/'
   const phoneDisplay = content?.contact?.phone || companyNAP.phone
   const phoneRaw = content?.contact?.phoneRaw || companyNAP.phoneRaw
+  const secondaryPhoneDisplay = content?.contact?.secondaryPhone || companyNAP.secondaryPhone
+  const secondaryPhoneRaw = content?.contact?.secondaryPhoneRaw || companyNAP.secondaryPhoneRaw
   const email = content?.contact?.email || companyNAP.primaryEmail
   const secondaryEmail = content?.contact?.secondaryEmail || companyNAP.secondaryEmail
   const instagram = content?.contact?.instagram || 'https://www.instagram.com/ivrenergy/'
@@ -134,6 +136,11 @@ export default function Footer({ content }) {
               <a href={`tel:+${phoneRaw}`} className="text-sm text-white font-semibold hover:underline block mt-1.5">
                 {phoneDisplay}
               </a>
+              {secondaryPhoneDisplay && (
+                <a href={`tel:+${secondaryPhoneRaw}`} className="text-sm text-white font-semibold hover:underline block mt-1">
+                  {secondaryPhoneDisplay}
+                </a>
+              )}
             </div>
 
             <div className="mt-6 pt-4 border-t border-neutral-800">
