@@ -501,8 +501,8 @@ export async function POST(request, { params }) {
         heroStats: Array.isArray(body.heroStats) ? body.heroStats : [
           { label: 'Installed Capacity', val: '15+ MW' },
           { label: 'Delivered Projects', val: '300+' },
-          { label: 'Happy Clients', val: '280+' },
-          { label: 'Field Experience', val: '13+ Years' }
+          { label: 'Happy Clients', val: '300+' },
+          { label: 'Field Experience', val: '14+ Years' }
         ],
         overviewTitle: String(body.overviewTitle || 'Why Choose IVR Energy for Solar'),
         overviewText: String(body.overviewText || ''),
