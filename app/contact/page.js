@@ -72,9 +72,9 @@ export default function ContactPage() {
   const address =
     contactData.address ||
     companyNAP.address.multiline
-  const secondaryAddressTitle = contactData.secondaryAddressTitle || ''
-  const secondaryAddress = contactData.secondaryAddress || ''
-  const secondaryAddressPhone = contactData.secondaryAddressPhone || ''
+  const secondaryAddressTitle = contactData.secondaryAddressTitle || 'Hosur Regional Office'
+  const secondaryAddress = contactData.secondaryAddress || 'Lig 226, Phase-X,\nRayakottai Road,\nHudco, Hosur,\nKrishnagiri - 635109.'
+  const secondaryAddressPhone = contactData.secondaryAddressPhone || '98408 66269'
   const gst = contactData.gstNumber || companyNAP.gstNumber
   const instagramUrl = contactData.instagram || 'https://www.instagram.com/ivrenergy/'
   const linkedinUrl = contactData.linkedin || 'https://www.linkedin.com/company/ivr-energy'
