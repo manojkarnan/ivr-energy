@@ -575,7 +575,7 @@ export default function ContactPage() {
 
             {/* Branch Office Dedicated Card (When Configured) */}
             {secondaryAddress && (
-              <div className="rounded-3xl bg-white border border-neutral-200/80 p-6 shadow-sm space-y-3">
+              <div className="rounded-3xl bg-white border border-neutral-200/80 p-6 shadow-sm space-y-4">
                 <div className="flex items-center justify-between pb-2 border-b border-neutral-100">
                   <div className="flex items-center gap-2 font-bold text-neutral-900 text-sm">
                     <Building2 className="h-4 w-4 text-purple-600" />
@@ -585,6 +585,7 @@ export default function ContactPage() {
                     Regional Office
                   </span>
                 </div>
+
                 {secondaryAddressPhone && (
                   <div className="flex items-center gap-2 text-xs">
                     <span className="text-neutral-500 font-medium">Branch Phone:</span>
@@ -593,8 +594,33 @@ export default function ContactPage() {
                     </a>
                   </div>
                 )}
-                <div className="text-xs text-neutral-600 leading-relaxed whitespace-pre-line pt-1">
-                  {secondaryAddress}
+
+                <div className="rounded-2xl overflow-hidden border border-neutral-200 aspect-[16/10] bg-neutral-100 relative">
+                  <iframe
+                    title={`IVR Energy ${secondaryAddressTitle || 'Hosur Regional Office'}`}
+                    src={`https://maps.google.com/maps?q=${encodeURIComponent(secondaryAddress.replace(/\n/g, ', '))}&hl=en&z=16&output=embed`}
+                    width="100%"
+                    height="100%"
+                    style={{ border: 0 }}
+                    allowFullScreen=""
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="w-full h-full opacity-95 hover:opacity-100 transition-opacity"
+                  />
+                </div>
+
+                <div className="flex items-center justify-between pt-2">
+                  <address className="not-italic text-xs text-neutral-600 leading-relaxed whitespace-pre-line">
+                    {secondaryAddress}
+                  </address>
+                  <a
+                    href="https://maps.app.goo.gl/fMG2UtAk6xyZA1Sh8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs font-bold text-[#D71920] hover:underline flex items-center gap-1 shrink-0 ml-2"
+                  >
+                    Get Directions <ArrowRight className="h-3 w-3" />
+                  </a>
                 </div>
               </div>
             )}
