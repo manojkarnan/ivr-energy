@@ -604,7 +604,7 @@ export default function ContactPage() {
                     {secondaryAddress}
                   </address>
                   <a
-                    href="https://maps.app.goo.gl/fMG2UtAk6xyZA1Sh8"
+                    href="https://maps.app.goo.gl/NJEmR9KEGVEwkJNA9"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-xs font-bold text-[#D71920] hover:underline flex items-center gap-1 shrink-0 ml-2"
