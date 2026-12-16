@@ -572,7 +572,7 @@ export default function ContactPage() {
             {/* Branch Office Dedicated Card (When Configured) */}
             {secondaryAddress && (
               <div className="rounded-3xl bg-white border border-neutral-200/80 p-6 shadow-sm space-y-4">
-                <div className="flex items-center justify-between pb-2 border-b border-neutral-100">
+                <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2 font-bold text-neutral-900 text-sm">
                     <Building2 className="h-4 w-4 text-purple-600" />
                     <span>{secondaryAddressTitle || 'Branch Office'}</span>
