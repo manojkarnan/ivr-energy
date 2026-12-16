@@ -367,9 +367,9 @@ export default function ContactPage() {
         {/* =========================================================================
             INTERACTIVE CONSULTATION FORM & OFFICE DETAILS (2-Column Bento White)
             ========================================================================= */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Left Column: Interactive Solar Inquiry Form (Span 7) */}
-          <div className="lg:col-span-7 rounded-3xl bg-white border border-neutral-200/90 p-5 sm:p-8 md:p-10 shadow-sm space-y-6 sm:space-y-7 relative overflow-hidden">
+          <div className="lg:col-span-7 rounded-3xl bg-white border border-neutral-200/90 p-5 sm:p-8 md:p-10 shadow-sm flex flex-col justify-between gap-6 sm:gap-7 relative overflow-hidden h-full">
             <div>
               <div className="inline-flex items-center px-3 py-1 rounded-full bg-red-50 text-[#D71920] font-bold text-xs uppercase tracking-wider border border-red-200/60 mb-3 shadow-xs">
                 <span>Zero-Cost Rooftop Assessment</span>
@@ -403,7 +403,7 @@ export default function ContactPage() {
                 </Button>
               </motion.div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-5 sm:space-y-6">
+              <form onSubmit={handleSubmit} className="space-y-5 sm:space-y-6 flex-1 flex flex-col justify-between">
                 {error && (
                   <div className="p-4 rounded-xl bg-red-50 border border-red-200 text-[#D71920] text-xs font-medium">
                     {error}
@@ -532,7 +532,7 @@ export default function ContactPage() {
           </div>
 
           {/* Right Column: Office Map & Working Hours (Span 5 White Bento) */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-5 flex flex-col justify-between gap-6 h-full">
             {/* Embedded Google Map Box */}
             <div className="rounded-3xl bg-white border border-neutral-200/80 p-6 shadow-sm space-y-4">
               <div className="flex items-center justify-between">
