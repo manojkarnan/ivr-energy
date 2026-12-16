@@ -614,37 +614,6 @@ export default function ContactPage() {
                 </div>
               </div>
             )}
-
-
-
-            {/* Social Connect Bento Card */}
-            <div className="rounded-3xl bg-white border border-neutral-200/80 p-6 shadow-sm flex items-center justify-between">
-              <div>
-                <div className="text-xs font-bold text-neutral-900">Follow IVR Energy</div>
-                <div className="text-[11px] text-neutral-500">Stay updated on solar subsidies & projects</div>
-              </div>
-
-              <div className="flex items-center gap-2">
-                <a
-                  href={linkedinUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-2.5 rounded-full bg-[#0A66C2] text-white hover:bg-[#084e96] transition-all hover:scale-105 shadow-sm"
-                  title="LinkedIn"
-                >
-                  <Linkedin className="h-4 w-4" />
-                </a>
-                <a
-                  href={instagramUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-2.5 rounded-full bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white shadow-sm hover:opacity-90 transition-all hover:scale-105"
-                  title="Instagram"
-                >
-                  <Instagram className="h-4 w-4" />
-                </a>
-              </div>
-            </div>
           </div>
         </div>
       </main>
