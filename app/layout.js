@@ -4,9 +4,9 @@ import { Toaster } from '@/components/ui/sonner'
 import { companyNAP } from '@/data/companyStats'
 import { siteUrl } from '@/lib/site'
 
-const geist = Geist({ subsets: ['latin'], variable: '--font-geist', display: 'swap', preload: true })
+const geist = Geist({ subsets: ['latin'], variable: '--font-geist', display: 'swap', preload: false })
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap', preload: true })
-const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope', display: 'swap', preload: true })
+const manrope = Manrope({ subsets: ['latin'], variable: '--font-manrope', display: 'swap', preload: false })
 
 export const viewport = {
   width: 'device-width',
@@ -266,7 +266,7 @@ const geoAndEntityJsonLd = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${geist.variable} ${inter.variable} ${manrope.variable}`} suppressHydrationWarning>
+    <html lang="en-IN" className={`${geist.variable} ${inter.variable} ${manrope.variable}`} suppressHydrationWarning>
       <body className="font-sans antialiased bg-white text-neutral-900" suppressHydrationWarning>
         <script
           type="application/ld+json"

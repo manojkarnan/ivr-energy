@@ -100,7 +100,7 @@ const INDUSTRIES = {
 
     icon: Home,
 
-    image: 'https://images.unsplash.com/flagged/photo-1566838616631-f2618f74a6a2?w=1400&q=80',
+    image: 'https://images.unsplash.com/flagged/photo-1566838616631-f2618f74a6a2?w=900&q=80',
 
     items: ['Homes', 'Villas', 'Apartments', 'Farm Houses', 'Duplex Houses', 'Bungalows'],
 
@@ -112,7 +112,7 @@ const INDUSTRIES = {
 
     icon: Building2,
 
-    image: 'https://images.unsplash.com/photo-1726776230760-ae81dc9d4e55?w=1400&q=80',
+    image: 'https://images.unsplash.com/photo-1726776230760-ae81dc9d4e55?w=900&q=80',
 
     items: ['Offices', 'Hospitals', 'Schools', 'Colleges', 'Hotels', 'Shopping Complexes', 'IT Parks', 'Showrooms'],
 
@@ -124,7 +124,7 @@ const INDUSTRIES = {
 
     icon: Factory,
 
-    image: 'https://images.unsplash.com/photo-1642950863398-1fc3600a5313?w=1400&q=80',
+    image: 'https://images.unsplash.com/photo-1642950863398-1fc3600a5313?w=900&q=80',
 
     items: ['Textile', 'Steel', 'Cement', 'Chemical', 'Dairy', 'Sugar', 'Pharmaceutical', 'Manufacturing', 'Refineries'],
 
@@ -822,8 +822,10 @@ function Hero({ onQuote, content }) {
       <motion.div style={{ y: isMobile ? 0 : y }} className="absolute inset-0 z-0">
 
         <img
-          src={content?.heroImage || "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=2400&q=85"}
-          alt="Solar panels at sunset"
+          src={content?.heroImage || "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=1600&q=80"}
+          srcSet={content?.heroImage ? undefined : "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=768&q=75 768w, https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=1200&q=80 1200w, https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=1600&q=80 1600w"}
+          sizes="100vw"
+          alt="Rooftop solar panels installed by IVR Energy in Chennai"
           className="w-full h-full object-cover"
           fetchPriority="high"
           loading="eager"
@@ -1414,7 +1416,9 @@ function BentoSolutionsWhyUs({ content }) {
                       >
                         <img
                           src={cur.image}
-                          alt={activeTabKey}
+                          alt={`${activeTabKey} rooftop solar installation by IVR Energy`}
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/40 via-transparent to-transparent" />
@@ -2371,33 +2375,33 @@ function Contact({ content }) {
 
               <div>
 
-                <label className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest block mb-2" >FULL NAME*</label>
+                <label htmlFor="quote-name" className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest block mb-2" >FULL NAME*</label>
 
-                <Input value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} placeholder="Your name" className="h-[50px] rounded-[18px] bg-[#ffffff] border border-neutral-200 text-neutral-800 text-sm placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#D71920]/30 transition-all px-4 font-normal" />
-
-              </div>
-
-              <div>
-
-                <label className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest block mb-2" >PHONE*</label>
-
-                <Input value={form.phone} onChange={e => setForm({ ...form, phone: e.target.value })} placeholder="+91" className="h-[50px] rounded-[18px] bg-[#ffffff] border border-neutral-200 text-neutral-800 text-sm placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#D71920]/30 transition-all px-4 font-normal" />
+                <Input id="quote-name" name="name" autoComplete="name" required value={form.name} onChange={e => setForm({ ...form, name: e.target.value })} placeholder="Your name" className="h-[50px] rounded-[18px] bg-[#ffffff] border border-neutral-200 text-neutral-800 text-sm placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#D71920]/30 transition-all px-4 font-normal" />
 
               </div>
 
               <div>
 
-                <label className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest block mb-2" >EMAIL</label>
+                <label htmlFor="quote-phone" className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest block mb-2" >PHONE*</label>
 
-                <Input type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} placeholder="you@example.com" className="h-[50px] rounded-[18px] bg-[#ffffff] border border-neutral-200 text-neutral-800 text-sm placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#D71920]/30 transition-all px-4 font-normal" />
+                <Input id="quote-phone" name="phone" type="tel" autoComplete="tel" inputMode="tel" required value={form.phone} onChange={e => setForm({ ...form, phone: e.target.value })} placeholder="+91" className="h-[50px] rounded-[18px] bg-[#ffffff] border border-neutral-200 text-neutral-800 text-sm placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#D71920]/30 transition-all px-4 font-normal" />
 
               </div>
 
               <div>
 
-                <label className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest block mb-2" >CITY</label>
+                <label htmlFor="quote-email" className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest block mb-2" >EMAIL</label>
 
-                <Input value={form.city} onChange={e => setForm({ ...form, city: e.target.value })} placeholder="Chennai" className="h-[50px] rounded-[18px] bg-[#ffffff] border border-neutral-200 text-neutral-800 text-sm placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#D71920]/30 transition-all px-4 font-normal" />
+                <Input id="quote-email" name="email" autoComplete="email" type="email" value={form.email} onChange={e => setForm({ ...form, email: e.target.value })} placeholder="you@example.com" className="h-[50px] rounded-[18px] bg-[#ffffff] border border-neutral-200 text-neutral-800 text-sm placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#D71920]/30 transition-all px-4 font-normal" />
+
+              </div>
+
+              <div>
+
+                <label htmlFor="quote-city" className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest block mb-2" >CITY</label>
+
+                <Input id="quote-city" name="city" autoComplete="address-level2" value={form.city} onChange={e => setForm({ ...form, city: e.target.value })} placeholder="Chennai" className="h-[50px] rounded-[18px] bg-[#ffffff] border border-neutral-200 text-neutral-800 text-sm placeholder:text-neutral-400 focus:outline-none focus:ring-2 focus:ring-[#D71920]/30 transition-all px-4 font-normal" />
 
               </div>
 

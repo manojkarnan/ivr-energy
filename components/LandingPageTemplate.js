@@ -50,6 +50,7 @@ export default function LandingPageTemplate({ page: initialPage }) {
         name: page.h1,
         description: page.metaDescription,
         provider: {
+          '@id': `${siteUrl}/#organization`,
           '@type': 'LocalBusiness',
           name: 'IVR Energy',
           telephone: companyNAP.phone,
@@ -69,6 +70,16 @@ export default function LandingPageTemplate({ page: initialPage }) {
           { '@type': 'Country', name: 'India' },
         ],
         url: currentUrl,
+      },
+      {
+        '@type': 'WebPage',
+        '@id': `${currentUrl}#webpage`,
+        url: currentUrl,
+        name: page.metaTitle || page.h1,
+        description: page.metaDescription,
+        inLanguage: 'en-IN',
+        isPartOf: { '@id': `${siteUrl}/#website` },
+        about: { '@id': `${siteUrl}/#organization` },
       },
       {
         '@type': 'BreadcrumbList',
