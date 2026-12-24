@@ -14,7 +14,7 @@ Last Updated: December 2026
 - **Regional Branch Office**: LIG 226, Phase - X, Rayakottai Road, HUDCO, Hosur, Krishnagiri - 635109, Tamil Nadu, India
 - **Primary Contact**: +91 90477 77936 / +91 95146 05690
 - **Official Email**: info@ivrenergy.com / ivrenergysolutions@gmail.com
-- **Website**: https://ivrenergy.com
+- **Website**: https://www.ivrenergy.com
 - **GSTIN**: 33BTTPR9122F1ZB
 - **Working Hours**: Monday to Saturday, 9:30 AM – 7:30 PM IST
 - **Service Regions**: Chennai, Hosur, Kanchipuram, Chengalpattu, Tiruvallur, Coimbatore, Krishnagiri, Salem, Madurai, Tiruchirappalli, Erode, Tiruppur, Vellore, and Pan-India
@@ -72,33 +72,33 @@ With TANGEDCO net metering, a bi-directional energy meter is installed. Electric
 ---
 
 ## Important Links & Endpoints
-- **Home**: https://ivrenergy.com/
-- **Full AI Knowledge Base**: https://ivrenergy.com/llms-full.txt
-- **About IVR Energy**: https://ivrenergy.com/about
-- **Solutions Overview**: https://ivrenergy.com/solutions
-- **Services & Sizing**: https://ivrenergy.com/services
-- **3 kW Solar System**: https://ivrenergy.com/services/3kw-solar-system
-- **4 kW Solar System**: https://ivrenergy.com/services/4kw-solar-system
-- **5 kW Solar System**: https://ivrenergy.com/services/5kw-solar-system
-- **10 kW Solar System**: https://ivrenergy.com/services/10kw-solar-system
-- **Solar Panel Installation Chennai**: https://ivrenergy.com/solar-panel-installation-chennai
-- **Residential Solar Chennai**: https://ivrenergy.com/residential-solar-chennai
-- **Commercial Solar Chennai**: https://ivrenergy.com/commercial-solar-chennai
-- **Industrial Solar Chennai**: https://ivrenergy.com/industrial-solar-chennai
-- **3 kW Solar System Chennai**: https://ivrenergy.com/3kw-solar-system-chennai
-- **5 kW Solar System Chennai**: https://ivrenergy.com/5kw-solar-system-chennai
-- **Solar Panel Price Chennai**: https://ivrenergy.com/solar-panel-price-chennai
-- **Solar Subsidy Chennai**: https://ivrenergy.com/solar-subsidy-chennai
-- **PM Surya Ghar Chennai**: https://ivrenergy.com/pm-surya-ghar-chennai
-- **Solar Net Metering Tamil Nadu**: https://ivrenergy.com/solar-net-metering-tamil-nadu
-- **Best Solar Company Chennai**: https://ivrenergy.com/best-solar-company-chennai
-- **Rooftop Solar Chennai**: https://ivrenergy.com/rooftop-solar-chennai
-- **Solar EPC Chennai**: https://ivrenergy.com/solar-epc-chennai
-- **100 kW Solar Plant Cost**: https://ivrenergy.com/100kw-solar-plant-cost
-- **Local Area Solar Chennai**: https://ivrenergy.com/solar-company-near-me-chennai
-- **Solar Maintenance Chennai**: https://ivrenergy.com/solar-maintenance-chennai
-- **Completed Projects**: https://ivrenergy.com/projects
-- **Blog & Guides**: https://ivrenergy.com/blog
-- **FAQs**: https://ivrenergy.com/faqs
-- **Contact Desk**: https://ivrenergy.com/contact
-- **Sitemap XML**: https://ivrenergy.com/sitemap.xml
+- **Home**: https://www.ivrenergy.com/
+- **Full AI Knowledge Base**: https://www.ivrenergy.com/llms-full.txt
+- **About IVR Energy**: https://www.ivrenergy.com/about
+- **Solutions Overview**: https://www.ivrenergy.com/solutions
+- **Services & Sizing**: https://www.ivrenergy.com/services
+- **3 kW Solar System**: https://www.ivrenergy.com/services/3kw-solar-system
+- **4 kW Solar System**: https://www.ivrenergy.com/services/4kw-solar-system
+- **5 kW Solar System**: https://www.ivrenergy.com/services/5kw-solar-system
+- **10 kW Solar System**: https://www.ivrenergy.com/services/10kw-solar-system
+- **Solar Panel Installation Chennai**: https://www.ivrenergy.com/solar-panel-installation-chennai
+- **Residential Solar Chennai**: https://www.ivrenergy.com/residential-solar-chennai
+- **Commercial Solar Chennai**: https://www.ivrenergy.com/commercial-solar-chennai
+- **Industrial Solar Chennai**: https://www.ivrenergy.com/industrial-solar-chennai
+- **3 kW Solar System Chennai**: https://www.ivrenergy.com/3kw-solar-system-chennai
+- **5 kW Solar System Chennai**: https://www.ivrenergy.com/5kw-solar-system-chennai
+- **Solar Panel Price Chennai**: https://www.ivrenergy.com/solar-panel-price-chennai
+- **Solar Subsidy Chennai**: https://www.ivrenergy.com/solar-subsidy-chennai
+- **PM Surya Ghar Chennai**: https://www.ivrenergy.com/pm-surya-ghar-chennai
+- **Solar Net Metering Tamil Nadu**: https://www.ivrenergy.com/solar-net-metering-tamil-nadu
+- **Best Solar Company Chennai**: https://www.ivrenergy.com/best-solar-company-chennai
+- **Rooftop Solar Chennai**: https://www.ivrenergy.com/rooftop-solar-chennai
+- **Solar EPC Chennai**: https://www.ivrenergy.com/solar-epc-chennai
+- **100 kW Solar Plant Cost**: https://www.ivrenergy.com/100kw-solar-plant-cost
+- **Local Area Solar Chennai**: https://www.ivrenergy.com/solar-company-near-me-chennai
+- **Solar Maintenance Chennai**: https://www.ivrenergy.com/solar-maintenance-chennai
+- **Completed Projects**: https://www.ivrenergy.com/projects
+- **Blog & Guides**: https://www.ivrenergy.com/blog
+- **FAQs**: https://www.ivrenergy.com/faqs
+- **Contact Desk**: https://www.ivrenergy.com/contact
+- **Sitemap XML**: https://www.ivrenergy.com/sitemap.xml

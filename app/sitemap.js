@@ -1,8 +1,9 @@
 import { readDb } from '@/lib/jsonDb'
 import { BLOG_POSTS } from '@/data/blogs'
+import { siteUrl } from '@/lib/site'
 
 export default async function sitemap() {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ivrenergy.com'
+  const baseUrl = siteUrl
 
   // Static routes with SEO-optimized priorities & change frequencies
   const staticRoutes = [

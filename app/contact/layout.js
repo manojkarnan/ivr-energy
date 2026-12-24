@@ -1,4 +1,4 @@
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ivrenergy.com'
+import { siteUrl } from '@/lib/site'
 
 export const metadata = {
   title: 'Contact Solar EPC Engineers in Chennai & Hosur | IVR Energy',

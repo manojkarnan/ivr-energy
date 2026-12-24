@@ -2,6 +2,7 @@ import { Geist, Inter, Manrope } from 'next/font/google'
 import './globals.css'
 import { Toaster } from '@/components/ui/sonner'
 import { companyNAP } from '@/data/companyStats'
+import { siteUrl } from '@/lib/site'
 
 const geist = Geist({ subsets: ['latin'], variable: '--font-geist', display: 'swap', preload: true })
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap', preload: true })
@@ -14,15 +15,13 @@ export const viewport = {
   themeColor: '#D71920',
 }
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ivrenergy.com'
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'IVR Energy | Premier Solar EPC & Turnkey Solar Solutions in Chennai & Tamil Nadu',
-    template: '%s | IVR Energy',
+    default: 'Rooftop Solar in Chennai for Homes & Businesses | IVR Energy',
   },
-  description: 'IVR Energy is a leading Solar EPC company in Chennai delivering turnkey solar solutions for Residential, Commercial and Industrial clients across Tamil Nadu & India. Tier-1 Modules, PM Surya Ghar Subsidy Assistance, TANGEDCO Net Metering & 25-Year Performance Guarantee.',
+  description: 'Chennai rooftop solar for homes, businesses and industry. Turnkey design, installation, net metering and subsidy guidance. Book a free site survey.',
   keywords: [
     'Solar EPC Chennai',
     'Rooftop Solar Tamil Nadu',
@@ -65,8 +64,8 @@ export const metadata = {
     locale: 'en_IN',
     url: siteUrl,
     siteName: 'IVR Energy',
-    title: 'IVR Energy | Premier Solar EPC & Turnkey Solar Solutions',
-    description: 'Slash your electricity bills to zero with Tier-1 rooftop solar systems, PM Surya Ghar subsidy support, and turnkey EPC execution by IVR Energy across Tamil Nadu & India.',
+    title: 'Rooftop Solar in Chennai for Homes & Businesses | IVR Energy',
+    description: 'Chennai rooftop solar for homes, businesses and industry. Turnkey design, installation, net metering and subsidy guidance. Book a free site survey.',
     images: [
       {
         url: '/ivr-logo.webp',
@@ -78,8 +77,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'IVR Energy | Premier Solar EPC & Turnkey Solar Solutions',
-    description: 'Turnkey solar EPC solutions across Tamil Nadu & India. From 3kW residential rooftops to multi-MW industrial solar power plants.',
+    title: 'Rooftop Solar in Chennai for Homes & Businesses | IVR Energy',
+    description: 'Chennai rooftop solar for homes, businesses and industry. Turnkey design, installation, net metering and subsidy guidance. Book a free site survey.',
     images: ['/ivr-logo.webp'],
   },
   icons: {

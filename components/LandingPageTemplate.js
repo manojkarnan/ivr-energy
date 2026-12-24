@@ -1,4 +1,8 @@
 'use client'
+
+import { telHref, whatsappHref } from '@/lib/phone'
+
+import { siteUrl } from '@/lib/site'
  
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
@@ -35,7 +39,6 @@ export default function LandingPageTemplate({ page: initialPage }) {
       .catch(() => {})
   }, [initialPage.slug])
 
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ivrenergy.com'
   const currentUrl = `${siteUrl}/${page.slug}`
 
   // Schema.org JSON-LD definitions
@@ -190,7 +193,7 @@ export default function LandingPageTemplate({ page: initialPage }) {
                   Request Custom Quote <ArrowRight className="ml-2 h-4 w-4" />
                 </a>
                 <a
-                  href={`https://wa.me/${companyNAP.primaryPhoneRaw}?text=Hi%20IVR%20Energy,%20I'm%20interested%20in%20${encodeURIComponent(page.h1)}`}
+                  href={whatsappHref(companyNAP.phoneRaw, `Hi IVR Energy, I'm interested in ${page.h1}`)}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center justify-center rounded-full bg-emerald-600 hover:bg-emerald-700 text-white px-6 h-12 text-sm font-semibold transition-all shadow-md gap-2"
@@ -302,7 +305,7 @@ export default function LandingPageTemplate({ page: initialPage }) {
 
                     <div className="text-center pt-2">
                       <a
-                        href={`tel:${companyNAP.primaryPhoneTel}`}
+                        href={telHref(companyNAP.phoneRaw)}
                         className="text-xs text-neutral-500 hover:text-[#D71920] font-medium inline-flex items-center gap-1.5 transition-colors"
                       >
                         <PhoneCall className="h-3 w-3 text-[#D71920]" /> Or Call Direct: {companyNAP.phone}

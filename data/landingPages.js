@@ -249,7 +249,7 @@ export const LANDING_PAGES = {
 
   '3kw-solar-system-chennai': {
     slug: '3kw-solar-system-chennai',
-    metaTitle: '3 kW Solar System Price in Chennai | PM Surya Ghar ₹78,000 Subsidy',
+    metaTitle: '3 kW Solar System Price in Chennai | PM Surya Ghar ₹78,000 Subsidy | IVR Energy',
     metaDescription: 'Buy a 3 kW rooftop solar system in Chennai for just ₹1,02,000 net after ₹78,000 PM Surya Ghar subsidy. Generates 12-14 units/day. Turnkey EPC by IVR Energy.',
     h1: '3 kW Solar System in Chennai',
     tagline: 'The Most Popular Residential Solar Sizing for 3BHK Homes in Chennai & Tamil Nadu',
@@ -434,7 +434,7 @@ export const LANDING_PAGES = {
 
   'solar-subsidy-chennai': {
     slug: 'solar-subsidy-chennai',
-    metaTitle: 'Solar Subsidy in Chennai & Tamil Nadu | PM Surya Ghar ₹78,000 Guide',
+    metaTitle: 'Solar Subsidy in Chennai & Tamil Nadu | PM Surya Ghar ₹78,000 Guide | IVR Energy',
     metaDescription: 'Complete guide to solar subsidies in Chennai & Tamil Nadu. Get up to ₹78,000 DBT subsidy under PM Surya Ghar. Eligibility, documents & application by IVR Energy.',
     h1: 'Solar Subsidy in Chennai & Tamil Nadu',
     tagline: 'Official Guide to PM Surya Ghar Muft Bijli Yojana Central Subsidies in Tamil Nadu',
@@ -496,7 +496,7 @@ export const LANDING_PAGES = {
 
   'pm-surya-ghar-chennai': {
     slug: 'pm-surya-ghar-chennai',
-    metaTitle: 'PM Surya Ghar Muft Bijli Yojana in Chennai | ₹78,000 Subsidy Application',
+    metaTitle: 'PM Surya Ghar Muft Bijli Yojana in Chennai | ₹78,000 Subsidy Application | IVR Energy',
     metaDescription: 'Apply for PM Surya Ghar Muft Bijli Yojana in Chennai. Get ₹78,000 direct bank subsidy on 3kW+ rooftop solar. Authorized empanelled installer: IVR Energy.',
     h1: 'PM Surya Ghar Muft Bijli Yojana in Chennai',
     tagline: 'Authorized Vendor Guide for PM Surya Ghar Rooftop Solar Installations in Chennai & Tamil Nadu',
@@ -557,7 +557,7 @@ export const LANDING_PAGES = {
 
   'solar-net-metering-tamil-nadu': {
     slug: 'solar-net-metering-tamil-nadu',
-    metaTitle: 'TANGEDCO Solar Net Metering in Tamil Nadu | Process & Rules Guide',
+    metaTitle: 'TANGEDCO Solar Net Metering in Tamil Nadu | Process & Rules Guide | IVR Energy',
     metaDescription: 'Complete guide to TANGEDCO solar net metering in Tamil Nadu. How bi-directional meters work, roll-over credits, approvals & tariffs by IVR Energy.',
     h1: 'TANGEDCO Solar Net Metering in Tamil Nadu',
     tagline: 'The Complete Homeowner & Commercial Guide to Bi-Directional Net Metering in Tamil Nadu',

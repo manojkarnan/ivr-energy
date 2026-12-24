@@ -25,10 +25,10 @@ export async function generateMetadata({ params }) {
 
   const title = `${post.title} | IVR Energy`
   const description = post.excerpt || post.description || 'Expert solar energy guides, PM Surya Ghar subsidy details, and industrial solar engineering in Tamil Nadu by IVR Energy.'
-  const url = `https://ivrenergy.com/blog/${post.slug || slug}`
+  const url = `https://www.ivrenergy.com/blog/${post.slug || slug}`
   const imageUrl = post.coverImage?.startsWith('http')
     ? post.coverImage
-    : `https://ivrenergy.com${post.coverImage || '/projects/svs-1mw/1.jpg'}`
+    : `https://www.ivrenergy.com${post.coverImage || '/projects/svs-1mw/1.jpg'}`
 
   return {
     title,

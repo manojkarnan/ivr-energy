@@ -1025,7 +1025,7 @@ function FinalCTASection() {
                 <Link href="/contact">Talk to Expert</Link>
               </Button>
               <Button asChild variant="outline" className="bg-transparent border-white/20 hover:bg-white/10 text-white rounded-full px-8 h-14 text-base font-semibold backdrop-blur transition-all hover:scale-105">
-                <a href="tel:919047777936"><Phone className="mr-2 h-4 w-4" /> Call Now</a>
+                <a href="tel:+919047777936"><Phone className="mr-2 h-4 w-4" /> Call Now</a>
               </Button>
             </div>
           </div>

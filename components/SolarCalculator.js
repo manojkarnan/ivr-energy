@@ -1,5 +1,7 @@
 'use client'
 
+import { telHref, whatsappHref } from '@/lib/phone'
+
 import { useEffect, useState, useRef, useMemo } from 'react'
 import Link from 'next/link'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -616,7 +618,7 @@ export default function SolarCalculator() {
                       className="w-full h-12 rounded-2xl border-white/20 text-white bg-white/5 hover:bg-white/10 hover:text-white text-sm font-semibold transition-all"
                     >
                       <a
-                        href={`https://wa.me/${phoneRaw}?text=Hi%20IVR%20Energy%2C%20I%20used%20your%20interactive%20solar%20calculator.%20My%20details%3A%0A-%20Monthly%20Bill%3A%20%E2%82%B9${monthlyBill}%0A-%20Recommended%20System%3A%20${calcData.systemKW}kW%0A-%20Net%20Estimated%20Cost%3A%20%E2%82%B9${calcData.netCost}%0A-%20Expected%20Annual%20Savings%3A%20%E2%82%B9${calcData.annualSavings}%0APlease%20provide%20a%20formal%20quote.`}
+                        href={whatsappHref(phoneRaw, `Hi IVR Energy, I used your interactive solar calculator. My details:\n- Monthly Bill: ₹${monthlyBill}\n- Recommended System: ${calcData.systemKW}kW\n- Net Estimated Cost: ₹${calcData.netCost}\n- Expected Annual Savings: ₹${calcData.annualSavings}\nPlease provide a formal quote.`)}
                         target="_blank"
                         rel="noreferrer"
                       >
@@ -739,7 +741,7 @@ export default function SolarCalculator() {
                 <Link href="/#contact">Get Your Free Proposal</Link>
               </Button>
               <a
-                href={`tel:+${phoneRaw}`}
+                href={telHref(phoneRaw)}
                 className="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-neutral-300 hover:text-white px-6 py-3 rounded-full hover:bg-white/5 transition-colors"
               >
                 <PhoneCall className="h-4 w-4 text-[#ff5c5c]" /> Direct Call: {phoneDisplay}

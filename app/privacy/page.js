@@ -1,5 +1,7 @@
 'use client'
 
+import { telHref } from '@/lib/phone'
+
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { ShieldCheck, Lock, ArrowLeft, PhoneCall } from 'lucide-react'
@@ -153,7 +155,7 @@ export default function PrivacyPage() {
               <p><strong>IVR Energy (OPC) Private Limited</strong></p>
               <p>{companyNAP.address.fullFormatted}</p>
               <p>Email: <a href={`mailto:${email}`} className="text-[#D71920] font-semibold hover:underline">{email}</a></p>
-              <p>Phone: <a href={`tel:+${phoneRaw}`} className="text-[#D71920] font-semibold hover:underline">{phoneDisplay}</a></p>
+              <p>Phone: <a href={telHref(phoneRaw)} className="text-[#D71920] font-semibold hover:underline">{phoneDisplay}</a></p>
             </address>
           </section>
         </>

@@ -3,9 +3,9 @@
 > **IVR Energy (OPC) Private Limited** is a Chennai-headquartered Solar Engineering, Procurement, and Construction (EPC) company founded in 2014, delivering turnkey Residential, Commercial, and Industrial solar power plants across Tamil Nadu and India.
 
 Last Updated: December 2026
-Canonical Website: https://ivrenergy.com
-Summary File: https://ivrenergy.com/llms.txt
-Sitemap: https://ivrenergy.com/sitemap.xml
+Canonical Website: https://www.ivrenergy.com
+Summary File: https://www.ivrenergy.com/llms.txt
+Sitemap: https://www.ivrenergy.com/sitemap.xml
 
 ---
 
@@ -55,28 +55,28 @@ Sitemap: https://ivrenergy.com/sitemap.xml
 ---
 
 ## 4. Dedicated City & Topic Pages
-- https://ivrenergy.com/solar-panel-installation-chennai
-- https://ivrenergy.com/residential-solar-chennai
-- https://ivrenergy.com/commercial-solar-chennai
-- https://ivrenergy.com/industrial-solar-chennai
-- https://ivrenergy.com/3kw-solar-system-chennai
-- https://ivrenergy.com/5kw-solar-system-chennai
-- https://ivrenergy.com/solar-panel-price-chennai
-- https://ivrenergy.com/solar-subsidy-chennai
-- https://ivrenergy.com/pm-surya-ghar-chennai
-- https://ivrenergy.com/solar-net-metering-tamil-nadu
-- https://ivrenergy.com/best-solar-company-chennai
-- https://ivrenergy.com/rooftop-solar-chennai
-- https://ivrenergy.com/solar-epc-chennai
-- https://ivrenergy.com/100kw-solar-plant-cost
-- https://ivrenergy.com/solar-company-near-me-chennai
-- https://ivrenergy.com/solar-maintenance-chennai
-- https://ivrenergy.com/services/3kw-solar-system
-- https://ivrenergy.com/services/4kw-solar-system
-- https://ivrenergy.com/services/5kw-solar-system
-- https://ivrenergy.com/services/10kw-solar-system
-- https://ivrenergy.com/projects
-- https://ivrenergy.com/blog
-- https://ivrenergy.com/faqs
-- https://ivrenergy.com/about
-- https://ivrenergy.com/contact
+- https://www.ivrenergy.com/solar-panel-installation-chennai
+- https://www.ivrenergy.com/residential-solar-chennai
+- https://www.ivrenergy.com/commercial-solar-chennai
+- https://www.ivrenergy.com/industrial-solar-chennai
+- https://www.ivrenergy.com/3kw-solar-system-chennai
+- https://www.ivrenergy.com/5kw-solar-system-chennai
+- https://www.ivrenergy.com/solar-panel-price-chennai
+- https://www.ivrenergy.com/solar-subsidy-chennai
+- https://www.ivrenergy.com/pm-surya-ghar-chennai
+- https://www.ivrenergy.com/solar-net-metering-tamil-nadu
+- https://www.ivrenergy.com/best-solar-company-chennai
+- https://www.ivrenergy.com/rooftop-solar-chennai
+- https://www.ivrenergy.com/solar-epc-chennai
+- https://www.ivrenergy.com/100kw-solar-plant-cost
+- https://www.ivrenergy.com/solar-company-near-me-chennai
+- https://www.ivrenergy.com/solar-maintenance-chennai
+- https://www.ivrenergy.com/services/3kw-solar-system
+- https://www.ivrenergy.com/services/4kw-solar-system
+- https://www.ivrenergy.com/services/5kw-solar-system
+- https://www.ivrenergy.com/services/10kw-solar-system
+- https://www.ivrenergy.com/projects
+- https://www.ivrenergy.com/blog
+- https://www.ivrenergy.com/faqs
+- https://www.ivrenergy.com/about
+- https://www.ivrenergy.com/contact

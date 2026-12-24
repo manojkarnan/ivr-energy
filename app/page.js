@@ -1,5 +1,7 @@
 'use client'
 
+import { telHref, whatsappHref } from '@/lib/phone'
+
 import { useEffect, useRef, useState, useCallback } from 'react'
 
 import Link from 'next/link'
@@ -577,7 +579,7 @@ function Nav({ onQuote, content }) {
 
           <div className="hidden lg:flex items-center gap-3" >
 
-            <a href={`tel:+${phoneRaw}`} className="flex items-center gap-2 text-sm font-semibold text-neutral-800 hover:text-[#D71920] transition-colors" >
+            <a href={telHref(phoneRaw)} className="flex items-center gap-2 text-sm font-semibold text-neutral-800 hover:text-[#D71920] transition-colors" >
 
               <Phone className="h-4 w-4" /> {phoneDisplay}
 
@@ -711,7 +713,7 @@ function Nav({ onQuote, content }) {
 
               <div className="px-5 pb-4 pt-2 flex flex-col gap-2.5" >
 
-                <a href={`tel:+${phoneRaw}`} className="flex items-center gap-2 text-neutral-500 hover:text-neutral-800 transition-colors text-sm" >
+                <a href={telHref(phoneRaw)} className="flex items-center gap-2 text-neutral-500 hover:text-neutral-800 transition-colors text-sm" >
 
                   <Phone className="h-3.5 w-3.5" /> {phoneDisplay}
 
@@ -763,7 +765,7 @@ function Hero({ onQuote, content }) {
 
   const heroBadge = content?.heroBadge || 'Government Approved Solar EPC Company'
 
-  const headlineHtml = content?.heroHeadline || 'Powering India with <span class="text-gradient-red" >Clean, Smart</span> & <span class="text-gradient-red">Sustainable</span> Solar Energy'
+  const headlineHtml = content?.heroHeadline || 'Rooftop Solar in Chennai for Homes, Businesses and Industry'
 
   const subheadline = content?.heroSubheadline || 'Engineering • Procurement • Construction • Solar Consultancy • Turnkey EPC Solutions across Residential, Commercial & Industrial sectors.'
 
@@ -2269,7 +2271,7 @@ function Contact({ content }) {
           {/* Left Column: Contact Cards */}
           <div className="lg:col-span-2 space-y-4" >
             {/* Call Card */}
-            <a href={`tel:+${phoneRaw}`} className="block rounded-[24px] bg-[#ffffff] p-6 border border-neutral-200/80 shadow-[0_8px_25px_rgba(0,0,0,0.05)] transition-all" >
+            <a href={telHref(phoneRaw)} className="block rounded-[24px] bg-[#ffffff] p-6 border border-neutral-200/80 shadow-[0_8px_25px_rgba(0,0,0,0.05)] transition-all" >
               <div className="flex items-start gap-4" >
                 <div className="w-11 h-11 rounded-2xl bg-[#ffffff] text-[#D71920] border border-neutral-200/80 shadow-sm flex items-center justify-center flex-shrink-0" >
                   <PhoneCall className="h-5 w-5" />
@@ -2333,7 +2335,7 @@ function Contact({ content }) {
 
             {/* WhatsApp Card */}
 
-            <a href={`https://wa.me/${whatsapp}`} target="_blank" rel="noreferrer" className="block rounded-[24px] bg-[#ffffff] p-6 border border-neutral-200/80 shadow-[0_8px_25px_rgba(0,0,0,0.05)] transition-all" >
+            <a href={whatsappHref(whatsapp)} target="_blank" rel="noreferrer" className="block rounded-[24px] bg-[#ffffff] p-6 border border-neutral-200/80 shadow-[0_8px_25px_rgba(0,0,0,0.05)] transition-all" >
 
               <div className="flex items-start gap-4" >
 
@@ -2625,7 +2627,7 @@ function ParallaxMap({ content }) {
 
                 <a
 
-                  href={`tel:+${phoneRaw}`}
+                  href={telHref(phoneRaw)}
 
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-neutral-900 hover:bg-neutral-800 text-white px-6 py-3 text-sm font-semibold transition-all hover:scale-[1.02] active:scale-[0.98]"
 
@@ -2675,7 +2677,7 @@ function FloatingWhatsApp({ content }) {
 
   return (
 
-    <a href={`https://wa.me/${wa}?text=Hi%20IVR%20Energy,%20I%27d%20like%20a%20free%20solar%20quote.`} target="_blank" rel="noreferrer" className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 group" aria-label="Chat on WhatsApp" >
+    <a href={whatsappHref(wa, "Hi IVR Energy, I'd like a free solar quote.")} target="_blank" rel="noreferrer" className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 group" aria-label="Chat on WhatsApp" >
 
       <div className="absolute inset-0 rounded-full bg-green-500/40 blur-lg animate-pulse-glow" />
 
