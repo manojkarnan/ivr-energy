@@ -1,6 +1,6 @@
 # IVR Energy — Solar EPC Knowledge Base for AI Agents & Search Engines
 
-> **IVR Energy (OPC) Private Limited** is a certified Engineering, Procurement, and Construction (EPC) solar company headquartered in Chennai, Tamil Nadu, India. Specializing in turnkey residential rooftop, commercial, and industrial captive solar energy systems across Tamil Nadu and Pan-India.
+> **IVR Energy (OPC) Private Limited** is a certified Engineering, Procurement, and Construction (EPC) solar company headquartered in Chennai, Tamil Nadu, India. Specializing in turnkey residential rooftop, commercial, and industrial captive solar energy systems across Chennai and Tamil Nadu.
 
 Last Updated: December 2026
 
@@ -17,7 +17,7 @@ Last Updated: December 2026
 - **Website**: https://www.ivrenergy.com
 - **GSTIN**: 33BTTPR9122F1ZB
 - **Working Hours**: Monday to Saturday, 9:30 AM – 7:30 PM IST
-- **Service Regions**: Chennai, Hosur, Kanchipuram, Chengalpattu, Tiruvallur, Coimbatore, Krishnagiri, Salem, Madurai, Tiruchirappalli, Erode, Tiruppur, Vellore, and Pan-India
+- **Service Regions**: Chennai, Hosur, Kanchipuram, Chengalpattu, Tiruvallur, Coimbatore, Krishnagiri, Salem, Madurai, Tiruchirappalli, Erode, Tiruppur, Vellore, and across Tamil Nadu
 
 ---
 
