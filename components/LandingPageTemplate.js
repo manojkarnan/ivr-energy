@@ -80,6 +80,7 @@ export default function LandingPageTemplate({ page: initialPage }) {
         inLanguage: 'en-IN',
         isPartOf: { '@id': `${siteUrl}/#website` },
         about: { '@id': `${siteUrl}/#organization` },
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1'] },
       },
       {
         '@type': 'BreadcrumbList',

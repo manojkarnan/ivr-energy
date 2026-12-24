@@ -13,7 +13,8 @@ export async function generateMetadata({ params }) {
 
   const title = `${cap.kw} Rooftop Solar System Specifications & Price | IVR Energy Tamil Nadu`
   const description = `${cap.title}: Generates ${cap.dailyUnits}, requires ${cap.roofArea}, saves ${cap.monthlySavings}. Includes ${cap.badge}, Tier-1 TOPCon panels, net metering & 25-yr warranty.`
-  const url = `https://www.ivrenergy.com/services/${cap.slug}`
+  const canonicalBySlug = { '3kw-solar-system': 'https://www.ivrenergy.com/3kw-solar-system-chennai', '5kw-solar-system': 'https://www.ivrenergy.com/5kw-solar-system-chennai' }
+  const url = canonicalBySlug[cap.slug] || `https://www.ivrenergy.com/services/${cap.slug}`
 
   return {
     title,
