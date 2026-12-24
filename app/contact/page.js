@@ -1,5 +1,7 @@
 'use client'
 
+import { telHref, whatsappApiHref } from '@/lib/phone'
+
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
@@ -150,11 +152,11 @@ export default function ContactPage() {
             name: 'Contact IVR Energy',
             description:
               'Get in touch with IVR Energy for solar rooftop installations, turnkey EPC engineering, PM Surya Ghar subsidy processing, and site surveys in Tamil Nadu.',
-            url: 'https://ivrenergy.com/contact',
+            url: 'https://www.ivrenergy.com/contact',
             mainEntity: {
               '@type': 'LocalBusiness',
               name: 'IVR Energy',
-              image: 'https://ivrenergy.com/icon.png',
+              image: 'https://www.ivrenergy.com/icon.png',
               telephone: phone1,
               email: email1,
               priceRange: '₹₹₹',
@@ -235,7 +237,7 @@ export default function ContactPage() {
             <div className="space-y-2 pt-4 border-t border-neutral-100">
               <div className="flex items-center justify-between">
                 <a
-                  href={`tel:${phone1Raw}`}
+                  href={telHref(phone1Raw)}
                   className="font-mono text-sm font-semibold text-neutral-900 hover:text-[#D71920] transition-colors"
                 >
                   {phone1}
@@ -252,7 +254,7 @@ export default function ContactPage() {
 
               <div className="flex items-center justify-between">
                 <a
-                  href={`tel:${phone2Raw}`}
+                  href={telHref(phone2Raw)}
                   className="font-mono text-sm font-semibold text-neutral-900 hover:text-[#D71920] transition-colors"
                 >
                   {phone2}
@@ -334,7 +336,7 @@ export default function ContactPage() {
 
             <div className="pt-4 border-t border-neutral-100">
               <a
-                href={`https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent('Hello IVR Energy Team, I would like to inquire about a solar rooftop installation.')}`}
+                href={whatsappApiHref(whatsappNumber, 'Hello IVR Energy Team, I would like to inquire about a solar rooftop installation.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20ba5a] text-white text-xs font-bold rounded-xl h-10 transition-colors shadow-md"

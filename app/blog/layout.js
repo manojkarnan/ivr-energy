@@ -14,18 +14,18 @@ export const metadata = {
     'Solar Maintenance Tamil Nadu'
   ],
   alternates: {
-    canonical: 'https://ivrenergy.com/blog',
+    canonical: 'https://www.ivrenergy.com/blog',
   },
   openGraph: {
     title: 'Solar Energy Blog & Industry Insights | IVR Energy',
     description: 'Expert guides on PM Surya Ghar subsidies, commercial solar ROI, net-metering regulations, and rooftop solar engineering in Tamil Nadu.',
-    url: 'https://ivrenergy.com/blog',
+    url: 'https://www.ivrenergy.com/blog',
     siteName: 'IVR Energy',
     locale: 'en_IN',
     type: 'website',
     images: [
       {
-        url: 'https://ivrenergy.com/projects/svs-1mw/1.jpg',
+        url: 'https://www.ivrenergy.com/projects/svs-1mw/1.jpg',
         width: 1200,
         height: 630,
         alt: 'IVR Energy Solar Knowledge Hub & Blog',
@@ -36,7 +36,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Solar Energy Blog & Industry Insights | IVR Energy',
     description: 'Expert guides on PM Surya Ghar subsidies, commercial solar ROI, net-metering regulations, and rooftop solar engineering.',
-    images: ['https://ivrenergy.com/projects/svs-1mw/1.jpg'],
+    images: ['https://www.ivrenergy.com/projects/svs-1mw/1.jpg'],
     creator: '@ivrenergy',
   },
   robots: {

@@ -5030,7 +5030,7 @@ function BlogEditorModal({ blog, isNew, onSave, onClose, token }) {
     else if (snippet === 'table') {
       replacement = `\n\n| Specification | Details | Estimated Impact |\n| --- | --- | --- |\n| Module Type | Tier-1 N-Type TOPCon | 22.8% Efficiency |\n| Inverter | Grid-Tied Three Phase | 98.6% Conversion |\n| Net Metering | TANGEDCO Bi-Directional | Zero Bill Offset |\n\n`
     } else if (snippet === 'link') {
-      replacement = `[${selected || 'Link title'}](https://ivrenergy.com)`
+      replacement = `[${selected || 'Link title'}](https://www.ivrenergy.com)`
     }
 
     const newContent =

@@ -178,7 +178,7 @@ export default function BlogPostPage({ params }) {
             '@type': 'BlogPosting',
             headline: post.title,
             description: post.excerpt,
-            image: post.coverImage?.startsWith('http') ? post.coverImage : `https://ivrenergy.com${post.coverImage || '/projects/svs-1mw/1.jpg'}`,
+            image: post.coverImage?.startsWith('http') ? post.coverImage : `https://www.ivrenergy.com${post.coverImage || '/projects/svs-1mw/1.jpg'}`,
             datePublished: post.publishedAt,
             dateModified: post.updatedAt || post.publishedAt,
             inLanguage: 'en-IN',
@@ -194,12 +194,12 @@ export default function BlogPostPage({ params }) {
               name: 'IVR Energy',
               logo: {
                 '@type': 'ImageObject',
-                url: 'https://ivrenergy.com/icon.png',
+                url: 'https://www.ivrenergy.com/icon.png',
               },
             },
             mainEntityOfPage: {
               '@type': 'WebPage',
-              '@id': `https://ivrenergy.com/blog/${post.slug}`,
+              '@id': `https://www.ivrenergy.com/blog/${post.slug}`,
             },
           }),
         }}
@@ -217,19 +217,19 @@ export default function BlogPostPage({ params }) {
                 '@type': 'ListItem',
                 position: 1,
                 name: 'Home',
-                item: 'https://ivrenergy.com',
+                item: 'https://www.ivrenergy.com',
               },
               {
                 '@type': 'ListItem',
                 position: 2,
                 name: 'Solar Blog',
-                item: 'https://ivrenergy.com/blog',
+                item: 'https://www.ivrenergy.com/blog',
               },
               {
                 '@type': 'ListItem',
                 position: 3,
                 name: post.title,
-                item: `https://ivrenergy.com/blog/${post.slug}`,
+                item: `https://www.ivrenergy.com/blog/${post.slug}`,
               },
             ],
           }),
@@ -299,7 +299,7 @@ export default function BlogPostPage({ params }) {
                 {copied ? <Check className="h-3.5 w-3.5 text-green-400" /> : <Copy className="h-3.5 w-3.5" />}
               </button>
               <a
-                href={`https://api.whatsapp.com/send?text=${encodeURIComponent(`${post.title} - Read more: https://ivrenergy.com/blog/${post.slug}`)}`}
+                href={`https://api.whatsapp.com/send?text=${encodeURIComponent(`${post.title} - Read more: https://www.ivrenergy.com/blog/${post.slug}`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Share on WhatsApp"
@@ -308,7 +308,7 @@ export default function BlogPostPage({ params }) {
                 <MessageCircle className="h-3.5 w-3.5" />
               </a>
               <a
-                href={`https://www.linkedin.com/sharing/share-offsite/?url=https://ivrenergy.com/blog/${post.slug}`}
+                href={`https://www.linkedin.com/sharing/share-offsite/?url=https://www.ivrenergy.com/blog/${post.slug}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 title="Share on LinkedIn"

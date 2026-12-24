@@ -8,19 +8,19 @@ export const metadata = {
   keywords:
     'solar EPC projects, rooftop solar installations, solar power plants Tamil Nadu, industrial solar rooftop, commercial solar installation Chennai, turnkey solar EPC, solar panels India, ground mounted solar, IVR Energy projects',
   alternates: {
-    canonical: 'https://ivrenergy.com/projects',
+    canonical: 'https://www.ivrenergy.com/projects',
   },
   openGraph: {
     title: 'Solar EPC Projects & Rooftop Solar Installations | IVR Energy',
     description:
       'Explore completed solar EPC projects and rooftop solar installations across Tamil Nadu and Pan-India by IVR Energy.',
-    url: 'https://ivrenergy.com/projects',
+    url: 'https://www.ivrenergy.com/projects',
     siteName: 'IVR Energy',
     type: 'website',
     locale: 'en_IN',
     images: [
       {
-        url: 'https://ivrenergy.com/projects/svs-1mw/1.jpg',
+        url: 'https://www.ivrenergy.com/projects/svs-1mw/1.jpg',
         width: 1200,
         height: 630,
         alt: 'IVR Energy — 1 MW Industrial Solar Plant Project',
@@ -32,7 +32,7 @@ export const metadata = {
     title: 'Solar Projects Portfolio — IVR Energy EPC',
     description:
       'Browse 13+ completed solar installations by IVR Energy across India. From 10 KW rooftops to 1 MW industrial plants.',
-    images: ['https://ivrenergy.com/projects/svs-1mw/1.jpg'],
+    images: ['https://www.ivrenergy.com/projects/svs-1mw/1.jpg'],
   },
   robots: {
     index: true,
@@ -49,16 +49,16 @@ const projectsPageJsonLd = {
   name: 'Solar EPC Projects Portfolio — IVR Energy',
   description:
     'Complete portfolio of solar EPC projects by IVR Energy across India, including industrial, commercial and residential solar installations.',
-  url: 'https://ivrenergy.com/projects',
+  url: 'https://www.ivrenergy.com/projects',
   isPartOf: {
     '@type': 'WebSite',
     name: 'IVR Energy',
-    url: 'https://ivrenergy.com',
+    url: 'https://www.ivrenergy.com',
   },
   provider: {
     '@type': 'LocalBusiness',
     name: 'IVR Energy',
-    url: 'https://ivrenergy.com',
+    url: 'https://www.ivrenergy.com',
     telephone: companyNAP.phone,
     address: {
       '@type': 'PostalAddress',
@@ -89,7 +89,7 @@ const projectsPageJsonLd = {
           name: '1 MW Industrial Solar Plant — SVS, Vandavasi',
           description:
             '1 MW ground-mounted industrial solar plant installed for SVS in Vandavasi, Tamil Nadu by IVR Energy.',
-          image: 'https://ivrenergy.com/projects/svs-1mw/1.jpg',
+          image: 'https://www.ivrenergy.com/projects/svs-1mw/1.jpg',
         },
       },
       {
@@ -100,7 +100,7 @@ const projectsPageJsonLd = {
           name: '1 MW Solar Rooftop — TPI, Avadi Chennai',
           description:
             '1 MW solar rooftop installation for TPI in Avadi, Chennai by IVR Energy.',
-          image: 'https://ivrenergy.com/projects/tpi-1mw/1.jpeg',
+          image: 'https://www.ivrenergy.com/projects/tpi-1mw/1.jpeg',
         },
       },
       {
@@ -111,7 +111,7 @@ const projectsPageJsonLd = {
           name: '500 KW Solar Rooftop — TPI, Thiruthani',
           description:
             '500 KW solar rooftop system installed for TPI in Thiruthani by IVR Energy.',
-          image: 'https://ivrenergy.com/projects/tpi-500kw/1.jpg',
+          image: 'https://www.ivrenergy.com/projects/tpi-500kw/1.jpg',
         },
       },
     ],
@@ -126,13 +126,13 @@ const breadcrumbJsonLd = {
       '@type': 'ListItem',
       position: 1,
       name: 'Home',
-      item: 'https://ivrenergy.com',
+      item: 'https://www.ivrenergy.com',
     },
     {
       '@type': 'ListItem',
       position: 2,
       name: 'Projects',
-      item: 'https://ivrenergy.com/projects',
+      item: 'https://www.ivrenergy.com/projects',
     },
   ],
 }

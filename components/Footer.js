@@ -1,7 +1,8 @@
 'use client'
 
+import { telHref, whatsappHref } from '@/lib/phone'
+
 import Link from 'next/link'
-import { useRouter, usePathname } from 'next/navigation'
 import { Phone, Mail, MapPin, Linkedin, Instagram, Facebook, Youtube, MessageCircle, ArrowUpRight } from 'lucide-react'
 import { companyNAP } from '@/data/companyStats'
 
@@ -35,9 +36,6 @@ const SERVICES_LIST = [
 ]
 
 export default function Footer({ content }) {
-  const router = useRouter()
-  const pathname = usePathname()
-  const isHomePage = pathname === '/'
   const phoneDisplay = content?.contact?.phone || companyNAP.phone
   const phoneRaw = content?.contact?.phoneRaw || companyNAP.phoneRaw
   const secondaryPhoneDisplay = content?.contact?.secondaryPhone || companyNAP.secondaryPhone
@@ -80,18 +78,6 @@ export default function Footer({ content }) {
                   </Link>
                 </li>
               ))}
-              {isHomePage && (
-                <li>
-                  <button
-                    type="button"
-                    onDoubleClick={() => router.push('/adminivr')}
-                    className="hover:text-[#D71920] transition-colors text-xs text-neutral-500 cursor-pointer select-none text-left bg-transparent border-0 p-0"
-                    title="Double click to open Admin Panel"
-                  >
-                    Admin Panel
-                  </button>
-                </li>
-              )}
             </ul>
           </div>
 
@@ -141,11 +127,11 @@ export default function Footer({ content }) {
                   </li>
                 )}
               </ul>
-              <a href={`tel:+${phoneRaw}`} className="text-sm text-white font-semibold hover:underline block mt-1.5">
+              <a href={telHref(phoneRaw)} className="text-sm text-white font-semibold hover:underline block mt-1.5">
                 {phoneDisplay}
               </a>
               {secondaryPhoneDisplay && (
-                <a href={`tel:+${secondaryPhoneRaw}`} className="text-sm text-white font-semibold hover:underline block mt-1">
+                <a href={telHref(secondaryPhoneRaw)} className="text-sm text-white font-semibold hover:underline block mt-1">
                   {secondaryPhoneDisplay}
                 </a>
               )}
@@ -192,7 +178,7 @@ export default function Footer({ content }) {
                   </a>
                 )}
                 <a
-                  href={`https://wa.me/${phoneRaw}`}
+                  href={whatsappHref(phoneRaw)}
                   target="_blank"
                   rel="noreferrer"
                   className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white hover:bg-[#25D366] hover:shadow-lg hover:shadow-[#25D366]/30 transition-all hover:scale-105"
@@ -261,9 +247,9 @@ export default function Footer({ content }) {
 
         {/* Giant Display Brand Logo Typography Watermark */}
         <div className="mt-6 pt-4 border-t border-white/5 text-center relative z-10 overflow-hidden">
-          <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-b from-white/20 via-white/10 to-transparent uppercase select-none leading-none py-2">
+          <p aria-hidden="true" className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-b from-white/20 via-white/10 to-transparent uppercase select-none leading-none py-2">
             IVR ENERGY
-          </h1>
+          </p>
         </div>
       </div>
     </footer>

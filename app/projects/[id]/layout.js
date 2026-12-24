@@ -1,5 +1,6 @@
 import Script from 'next/script'
 import { readDb } from '@/lib/jsonDb'
+import { siteUrl } from '@/lib/site'
 
 function getProjectCapacityInKw(p) {
   const mwMatch = p.title.match(/(\d+(?:\.\d+)?)\s*MW/i)
@@ -15,7 +16,7 @@ function getProjectCapacityInKw(p) {
 
 export async function generateMetadata({ params }) {
   const { id } = await params
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ivrenergy.com'
+  const baseUrl = siteUrl
 
   try {
     const db = await readDb()
@@ -89,7 +90,7 @@ export async function generateMetadata({ params }) {
 
 export default async function ProjectDetailLayout({ children, params }) {
   const { id } = await params
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ivrenergy.com'
+  const baseUrl = siteUrl
 
   let projectJsonLd = null
   let breadcrumbJsonLd = null

@@ -1,5 +1,7 @@
 'use client'
 
+import { telHref } from '@/lib/phone'
+
 import { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
@@ -230,7 +232,7 @@ export default function Navbar({ onQuote, content }) {
           {/* Desktop CTA & Phone */}
           <div className="hidden lg:flex items-center gap-4">
             <a
-              href={`tel:+${phoneRaw}`}
+              href={telHref(phoneRaw)}
               className="flex items-center gap-2 text-xs font-semibold text-neutral-800 hover:text-[#D71920] transition-colors"
             >
               <Phone className="h-3.5 w-3.5" /> {phoneDisplay}
@@ -327,7 +329,7 @@ export default function Navbar({ onQuote, content }) {
               {/* Phone Line & CTA Button */}
               <div className="pt-2 border-t border-neutral-100 flex flex-col gap-3">
                 <a
-                  href={`tel:+${phoneRaw}`}
+                  href={telHref(phoneRaw)}
                   className="flex items-center gap-2.5 text-neutral-600 hover:text-neutral-900 transition-colors text-sm font-medium"
                 >
                   <Phone className="h-4 w-4 text-neutral-400" />

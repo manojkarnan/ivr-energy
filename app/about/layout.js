@@ -1,6 +1,6 @@
 import { companyStats, companyNAP } from '@/data/companyStats'
+import { siteUrl } from '@/lib/site'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ivrenergy.com'
 
 export const metadata = {
   title: 'About IVR Energy | Premier Solar EPC Company in Tamil Nadu & India',

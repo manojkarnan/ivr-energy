@@ -7,12 +7,12 @@ export const metadata = {
   title: pageData.metaTitle,
   description: pageData.metaDescription,
   alternates: {
-    canonical: `https://ivrenergy.com/${pageData.slug}`,
+    canonical: `https://www.ivrenergy.com/${pageData.slug}`,
   },
   openGraph: {
     title: pageData.metaTitle,
     description: pageData.metaDescription,
-    url: `https://ivrenergy.com/${pageData.slug}`,
+    url: `https://www.ivrenergy.com/${pageData.slug}`,
     siteName: 'IVR Energy',
     type: 'website',
     images: [{ url: '/ivr-logo.webp', width: 1200, height: 630, alt: pageData.h1 }],

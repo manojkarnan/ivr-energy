@@ -1,5 +1,7 @@
 'use client'
 
+import { telHref } from '@/lib/phone'
+
 import { useEffect, useState, useMemo } from 'react'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
@@ -258,7 +260,7 @@ export default function FAQsPage() {
                 <Link href="/contact">Talk to an Engineer</Link>
               </Button>
               <a
-                href={`tel:+${phoneRaw}`}
+                href={telHref(phoneRaw)}
                 className="flex items-center gap-2 text-sm font-semibold text-neutral-300 hover:text-white transition-colors py-2"
               >
                 <PhoneCall className="h-4 w-4 text-[#D71920]" /> Call Direct: {phoneDisplay}
@@ -280,7 +282,7 @@ export default function FAQsPage() {
         <div className="mx-auto max-w-4xl px-4 pb-4 pointer-events-auto">
           <div className="flex items-center justify-between gap-3 bg-neutral-950/90 backdrop-blur-xl border border-white/10 rounded-2xl px-5 py-3 shadow-[0_-4px_30px_rgba(0,0,0,0.4)]">
             <a
-              href={`tel:+${phoneRaw}`}
+              href={telHref(phoneRaw)}
               className="flex items-center gap-2.5 text-white hover:text-[#D71920] transition-colors min-w-0"
             >
               <span className="flex-shrink-0 w-9 h-9 rounded-xl bg-[#D71920]/15 border border-[#D71920]/30 flex items-center justify-center">
