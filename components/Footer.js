@@ -9,7 +9,7 @@ import { companyNAP } from '@/data/companyStats'
 const QUICK_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'Services', href: '/services' },
-  { label: 'Solutions', href: '/#solutions' },
+  { label: 'Solutions', href: '/solutions' },
   { label: 'Projects', href: '/projects' },
   { label: 'Blog', href: '/blog' },
   { label: 'FAQs', href: '/faqs' },
@@ -33,6 +33,9 @@ const SERVICES_LIST = [
   { label: 'Industrial Solar Plants', href: '/industrial-solar-chennai' },
   { label: 'PM Surya Ghar Subsidy', href: '/pm-surya-ghar-chennai' },
   { label: 'TANGEDCO Net Metering', href: '/solar-net-metering-tamil-nadu' },
+  { label: 'Rooftop Solar Chennai', href: '/rooftop-solar-chennai' },
+  { label: 'Solar EPC Chennai', href: '/solar-epc-chennai' },
+  { label: 'Solar Maintenance', href: '/solar-maintenance-chennai' },
 ]
 
 export default function Footer({ content }) {
