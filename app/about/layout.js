@@ -23,7 +23,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'About IVR Energy | Premier Solar EPC Company in Tamil Nadu & India',
-    description: `${companyStats.experience} of engineering rigor, Tier-1 hardware, DISCOM net-metering clearance, and ${companyStats.projects} successful rooftop and MW-scale solar power plants across India.`,
+    description: `${companyStats.experience} of engineering rigor, Tier-1 hardware, DISCOM net-metering clearance, and ${companyStats.projects} successful rooftop and MW-scale solar power plants across Tamil Nadu.`,
     url: `${siteUrl}/about`,
     siteName: 'IVR Energy',
     locale: 'en_IN',
@@ -93,7 +93,7 @@ const aboutJsonLd = {
         '@id': `${siteUrl}/#organization`,
         name: 'IVR Energy',
         legalName: 'IVR Energy (OPC) Private Limited',
-        foundingDate: '2014',
+        foundingDate: '2018',
         slogan: 'Engineering renewable power with clarity, precision, and integrity.',
         telephone: companyNAP.phone,
         email: companyNAP.primaryEmail,

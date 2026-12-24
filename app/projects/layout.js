@@ -4,7 +4,7 @@ import { companyNAP } from '@/data/companyStats'
 export const metadata = {
   title: 'Solar EPC Projects & Rooftop Solar Installations | IVR Energy',
   description:
-    'Explore completed solar EPC projects and rooftop solar installations across Tamil Nadu and Pan-India by IVR Energy — from residential rooftop solar to 10 MW industrial solar power plants.',
+    'Explore completed solar EPC projects and rooftop solar installations across Chennai and Tamil Nadu by IVR Energy — from residential rooftop solar to 10 MW industrial solar power plants.',
   keywords:
     'solar EPC projects, rooftop solar installations, solar power plants Tamil Nadu, industrial solar rooftop, commercial solar installation Chennai, turnkey solar EPC, solar panels India, ground mounted solar, IVR Energy projects',
   alternates: {
@@ -13,7 +13,7 @@ export const metadata = {
   openGraph: {
     title: 'Solar EPC Projects & Rooftop Solar Installations | IVR Energy',
     description:
-      'Explore completed solar EPC projects and rooftop solar installations across Tamil Nadu and Pan-India by IVR Energy.',
+      'Explore completed solar EPC projects and rooftop solar installations across Chennai and Tamil Nadu by IVR Energy.',
     url: 'https://www.ivrenergy.com/projects',
     siteName: 'IVR Energy',
     type: 'website',
@@ -31,7 +31,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Solar Projects Portfolio — IVR Energy EPC',
     description:
-      'Browse 13+ completed solar installations by IVR Energy across India. From 10 KW rooftops to 1 MW industrial plants.',
+      'Browse 13+ completed solar installations by IVR Energy across Tamil Nadu. From 10 KW rooftops to 1 MW industrial plants.',
     images: ['https://www.ivrenergy.com/projects/svs-1mw/1.jpg'],
   },
   robots: {
@@ -48,7 +48,7 @@ const projectsPageJsonLd = {
   '@type': 'CollectionPage',
   name: 'Solar EPC Projects Portfolio — IVR Energy',
   description:
-    'Complete portfolio of solar EPC projects by IVR Energy across India, including industrial, commercial and residential solar installations.',
+    'Complete portfolio of solar EPC projects by IVR Energy across Tamil Nadu, including industrial, commercial and residential solar installations.',
   url: 'https://www.ivrenergy.com/projects',
   isPartOf: {
     '@type': 'WebSite',

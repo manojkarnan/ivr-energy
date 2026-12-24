@@ -1,6 +1,6 @@
 # IVR Energy — Comprehensive Solar EPC Reference (llms-full.txt)
 
-> **IVR Energy (OPC) Private Limited** is a Chennai-headquartered Solar Engineering, Procurement, and Construction (EPC) company founded in 2014, delivering turnkey Residential, Commercial, and Industrial solar power plants across Tamil Nadu and India.
+> **IVR Energy (OPC) Private Limited** is a Chennai-headquartered Solar Engineering, Procurement, and Construction (EPC) company founded in 2018, delivering turnkey Residential, Commercial, and Industrial solar power plants across Chennai and Tamil Nadu.
 
 Last Updated: December 2026
 Canonical Website: https://www.ivrenergy.com
@@ -12,7 +12,8 @@ Sitemap: https://www.ivrenergy.com/sitemap.xml
 ## 1. Verified Entity & Contact Details
 - **Legal Entity**: IVR Energy (OPC) Private Limited
 - **Brand Name**: IVR Energy
-- **Founding Year**: 2014 (14+ Years Experience)
+- **Founding Year**: 2018
+- **Experience**: 14+ years
 - **Installed Capacity**: 15+ MW
 - **Projects Delivered**: 300+
 - **Happy Clients**: 300+
