@@ -32,7 +32,7 @@ const SERVICES_LIST = [
   { label: 'Commercial Solar Rooftop', href: '/commercial-solar-chennai' },
   { label: 'Industrial Solar Plants', href: '/industrial-solar-chennai' },
   { label: 'PM Surya Ghar Subsidy', href: '/pm-surya-ghar-chennai' },
-  { label: 'TANGEDCO Net Metering', href: '/solar-net-metering-tamil-nadu' },
+  { label: 'TNPDCL (formerly TNPDCL) Net Metering', href: '/solar-net-metering-tamil-nadu' },
   { label: 'Rooftop Solar Chennai', href: '/rooftop-solar-chennai' },
   { label: 'Solar EPC Chennai', href: '/solar-epc-chennai' },
   { label: 'Solar Maintenance', href: '/solar-maintenance-chennai' },

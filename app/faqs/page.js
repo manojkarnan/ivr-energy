@@ -114,7 +114,7 @@ export default function FAQsPage() {
           )}
 
           <p className="mt-6 text-lg sm:text-xl text-neutral-600 font-light max-w-4xl leading-relaxed">
-            {content?.faqPageSubtitle || 'Direct, expert answers on solar system pricing in Chennai, PM Surya Ghar ₹78,000 subsidies, TANGEDCO net metering, and turnkey EPC engineering.'}
+            {content?.faqPageSubtitle || 'Direct, expert answers on solar system pricing in Chennai, PM Surya Ghar ₹78,000 subsidies, TNPDCL (formerly TNPDCL) net metering, and turnkey EPC engineering.'}
           </p>
 
           {/* Search Input Box (Clean Light Card Design) */}

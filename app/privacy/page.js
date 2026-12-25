@@ -100,7 +100,7 @@ export default function PrivacyPage() {
             <ul className="list-disc pl-6 space-y-2 text-neutral-600">
               <li>Generating accurate solar DPR proposals, system sizing, and financial payback estimates</li>
               <li>Filing official PM Surya Ghar subsidy applications on government portals</li>
-              <li>Submitting net-metering applications with DISCOM nodal officers (e.g., TANGEDCO)</li>
+              <li>Submitting net-metering applications with DISCOM nodal officers (e.g., TNPDCL (formerly TNPDCL))</li>
               <li>Setting up cloud-based smart inverter monitoring accounts for your system</li>
               <li>Communicating project execution updates, O&M service alerts, and support responses</li>
             </ul>

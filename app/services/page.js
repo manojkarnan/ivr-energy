@@ -90,9 +90,9 @@ const SERVICES = [
   {
     icon: Handshake,
     title: 'Government Approvals',
-    desc: 'Subsidy applications, TANGEDCO net-metering & policy compliance.',
+    desc: 'Subsidy applications, TNPDCL (formerly TNPDCL) net-metering & policy compliance.',
     features: ['DISCOM Liaison', 'Net Metering', 'Subsidy Processing', 'Regulatory Compliance'],
-    longDesc: 'Zero-hassle administrative paperwork. Our dedicated liaison team manages TANGEDCO / DISCOM net-metering applications, CEIG safety inspection approvals, grid connectivity agreements, and government subsidy disbursal.'
+    longDesc: 'Zero-hassle administrative paperwork. Our dedicated liaison team manages TNPDCL / DISCOM net-metering applications, CEIG safety inspection approvals, grid connectivity agreements, and government subsidy disbursal.'
   },
   {
     icon: Wrench,
@@ -287,7 +287,7 @@ function HeroSection({ content }) {
       {/* Background image */}
       <div className="absolute inset-0">
         <img
-          src={content?.heroImage || "https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=2072"}
+          src={content?.heroImage && !content.heroImage.includes("unsplash.com") ? content.heroImage : "/projects/svs-1mw/1.jpg"}
           alt="Solar farm"
           className="w-full h-full object-cover"
           fetchPriority="high"

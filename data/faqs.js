@@ -33,7 +33,7 @@ export const DEFAULT_FAQS = [
 • **Gross Turnkey Price:** ₹1,80,000 – ₹2,20,000 (includes Tier-1 modules, DCR cells, grid-tie inverter, elevated structure, AC/DC DB, bi-directional metering support & CEIG certification).
 • **PM Surya Ghar Direct Subsidy:** ₹78,000 (credited directly to your bank account).
 • **Net Out-of-Pocket Cost:** ₹1,02,000 – ₹1,42,000.
-• **Typical Payback Period:** 3.2 to 4 years based on TANGEDCO domestic tariffs.
+• **Typical Payback Period:** payback varies by tariff, subsidy, system cost and usage; the homepage calculator shows its assumptions.
 
 *Note: Final pricing depends on structural height requirements, rooftop cable run length, and whether premium bifacial glass-to-glass panels are selected.*`,
     lastUpdated: '2026',
@@ -42,7 +42,7 @@ export const DEFAULT_FAQS = [
     id: 'cost-5kw-chennai',
     category: 'Cost',
     q: 'How much does a 5 kW solar system cost in Chennai and Tamil Nadu?',
-    directAnswer: 'A 5 kW on-grid solar system in Chennai costs between ₹2,90,000 and ₹3,50,000 before subsidy. Under the PM Surya Ghar scheme, the maximum residential central subsidy is capped at ₹78,000, bringing the net effective price to approximately ₹2,12,000 to ₹2,72,000 with complete TANGEDCO net metering approval.',
+    directAnswer: 'A 5 kW on-grid solar system in Chennai costs between ₹2,90,000 and ₹3,50,000 before subsidy. Under the PM Surya Ghar scheme, the maximum residential central subsidy is capped at ₹78,000, bringing the net effective price to approximately ₹2,12,000 to ₹2,72,000 with complete TNPDCL (formerly TNPDCL) net metering approval.',
     details: `**5 kW Investment Overview:**
 • **Gross Turnkey Cost:** ₹2,90,000 – ₹3,50,000.
 • **Central Subsidy (Capped at 3 kW+):** ₹78,000.
@@ -56,13 +56,13 @@ export const DEFAULT_FAQS = [
     id: 'cost-10kw-commercial',
     category: 'Cost',
     q: 'How much does a 10 kW commercial solar system cost in Tamil Nadu?',
-    directAnswer: 'A 10 kW commercial on-grid solar system in Tamil Nadu costs between ₹5,20,000 and ₹6,50,000 before taxes. While central residential subsidies do not apply to commercial meters, commercial enterprises can claim 40% Accelerated Depreciation (AD) and 18% GST input tax credit, recovering over 35% of system cost in tax savings within year one.',
+    directAnswer: 'A 10 kW commercial on-grid solar system in Tamil Nadu costs between ₹5,20,000 and ₹6,50,000 before taxes. While central residential subsidies do not apply to commercial meters, commercial enterprises can claim 40% Accelerated Depreciation (AD) and GST input credit where eligible, with tax benefits subject to eligibility and professional tax advice.',
     details: `**Commercial Financial Benefits:**
 • **Turnkey 10 kW EPC Cost:** ₹5,20,000 – ₹6,50,000.
 • **Tax Deduction Benefit:** 40% Accelerated Depreciation under Section 32 of Income Tax Act.
-• **GST Input Credit:** 18% input credit eligible for registered businesses.
+• **GST Input Credit:** Only where eligible; confirm rate and ITC with your accountant.
 • **Monthly Power Generation:** 1,200 – 1,350 units (kWh).
-• **Monthly Tariff Savings:** ₹10,000 – ₹14,000 under TANGEDCO Commercial LT Tariff (Tariff V).
+• **Monthly Tariff Savings:** ₹10,000 – ₹14,000 under TNPDCL Commercial LT Tariff (Tariff V).
 • **ROI / Payback:** 2.8 to 3.5 years.`,
     lastUpdated: '2026',
   },
@@ -70,7 +70,7 @@ export const DEFAULT_FAQS = [
     id: 'cost-battery-storage',
     category: 'Cost',
     q: 'How much extra does battery storage (Hybrid Solar) cost compared to On-Grid?',
-    directAnswer: 'Adding lithium-ion battery storage (Hybrid solar) increases the total system cost by ₹1,20,000 to ₹2,00,000 for a 5 kWh to 10 kWh backup bank. A hybrid solar inverter plus lithium battery ensures uninterrupted electricity during power outages while still exporting surplus daytime generation to TANGEDCO through net metering.',
+    directAnswer: 'Adding lithium-ion battery storage (Hybrid solar) increases the total system cost by ₹1,20,000 to ₹2,00,000 for a 5 kWh to 10 kWh backup bank. A hybrid solar inverter plus lithium battery ensures uninterrupted electricity during power outages while still exporting surplus daytime generation to TNPDCL through net metering.',
     details: `**Hybrid Solar Comparison:**
 • **On-Grid System (No Battery):** Lowest cost, maximum ROI, shuts off during grid power cuts for lineworker safety.
 • **Hybrid System (With Battery):** Provides 4–8 hours of seamless battery backup for lights, fans, refrigerators, and WiFi during grid blackouts.
@@ -81,12 +81,12 @@ export const DEFAULT_FAQS = [
     id: 'cost-hidden-charges-breakdown',
     category: 'Cost',
     q: 'Are there any hidden costs in an IVR Energy turnkey rooftop solar installation?',
-    directAnswer: 'No, IVR Energy quotations are 100% all-inclusive with zero hidden costs. Every turnkey proposal includes Tier-1 solar modules, on-grid string inverter, hot-dip galvanized mounting structures, AC/DC distribution boxes with surge arrestors, chemical earthing pits, bi-directional net meter liaison, TANGEDCO application fees, site transport, and installation labor.',
+    directAnswer: 'No, IVR Energy quotations are 100% all-inclusive with zero hidden costs. Every turnkey proposal includes Tier-1 solar modules, on-grid string inverter, hot-dip galvanized mounting structures, AC/DC distribution boxes with surge arrestors, chemical earthing pits, bi-directional net meter liaison, TNPDCL application fees, site transport, and installation labor.',
     details: `**What is Included in Turnkey EPC:**
 • **Hardware & Modules:** BIS & MNRE approved Tier-1 DCR solar panels.
 • **Electrical BOS:** Polycab / Siechem copper DC cables, MC4 connectors, IP65 AC/DC DB boxes.
 • **Earthing & Lightning:** Dedicated 3-pit chemical earthing and Class-A lightning arrestor.
-• **Utility Coordination:** End-to-end liaison with local TANGEDCO section offices for net meter sanction.`,
+• **Utility Coordination:** End-to-end liaison with local TNPDCL section offices for net meter sanction.`,
     lastUpdated: '2026',
   },
 
@@ -97,7 +97,7 @@ export const DEFAULT_FAQS = [
     id: 'subsidy-pm-surya-ghar-78000',
     category: 'Subsidy',
     q: 'Can I get ₹78,000 under PM Surya Ghar Muft Bijli Yojana?',
-    directAnswer: 'Yes. Every individual residential homeowner with an active domestic TANGEDCO electricity connection is eligible for a direct bank transfer (DBT) subsidy of up to ₹78,000 for installing a rooftop solar system of 3 kW or higher. The subsidy is credited directly to your bank account within 30 to 45 days after net meter commissioning.',
+    directAnswer: 'Yes. Every individual residential homeowner with an active domestic TNPDCL electricity connection is eligible for a direct bank transfer (DBT) subsidy of up to ₹78,000 for installing a rooftop solar system of 3 kW or higher. The subsidy is credited directly to your bank account within 30 to 45 days after net meter commissioning.',
     details: `**PM Surya Ghar Subsidy Slabs (Updated 2026):**
 • **1 kW System:** ₹30,000 central subsidy.
 • **2 kW System:** ₹60,000 central subsidy.
@@ -111,9 +111,9 @@ export const DEFAULT_FAQS = [
     id: 'subsidy-documents-required',
     category: 'Subsidy',
     q: 'What documents are required to apply for the PM Surya Ghar solar subsidy?',
-    directAnswer: 'To apply for the PM Surya Ghar subsidy in Tamil Nadu, you need: 1) Latest TANGEDCO electricity bill copy, 2) Aadhaar card of the electricity account holder, 3) Bank account passbook or cancelled cheque with matching name and IFSC code, and 4) Roof ownership proof or latest property tax receipt.',
+    directAnswer: 'To apply for the PM Surya Ghar subsidy in Tamil Nadu, you need: 1) Latest TNPDCL electricity bill copy, 2) Aadhaar card of the electricity account holder, 3) Bank account passbook or cancelled cheque with matching name and IFSC code, and 4) Roof ownership proof or latest property tax receipt.',
     details: `**Step-by-Step Document Checklist:**
-1. **Electricity Bill:** Recent paid TANGEDCO consumer receipt showing Service Number.
+1. **Electricity Bill:** Recent paid TNPDCL consumer receipt showing Service Number.
 2. **Aadhaar Card:** Linked to the mobile number used on the National Solar Portal.
 3. **Bank Details:** Cancelled cheque or front page of passbook for DBT subsidy transfer.
 4. **Passport Photo:** Digital copy for portal registration.
@@ -148,34 +148,34 @@ export const DEFAULT_FAQS = [
     id: 'subsidy-credit-timeline',
     category: 'Subsidy',
     q: 'How long does it take for the PM Surya Ghar ₹78,000 subsidy to reach my bank account?',
-    directAnswer: 'The central subsidy amount is credited via Direct Benefit Transfer (DBT) into your bank account within 30 to 45 calendar days after TANGEDCO completes bidirectional net meter installation, site inspection, and commissioning certificate upload on the National Solar Portal.',
+    directAnswer: 'The central subsidy amount is credited via Direct Benefit Transfer (DBT) into your bank account within 30 to 45 calendar days after TNPDCL completes bidirectional net meter installation, site inspection, and commissioning certificate upload on the National Solar Portal.',
     details: `**Subsidy Disbursement Process:**
 • **Stage 1:** Installation and meter commissioning completed by IVR Energy.
-• **Stage 2:** Joint inspection and commissioning certificate generation by TANGEDCO AE.
+• **Stage 2:** Joint inspection and commissioning certificate generation by TNPDCL AE.
 • **Stage 3:** Submission of bank account details and geo-tagged site photographs on National Portal.
 • **Stage 4:** Direct DBT release by Ministry of New and Renewable Energy (MNRE).`,
     lastUpdated: '2026',
   },
 
   /* ─────────────────────────────────────────────────────────────
-     3. TANGEDCO NET METERING (5 Questions)
+     3. TNPDCL NET METERING (5 Questions)
      ───────────────────────────────────────────────────────────── */
   {
     id: 'net-metering-tangedco-process',
     category: 'Net Metering',
-    q: 'How does TANGEDCO net metering work in Tamil Nadu?',
-    directAnswer: 'TANGEDCO net metering replaces your existing meter with a bi-directional smart meter that records both electricity imported from the grid and surplus solar electricity exported to the grid. At the end of each billing cycle, you are billed only for the net difference (Import minus Export). Surplus units roll over as bill credits.',
+    q: 'How does TNPDCL net metering work in Tamil Nadu?',
+    directAnswer: 'TNPDCL net metering replaces your existing meter with a bi-directional smart meter that records both electricity imported from the grid and surplus solar electricity exported to the grid. At the end of each billing cycle, you are billed only for the net difference (Import minus Export). Surplus units roll over as bill credits.',
     details: `**Net Metering Mechanism:**
 • **Daytime Export:** When your rooftop generates more power than your home uses, surplus units flow into the TNEB grid.
 • **Nighttime Import:** At night, your home pulls power from the grid as usual.
-• **Bi-Monthly Settlement:** TANGEDCO calculates *Net Consumption = Total Imported kWh - Total Exported kWh*.
+• **Bi-Monthly Settlement:** TNPDCL calculates *Net Consumption = Total Imported kWh - Total Exported kWh*.
 • **Banking / Roll-over:** If you generate more than you consume in a billing cycle, positive unit credits are banked and deducted from your subsequent electricity bills.`,
     lastUpdated: '2026',
   },
   {
     id: 'zero-eb-bill-solar',
     category: 'Net Metering',
-    q: 'Can rooftop solar reduce my TANGEDCO EB bill to zero?',
+    q: 'Can rooftop solar reduce my TNPDCL EB bill to zero?',
     directAnswer: 'Yes. An accurately sized rooftop solar system can reduce your energy consumption charges to zero by generating 100% of your bimonthly units. However, your electricity bill will still carry a small non-negotiable statutory fixed charge (typically ₹50 to ₹150 per billing cycle) as mandated by TNERC for grid connection maintenance.',
     details: `**How Zero-Bill is Achieved:**
 • **System Sizing:** If your bimonthly consumption is 800 units, a 3 kW to 4 kW system generating ~400 units/month (800 units/bimonthly) covers all unit charges.
@@ -186,13 +186,13 @@ export const DEFAULT_FAQS = [
   {
     id: 'net-metering-approval-time',
     category: 'Net Metering',
-    q: 'How long does TANGEDCO net metering approval take in Chennai?',
-    directAnswer: 'TANGEDCO net metering approval and bi-directional meter installation generally take 15 to 30 working days from the date of online application submission on the National Solar Portal and DISCOM portal. IVR Energy liaises directly with local Assistant Engineers (AE) and executive engineers to expedite inspection and meter commissioning.',
+    q: 'How long does TNPDCL net metering approval take in Chennai?',
+    directAnswer: 'TNPDCL net metering approval and bi-directional meter installation generally take 15 to 30 working days from the date of online application submission on the National Solar Portal and DISCOM portal. IVR Energy liaises directly with local Assistant Engineers (AE) and executive engineers to expedite inspection and meter commissioning.',
     details: `**Milestone Timeline:**
 • **Day 1–3:** Site feasibility study and portal application filing.
 • **Day 5–10:** DISCOM technical feasibility clearance & load sanction.
 • **Day 11–15:** Physical system installation and safety earthing completion.
-• **Day 16–25:** Joint inspection by TANGEDCO field engineer & CEIG (if applicable).
+• **Day 16–25:** Joint inspection by TNPDCL field engineer & CEIG (if applicable).
 • **Day 25–30:** Bi-directional net meter testing, installation, and final synchronization.`,
     lastUpdated: '2026',
   },
@@ -210,11 +210,11 @@ export const DEFAULT_FAQS = [
     id: 'surplus-banked-units-tangedco',
     category: 'Net Metering',
     q: 'What happens to excess banked solar units at the end of the year in Tamil Nadu?',
-    directAnswer: 'Surplus solar electricity exported to TANGEDCO is banked as energy credits and automatically carried forward across bimonthly billing cycles to offset higher electricity use during summer months. At the end of the annual settlement cycle, any unutilized surplus units are compensated at the TNERC approved rate.',
+    directAnswer: 'Surplus solar electricity exported to TNPDCL is banked as energy credits and automatically carried forward across bimonthly billing cycles to offset higher electricity use during summer months. At the end of the annual settlement cycle, any unutilized surplus units are compensated at the TNERC approved rate.',
     details: `**Energy Banking Rules:**
 • **Bimonthly Carryover:** Energy credits roll over seamlessly from one billing cycle to the next.
 • **Peak Summer Offset:** Units banked in breezy months are used to offset heavy air conditioning loads during April–June.
-• **Financial Settlement:** Settled annually by TANGEDCO as per prevailing TNERC solar tariff orders.`,
+• **Financial Settlement:** Settled annually by TNPDCL as per prevailing TNERC solar tariff orders.`,
     lastUpdated: '2026',
   },
 
@@ -260,7 +260,7 @@ export const DEFAULT_FAQS = [
     id: 'solar-worth-it-chennai',
     category: 'Residential',
     q: 'Is rooftop solar worth it in Chennai?',
-    directAnswer: 'Yes, rooftop solar is exceptionally profitable in Chennai due to high solar irradiance (300+ sunny days/year), rising TANGEDCO power tariffs, and the ₹78,000 PM Surya Ghar central subsidy. Most residential installations achieve a 25% to 32% annual return on investment (ROI), fully recovering capital within 3.5 years.',
+    directAnswer: 'Yes, rooftop solar is exceptionally profitable in Chennai due to high solar irradiance (300+ sunny days/year), rising TNPDCL power tariffs, and the ₹78,000 PM Surya Ghar central subsidy. Most residential installations achieve a 25% to 32% annual return on investment (ROI), fully recovering capital within 3.5 years.',
     details: `**25-Year Value Proposition:**
 • **Capital Payback:** 3 to 4 years.
 • **Free Clean Electricity:** 21+ years of virtually free power after payback.
@@ -272,7 +272,7 @@ export const DEFAULT_FAQS = [
     id: 'add-battery-storage-later',
     category: 'Residential',
     q: 'Can I add battery storage (Hybrid Solar) to my existing on-grid solar system in the future?',
-    directAnswer: 'Yes. If you install a hybrid-ready on-grid inverter or an AC-coupled battery management system, you can easily integrate lithium-ion (LiFePO4) battery storage at a later date. This provides complete power backup during load shedding while continuing to export surplus power to TANGEDCO via net metering.',
+    directAnswer: 'Yes. If you install a hybrid-ready on-grid inverter or an AC-coupled battery management system, you can easily integrate lithium-ion (LiFePO4) battery storage at a later date. This provides complete power backup during load shedding while continuing to export surplus power to TNPDCL via net metering.',
     details: `**Future Upgrade Path:**
 • **AC-Coupled Battery Storage:** Retrofit battery banks to any existing on-grid solar inverter without altering existing wiring.
 • **Lithium LiFePO4 Chemistry:** 6,000+ lifecycle charges with 10-year design lifespan and rapid charging.
@@ -287,13 +287,13 @@ export const DEFAULT_FAQS = [
     id: 'installation-time-solar',
     category: 'Installation',
     q: 'How long does solar installation take from start to finish?',
-    directAnswer: 'The physical rooftop installation of a residential 3 kW to 10 kW solar system takes only 1 to 3 days. The complete end-to-end process—including engineering site survey, DISCOM documentation, TANGEDCO net meter commissioning, and subsidy application—takes between 20 and 35 calendar days.',
+    directAnswer: 'The physical rooftop installation of a residential 3 kW to 10 kW solar system takes only 1 to 3 days. The complete end-to-end process—including engineering site survey, DISCOM documentation, TNPDCL net meter commissioning, and subsidy application—takes between 20 and 35 calendar days.',
     details: `**Phase-by-Phase Timeline:**
 • **Day 1:** Free on-site shadow analysis & roof structural inspection.
 • **Day 2–4:** Detailed design drawing & National Portal application submission.
 • **Day 10–15:** Material delivery to site (hot-dip galvanized structure, panels, inverters).
 • **Day 16–18:** Rooftop structural fabrication, module clamping, inverter wiring & earthing.
-• **Day 20–30:** TANGEDCO net meter testing, installation, and formal grid sync.`,
+• **Day 20–30:** TNPDCL net meter testing, installation, and formal grid sync.`,
     lastUpdated: '2026',
   },
   {
@@ -348,7 +348,7 @@ export const DEFAULT_FAQS = [
     details: `**The IVR Energy Advantage:**
 • **14+ Years Field Expertise:** Dedicated in-house team of certified solar electrical and structural engineers.
 • **Tier-1 Hardware Exclusively:** TOPCon Bifacial glass-to-glass modules, smart WiFi inverters, and hot-dip galvanized mounting structures.
-• **End-to-End Government Approvals:** Complete handling of TANGEDCO Net Metering, CEIG safety inspections, and National Portal subsidies.
+• **End-to-End Government Approvals:** Complete handling of TNPDCL Net Metering, CEIG safety inspections, and National Portal subsidies.
 • **Proactive After-Sales Care:** Fast response service centers in Chennai and Hosur.`,
     lastUpdated: '2026',
   },
@@ -420,7 +420,7 @@ export const DEFAULT_FAQS = [
     id: 'power-cut-solar-behavior',
     category: 'Performance',
     q: 'What happens to solar panels during a power cut or grid outage?',
-    directAnswer: 'On standard on-grid solar systems, inverters automatically shut down within milliseconds during a power cut for anti-islanding safety (protecting TANGEDCO lineworkers repairing the grid). If you require continuous electricity during power outages, IVR Energy installs Hybrid Solar systems with lithium battery backup.',
+    directAnswer: 'On standard on-grid solar systems, inverters automatically shut down within milliseconds during a power cut for anti-islanding safety (protecting TNPDCL lineworkers repairing the grid). If you require continuous electricity during power outages, IVR Energy installs Hybrid Solar systems with lithium battery backup.',
     details: `**System Types & Power Outage Behavior:**
 1. **On-Grid System:** Shuts down during power cuts to comply with IEEE 1547 and CEA safety regulations. Resumes generation automatically when grid power returns.
 2. **Hybrid System with Battery:** Automatically switches to off-grid battery mode in under 10 milliseconds, powering lights, fans, computers, TVs, and refrigerators without interruption.
@@ -442,7 +442,7 @@ export const DEFAULT_FAQS = [
     id: 'nighttime-electricity-solar',
     category: 'Performance',
     q: 'How do I get electricity at night after installing solar panels?',
-    directAnswer: 'At night, your home seamlessly draws power from the regular TANGEDCO grid as before. Because your daytime surplus solar generation was exported into the grid through net metering, you use up your banked energy credits at night, effectively paying zero or near-zero for nighttime power consumption.',
+    directAnswer: 'At night, your home seamlessly draws power from the regular TNPDCL grid as before. Because your daytime surplus solar generation was exported into the grid through net metering, you use up your banked energy credits at night, effectively paying zero or near-zero for nighttime power consumption.',
     details: `**Two Nighttime Energy Options:**
 • **On-Grid Net Metering:** No batteries required. Grid acts as your infinite virtual storage bank.
 • **Off-Grid / Hybrid Battery:** Energy stored in on-site lithium batteries powers your home at night, giving total independence from the utility grid.`,
@@ -478,7 +478,7 @@ export const DEFAULT_FAQS = [
     id: 'commercial-solar-benefits',
     category: 'Commercial',
     q: 'What are the main financial benefits of rooftop solar for commercial and industrial businesses in Tamil Nadu?',
-    directAnswer: 'Commercial and industrial (C&I) businesses benefit from: 1) Reducing high commercial electricity tariffs (₹8 to ₹12/unit) to an amortized solar cost of ₹2.20/unit, 2) 40% Accelerated Depreciation tax deduction in year one, 3) 18% GST input credit, and 4) Fulfilling corporate ESG and green supply chain mandates.',
+    directAnswer: 'Commercial and industrial (C&I) businesses benefit from: 1) Reducing high commercial electricity tariffs (₹8 to ₹12/unit) to an amortized solar cost of ₹2.20/unit, 2) 40% Accelerated Depreciation tax deduction in year one, 3) GST input credit where eligible, and 4) Fulfilling corporate ESG and green supply chain mandates.',
     details: `**C&I Solar Financial Metrics:**
 • **Levelized Cost of Energy (LCOE):** ₹2.20 – ₹2.50 per kWh over 25 years.
 • **Internal Rate of Return (IRR):** 28% to 36% per annum.
@@ -505,7 +505,7 @@ export const DEFAULT_FAQS = [
     details: `**Open Access Benefits:**
 • **Saves 30% to 50% on Tariff:** Procure power at ₹4.50 to ₹5.50/unit vs ₹8.50 to ₹12.00/unit commercial grid tariff.
 • **Long-Term PPAs:** Lock in fixed electricity rates for 15 to 25 years against escalating DISCOM tariffs.
-• **Zero On-Site Space Needed:** Solar is generated at utility-scale farms and wheeled through the TANGEDCO grid.`,
+• **Zero On-Site Space Needed:** Solar is generated at utility-scale farms and wheeled through the TNPDCL grid.`,
     lastUpdated: '2026',
   },
   {
@@ -543,14 +543,14 @@ export const DEFAULT_FAQS = [
 • **Loan Amount:** Up to ₹2,00,000 for residential systems up to 3 kW.
 • **Concessional Interest Rate:** ~7.00% to 7.15% p.a.
 • **Collateral:** Zero collateral or security required.
-• **EMI vs EB Savings:** The monthly EMI (approx ₹1,200 – ₹1,800) is typically lower than your previous monthly TANGEDCO electricity bill, making the system cash-flow positive from month one.`,
+• **EMI vs EB Savings:** The monthly EMI (approx ₹1,200 – ₹1,800) is typically lower than your previous monthly TNPDCL electricity bill, making the system cash-flow positive from month one.`,
     lastUpdated: '2026',
   },
   {
     id: 'payback-period-solar',
     category: 'Finance',
     q: 'What is the average payback period for a residential rooftop solar system in Chennai?',
-    directAnswer: 'The average payback period for a residential rooftop solar system in Chennai is 3.2 to 4.0 years with the PM Surya Ghar subsidy. After the payback period, the solar power plant generates 100% free green electricity for the remaining 21 to 26 years of its operating life.',
+    directAnswer: 'The payback period for a residential rooftop solar system in Chennai varies with tariff, subsidy, system cost and usage; use the calculator estimate and a site survey for a project-specific figure. After the payback period, the solar power plant generates 100% free green electricity for the remaining 21 to 26 years of its operating life.',
     details: `**Sample 3 kW Financial Model:**
 • **Turnkey Investment:** ₹1,90,000.
 • **PM Surya Ghar Subsidy:** -₹78,000.
@@ -563,7 +563,7 @@ export const DEFAULT_FAQS = [
   {
     id: 'solar-emi-vs-eb-bill',
     category: 'Finance',
-    q: 'How does solar loan EMI compare to my current monthly TANGEDCO electricity bill?',
+    q: 'How does solar loan EMI compare to my current monthly TNPDCL electricity bill?',
     directAnswer: 'For a 3 kW solar system with a net cost of approximately ₹1,12,000 after subsidy, the monthly bank EMI is around ₹1,400 to ₹1,700 for 7 years. Because the system eliminates a ₹3,000 to ₹4,000 bimonthly electricity bill, your total monthly utility expense decreases immediately from month one.',
     details: `**Cash-Flow Example:**
 • **Pre-Solar Monthly EB Expense:** ₹2,500/month.
@@ -576,7 +576,7 @@ export const DEFAULT_FAQS = [
     id: 'property-value-solar-installation',
     category: 'Finance',
     q: 'Does installing rooftop solar increase my residential or commercial property value?',
-    directAnswer: 'Yes. Properties equipped with commissioned rooftop solar systems and active TANGEDCO net metering command higher rental yields and up to 3% to 5% higher property valuations in Chennai. Prospective homebuyers and commercial tenants value buildings with near-zero ongoing electricity bills and green energy infrastructure.',
+    directAnswer: 'Yes. Properties equipped with commissioned rooftop solar systems and active TNPDCL net metering command higher rental yields and up to 3% to 5% higher property valuations in Chennai. Prospective homebuyers and commercial tenants value buildings with near-zero ongoing electricity bills and green energy infrastructure.',
     details: `**Real Estate Benefits:**
 • **Higher Rental Yield:** Tenants prefer homes where air conditioning and water heaters operate with zero EB bill shock.
 • **Green Building Certification:** Qualifies buildings for IGBC and GRIHA green rating certifications.
@@ -586,12 +586,9 @@ export const DEFAULT_FAQS = [
   {
     id: 'gst-input-tax-credit-solar',
     category: 'Finance',
-    q: 'Can businesses claim 18% GST Input Tax Credit on solar equipment purchases?',
-    directAnswer: 'Yes. Any GST-registered enterprise or commercial entity investing in an on-grid or captive solar power plant can claim 100% of the 18% GST charged on solar modules, inverters, and turnkey EPC services as an Input Tax Credit (ITC), immediately reducing tax cash outflows.',
-    details: `**GST Benefit Calculation:**
-• **System Invoiced Value:** ₹10,00,000 + 18% GST (₹1,80,000).
-• **GST Input Credit Claimed:** Full ₹1,80,000 offset against company output GST liabilities.
-• **Effective Capex:** Only ₹10,00,000.`,
+    q: 'Can businesses claim GST input credit where eligible on solar equipment purchases?',
+    directAnswer: 'Not automatically at 18%. Since 22 September 2025, solar modules and specified solar devices generally attract 5% GST, while installation and some other components/services can attract 18%; a supply-and-install contract may use the 70:30 goods/services valuation (about 8.9% effective). A GST-registered business may claim input tax credit only where eligible under CGST Sections 16 and 17 and the invoice classification — confirm with your accountant before relying on ITC.',
+    details: `**Important:** ITC is not guaranteed for every solar purchase. Eligibility depends on registration, business use, invoice classification, blocked-credit rules and current GST notifications. IVR Energy will share the invoice breakup; your accountant should confirm the credit.`,
     lastUpdated: '2026',
   },
 
@@ -639,7 +636,7 @@ export const DEFAULT_FAQS = [
     directAnswer: 'Every IVR Energy rooftop solar system is equipped with an integrated smart cloud WiFi or 4G data logger. Through a user-friendly mobile app (available for Android & iOS), you can view live real-time generation, daily and monthly unit production (kWh), monetary electricity savings, and instant system health alerts from anywhere.',
     details: `**Mobile App Features:**
 • **Live Power Graph:** Track peak generation hours throughout the day.
-• **Historical Reports:** Compare bimonthly generation against your TANGEDCO EB consumption.
+• **Historical Reports:** Compare bimonthly generation against your TNPDCL EB consumption.
 • **Fault Detection:** Immediate push notifications in case of grid trips or inverter faults.`,
     lastUpdated: '2026',
   },

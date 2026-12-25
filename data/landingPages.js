@@ -7,11 +7,11 @@ export const LANDING_PAGES = {
   'solar-panel-installation-chennai': {
     slug: 'solar-panel-installation-chennai',
     metaTitle: 'Solar Panel Installation in Chennai | Turnkey Solar EPC by IVR Energy',
-    metaDescription: 'Looking for top solar panel installation in Chennai? IVR Energy delivers Tier-1 TOPCon rooftop solar with TANGEDCO net metering and PM Surya Ghar ₹78,000 subsidy.',
+    metaDescription: 'Looking for top solar panel installation in Chennai? IVR Energy delivers Tier-1 TOPCon rooftop solar with TNPDCL (formerly TNPDCL) net metering and PM Surya Ghar ₹78,000 subsidy.',
     h1: 'Solar Panel Installation in Chennai',
     tagline: 'Premier Turnkey Solar EPC Engineering for Homes, Commercial Buildings & Industries in Chennai',
     badge: 'Certified Solar EPC Contractor · Chennai & Tamil Nadu',
-    directAnswer: 'IVR Energy provides complete turnkey solar panel installation in Chennai, handling roof shadow simulations, Tier-1 TOPCon bifacial modules, hot-dip galvanized mounting structures, TANGEDCO bi-directional net-metering approvals, and direct PM Surya Ghar subsidy disbursement. Systems typically pay for themselves within 3.2 to 3.8 years.',
+    directAnswer: 'IVR Energy provides complete turnkey solar panel installation in Chennai, handling roof shadow simulations, Tier-1 TOPCon bifacial modules, hot-dip galvanized mounting structures, TNPDCL bi-directional net-metering approvals, and direct PM Surya Ghar subsidy disbursement. Systems typically pay for themselves within 3.2 to 3.8 years.',
     heroStats: [
       { label: 'Installed Capacity', val: '15+ MW' },
       { label: 'Delivered Projects', val: '300+' },
@@ -26,7 +26,7 @@ export const LANDING_PAGES = {
       { label: 'Mounting Structure', val: 'Hot-Dip Galvanized (80µm) / Elevated Pergola (160 km/h wind tested)' },
       { label: 'Earthing & Protection', val: 'Dedicated Chemical Pipe Earthing + Type-II AC/DC Surge Protectors' },
       { label: 'Performance Warranty', val: '25 to 30 Years Linear Power Generation Guarantee' },
-      { label: 'Net Metering Approval', val: 'Complete TANGEDCO Liaison & CEIG Certification' },
+      { label: 'Net Metering Approval', val: 'Complete TNPDCL Liaison & CEIG Certification' },
     ],
     pricingData: {
       capacity: '3 kW to 10 kW Residential / 10 kW to 100 kW+ Commercial',
@@ -38,13 +38,13 @@ export const LANDING_PAGES = {
     chennaiEngineeringHighlights: [
       '**Cyclone & Coastal Wind Proof:** Structural anchor fasteners and heavy hot-dip galvanized steel built to withstand severe coastal winds up to 170 km/h.',
       '**High Heat Tolerance:** TOPCon panels feature a low temperature coefficient (-0.30%/°C), producing up to 8% more electricity during 42°C+ Chennai summer peaks.',
-      '**Complete TANGEDCO Handling:** We handle end-to-end DISCOM paperwork, site inspections, and bi-directional meter synchronization.',
+      '**Complete TNPDCL Handling:** We handle end-to-end DISCOM paperwork, site inspections, and bi-directional meter synchronization.',
     ],
     processSteps: [
       { step: '01', title: 'Free Site Assessment', desc: 'On-site 3D shadow analysis, roof load check, and consumption evaluation.' },
-      { step: '02', title: 'DISCOM & Subsidy Filing', desc: 'Online registration on the National Solar Portal and TANGEDCO feasibility clearance.' },
+      { step: '02', title: 'DISCOM & Subsidy Filing', desc: 'Online registration on the National Solar Portal and TNPDCL feasibility clearance.' },
       { step: '03', title: 'Precision Installation', desc: '1 to 3 days precision structural assembly, panel clamping, and inverter wiring.' },
-      { step: '04', title: 'Net Meter & Commissioning', desc: 'Joint TANGEDCO inspection, bi-directional meter installation, and live power generation.' },
+      { step: '04', title: 'Net Meter & Commissioning', desc: 'Joint TNPDCL inspection, bi-directional meter installation, and live power generation.' },
     ],
     projectExamples: [
       { title: '330 kW Solar Rooftop', client: 'Muthukumaran Medical College', loc: 'Chennai', capacity: '330 kW' },
@@ -53,10 +53,10 @@ export const LANDING_PAGES = {
       { title: '5 kW Residential Villa', client: 'Independent Rooftop', loc: 'Anna Nagar, Chennai', capacity: '5 kW' },
     ],
     faqs: [
-      { q: 'How long does solar panel installation take in Chennai?', a: 'Physical rooftop installation takes 1 to 2 days for residential systems (3 kW to 10 kW). Complete TANGEDCO net metering approval and meter commissioning take 20 to 30 working days.' },
+      { q: 'How long does solar panel installation take in Chennai?', a: 'Physical rooftop installation takes 1 to 2 days for residential systems (3 kW to 10 kW). Complete TNPDCL net metering approval and meter commissioning take 20 to 30 working days.' },
       { q: 'What is the average cost of solar installation in Chennai?', a: 'A standard 3 kW residential rooftop system costs approximately ₹1,80,000 to ₹2,20,000 before subsidy. After the ₹78,000 PM Surya Ghar subsidy, your net cost is ₹1,02,000 to ₹1,42,000.' },
       { q: 'Will solar panel installation damage my terrace waterproofing?', a: 'No. IVR Energy utilizes pre-cast concrete ballast blocks or chemical anchor fasteners with multi-layer elastomeric sealant coatings, ensuring 100% leak-proof roof integrity.' },
-      { q: 'Can rooftop solar reduce my electricity bill to zero?', a: 'Yes. An adequately sized solar system with TANGEDCO net metering offsets 100% of your energy consumption charges, leaving only the statutory minimum fixed charges.' },
+      { q: 'Can rooftop solar reduce my electricity bill to zero?', a: 'Yes. An adequately sized solar system with TNPDCL net metering offsets 100% of your energy consumption charges, leaving only the statutory minimum fixed charges.' },
     ],
     relatedLinks: [
       { label: '3 kW Solar System Chennai', href: '/3kw-solar-system-chennai' },
@@ -73,7 +73,7 @@ export const LANDING_PAGES = {
     h1: 'Residential Rooftop Solar in Chennai',
     tagline: 'Turnkey Solar Power Systems for Independent Homes, Villas & Gated Communities in Chennai',
     badge: 'PM Surya Ghar ₹78,000 Subsidy Approved',
-    directAnswer: 'Residential rooftop solar in Chennai enables homeowners to generate 100% clean solar electricity, slash bimonthly TANGEDCO EB bills by up to 90%, and claim up to ₹78,000 in direct central government subsidies. Systems range from 3 kW to 10 kW, requiring just 200 to 700 sq ft of shadow-free terrace space.',
+    directAnswer: 'Residential rooftop solar in Chennai enables homeowners to generate 100% clean solar electricity, slash bimonthly TNPDCL EB bills by up to 90%, and claim up to ₹78,000 in direct central government subsidies. Systems range from 3 kW to 10 kW, requiring just 200 to 700 sq ft of shadow-free terrace space.',
     heroStats: [
       { label: 'Central Subsidy', val: 'Up to ₹78,000' },
       { label: 'EB Bill Reduction', val: 'Up to 90%' },
@@ -81,7 +81,7 @@ export const LANDING_PAGES = {
       { label: 'Panel Lifespan', val: '25 – 30 Years' },
     ],
     overviewTitle: 'Power Your Home with Free Solar Energy in Chennai',
-    overviewText: 'With Tamil Nadu domestic power tariffs rising steeply above the 400 and 500-unit bimonthly slabs, air conditioning and household appliances cause hefty EB bills. An IVR Energy residential on-grid solar system offsets high tariff tiers through TANGEDCO net metering. We handle the entire application process on the National Solar Portal, ensuring rapid ₹78,000 direct bank transfer (DBT) subsidy disbursement.',
+    overviewText: 'With Tamil Nadu domestic power tariffs rising steeply above the 400 and 500-unit bimonthly slabs, air conditioning and household appliances cause hefty EB bills. An IVR Energy residential on-grid solar system offsets high tariff tiers through TNPDCL net metering. We handle the entire application process on the National Solar Portal, ensuring rapid ₹78,000 direct bank transfer (DBT) subsidy disbursement.',
     systemSpecs: [
       { label: 'Recommended Sizing', val: '3 kW (3BHK Home) · 5 kW (Villa with 2-3 ACs) · 10 kW (Large Bungalow / EV)' },
       { label: 'Daily Output', val: '12 – 14 Units (3 kW) · 20 – 23 Units (5 kW) · 42 – 46 Units (10 kW)' },
@@ -106,7 +106,7 @@ export const LANDING_PAGES = {
       { step: '01', title: 'Consultation & Sizing', desc: 'Review your past 6 months TNEB bills and recommend the optimal kW capacity.' },
       { step: '02', title: 'National Portal Registration', desc: 'Submit subsidy application and upload TNEB bill to the PM Surya Ghar portal.' },
       { step: '03', title: 'Rooftop Setup', desc: 'Certified mounting structure fabrication, panel installation, and electrical safety earthing.' },
-      { step: '04', title: 'Net Meter & Subsidy Credit', desc: 'Bi-directional meter installation by TANGEDCO; ₹78,000 DBT credited directly to your bank.' },
+      { step: '04', title: 'Net Meter & Subsidy Credit', desc: 'Bi-directional meter installation by TNPDCL; ₹78,000 DBT credited directly to your bank.' },
     ],
     projectExamples: [
       { title: '5 kW Rooftop System', client: 'Residential Villa', loc: 'Mogappair, Chennai', capacity: '5 kW' },
@@ -115,7 +115,7 @@ export const LANDING_PAGES = {
       { title: '6 kW Elevated Structure', client: 'Terrace Pergola Home', loc: 'Porur, Chennai', capacity: '6 kW' },
     ],
     faqs: [
-      { q: 'Can I get the PM Surya Ghar subsidy for residential solar in Chennai?', a: 'Yes. Individual domestic homeowners with an active TANGEDCO residential connection receive a direct bank transfer (DBT) subsidy of ₹78,000 for 3 kW and higher systems.' },
+      { q: 'Can I get the PM Surya Ghar subsidy for residential solar in Chennai?', a: 'Yes. Individual domestic homeowners with an active TNPDCL residential connection receive a direct bank transfer (DBT) subsidy of ₹78,000 for 3 kW and higher systems.' },
       { q: 'How many units will a residential solar system generate in Chennai?', a: 'A 3 kW system produces 12 to 14 units per day (360–420 units/month), while a 5 kW system produces 20 to 23 units per day (600–700 units/month).' },
       { q: 'Will I have power during a grid power cut?', a: 'Standard on-grid solar systems shut down during power cuts for safety. If you need power during outages, IVR Energy provides Hybrid Solar systems with lithium battery backup.' },
     ],
@@ -134,7 +134,7 @@ export const LANDING_PAGES = {
     h1: 'Commercial Solar Rooftop EPC in Chennai',
     tagline: 'High-Yield Commercial Solar Power Plants for Hospitals, Educational Institutions, IT Parks & Offices',
     badge: '40% Accelerated Depreciation Eligible · Commercial Solar',
-    directAnswer: 'Commercial solar rooftop solutions by IVR Energy help Chennai enterprises slash peak electricity expenses from ₹8.50–₹12.00/unit down to an effective solar cost of under ₹2.20/unit. Commercial systems (10 kW to 500 kW+) qualify for 40% Accelerated Depreciation (AD) and 18% GST input tax credits, delivering full ROI in under 3 years.',
+    directAnswer: 'Commercial solar rooftop solutions by IVR Energy help Chennai enterprises slash peak electricity expenses from ₹8.50–₹12.00/unit down to an effective solar cost of under ₹2.20/unit. Commercial systems (10 kW to 500 kW+) qualify for 40% Accelerated Depreciation (AD) and GST input credit where eligible, delivering full ROI in under 3 years.',
     heroStats: [
       { label: 'Tariff Reduction', val: 'Up to 70%' },
       { label: 'Tax Depreciation', val: '40% Year-1' },
@@ -142,19 +142,19 @@ export const LANDING_PAGES = {
       { label: 'Operating Lifespan', val: '25 – 30 Years' },
     ],
     overviewTitle: 'Accelerate Business Profitability with Commercial Solar in Chennai',
-    overviewText: 'Commercial establishments in Chennai operate under TANGEDCO Commercial LT Tariff V, where daytime air conditioning and machinery create substantial monthly overheads. IVR Energy designs heavy-duty commercial solar power plants with multi-MPPT three-phase string inverters and remote SCADA monitoring, providing seamless grid synchronization, CEIG safety clearances, and corporate ESG compliance.',
+    overviewText: 'Commercial establishments in Chennai operate under TNPDCL Commercial LT Tariff V, where daytime air conditioning and machinery create substantial monthly overheads. IVR Energy designs heavy-duty commercial solar power plants with multi-MPPT three-phase string inverters and remote SCADA monitoring, providing seamless grid synchronization, CEIG safety clearances, and corporate ESG compliance.',
     systemSpecs: [
       { label: 'System Capacities', val: '10 kW · 25 kW · 50 kW · 100 kW · 250 kW · 500 kW+' },
       { label: 'Module Class', val: 'Tier-1 High-Power 580Wp+ N-Type Bifacial Modules' },
       { label: 'Inverters', val: 'Commercial Three-Phase Grid-Tie Inverters with Integrated SCADA' },
       { label: 'Safety Compliance', val: 'CEIG (Chief Electrical Inspectorate) Certified + Arc Fault Circuit Interrupter (AFCI)' },
-      { label: 'Tax Deductions', val: 'Section 32 Accelerated Depreciation (40%) + 18% GST Input Credit' },
+      { label: 'Tax Deductions', val: 'Section 32 Accelerated Depreciation (40%) + GST input credit where eligible' },
       { label: 'Monitoring Portal', val: 'Enterprise Cloud Dashboard with DG Synchronization & Performance Ratio (PR) Analytics' },
     ],
     pricingData: {
       capacity: '10 kW to 500 kW+ Commercial Arrays',
       priceRange: '₹5,20,000 (10 kW) to ₹2.2 Cr (500 kW)',
-      subsidyAvailable: 'Corporate Tax Incentives (40% AD + 18% GST Credit)',
+      subsidyAvailable: 'Corporate Tax Incentives (40% AD + GST credit where eligible)',
       effectiveCost: 'Recovers 35%+ of capital cost in Year 1 tax savings',
       typicalPayback: '2.8 to 3.4 Years',
     },
@@ -202,19 +202,19 @@ export const LANDING_PAGES = {
       { label: 'Grid Voltage', val: '11kV / 22kV / 33kV' },
     ],
     overviewTitle: 'High-Voltage Turnkey Solar EPC for Tamil Nadu Industries',
-    overviewText: 'Manufacturing facilities, automobile component makers, textile mills, and cold storage units in Tamil Nadu consume millions of units annually. With grid tariffs increasing, captive industrial solar power plants provide long-term tariff hedge security. IVR Energy provides complete turnkey EPC—from land feasibility and structural engineering to HT switchyard construction, CEIG clearances, and TANGEDCO wheeling & banking agreements.',
+    overviewText: 'Manufacturing facilities, automobile component makers, textile mills, and cold storage units in Tamil Nadu consume millions of units annually. With grid tariffs increasing, captive industrial solar power plants provide long-term tariff hedge security. IVR Energy provides complete turnkey EPC—from land feasibility and structural engineering to HT switchyard construction, CEIG clearances, and TNPDCL wheeling & banking agreements.',
     systemSpecs: [
       { label: 'Capacity Range', val: '100 kW to 5 MW+ (Rooftop Sheds & Ground Mounted Farms)' },
       { label: 'Module Technology', val: 'Tier-1 590Wp+ N-Type Bifacial Utility Grade Modules' },
       { label: 'Evacuation Level', val: 'LT 415V / HT 11kV, 22kV, 33kV Substation Synchronization' },
       { label: 'Structures', val: 'Pre-Engineered Building (PEB) Klip-Lok Clamps & Heavy Hot-Dip GI Ground Racking' },
       { label: 'SCADA & Telemetry', val: 'Industrial SCADA, String Level Monitoring, Remote Grid Curtailment' },
-      { label: 'Statutory Clearances', val: 'TANGEDCO, CEIG, TNERC, Local Panchayat & Pollution Control NOC' },
+      { label: 'Statutory Clearances', val: 'TNPDCL, CEIG, TNERC, Local Panchayat & Pollution Control NOC' },
     ],
     pricingData: {
       capacity: '100 kW to 5 MW+ Megawatt Scale',
       priceRange: 'Custom EPC Capex / Opex Models',
-      subsidyAvailable: 'Section 32 Accelerated Depreciation (40%) + 18% GST Input Credit',
+      subsidyAvailable: 'Section 32 Accelerated Depreciation (40%) + GST input credit where eligible',
       effectiveCost: 'Generates electricity at LCOE < ₹2.40/unit for 25 years',
       typicalPayback: '2.5 to 3.2 Years',
     },
@@ -225,9 +225,9 @@ export const LANDING_PAGES = {
     ],
     processSteps: [
       { step: '01', title: 'Feasibility & Grid Study', desc: 'Analyze HT consumer sanction, transformer capacity, and roof shed structural integrity.' },
-      { step: '02', title: 'Approvals & CEIG Filing', desc: 'Obtain TANGEDCO grid feasibility approval, safety clearances, and CEIG drawings.' },
+      { step: '02', title: 'Approvals & CEIG Filing', desc: 'Obtain TNPDCL grid feasibility approval, safety clearances, and CEIG drawings.' },
       { step: '03', title: 'Industrial EPC Execution', desc: 'Module array installation, DC/AC cabling, HT switchyard erection, and earthing grid.' },
-      { step: '04', title: 'Grid Sync & Commissioning', desc: 'Joint commissioning with TANGEDCO officials and handover of SCADA analytics dashboard.' },
+      { step: '04', title: 'Grid Sync & Commissioning', desc: 'Joint commissioning with TNPDCL officials and handover of SCADA analytics dashboard.' },
     ],
     projectExamples: [
       { title: '500 kW Industrial Solar', client: 'TPI', loc: 'Thiruthani, Tamil Nadu', capacity: '500 kW' },
@@ -238,7 +238,7 @@ export const LANDING_PAGES = {
     faqs: [
       { q: 'What is the cost per megawatt for industrial solar in Tamil Nadu?', a: 'Industrial solar power plants generally cost ₹3.8 Cr to ₹4.5 Cr per MW depending on land development, HT line distance, and structural engineering requirements.' },
       { q: 'Can we install solar on metal sheet industrial factory roofs?', a: 'Yes. IVR Energy uses specialized non-piercing standing seam clamps and EPDM rubber sealed brackets for trapezoidal sheet roofs, ensuring zero leakage and full structural safety.' },
-      { q: 'What are the statutory approvals required for industrial solar in Tamil Nadu?', a: 'Industrial installations require TANGEDCO technical feasibility, CEIG electrical safety approval, and synchronization clearance with local substations.' },
+      { q: 'What are the statutory approvals required for industrial solar in Tamil Nadu?', a: 'Industrial installations require TNPDCL technical feasibility, CEIG electrical safety approval, and synchronization clearance with local substations.' },
     ],
     relatedLinks: [
       { label: 'Commercial Solar Chennai', href: '/commercial-solar-chennai' },
@@ -262,7 +262,7 @@ export const LANDING_PAGES = {
       { label: 'Roof Area Needed', val: '200 – 240 Sq. Ft.' },
     ],
     overviewTitle: 'Zero Your Domestic EB Bill with a 3 kW Solar System in Chennai',
-    overviewText: 'A 3 kW on-grid solar system is the ideal capacity for typical 3BHK homes and independent floors in Chennai running lights, fans, refrigerator, washing machine, television, and 1 to 2 split air conditioners. By generating 360 to 420 units per month, it covers the majority of domestic bimonthly consumption, shielding families from expensive upper-tier TANGEDCO tariff brackets.',
+    overviewText: 'A 3 kW on-grid solar system is the ideal capacity for typical 3BHK homes and independent floors in Chennai running lights, fans, refrigerator, washing machine, television, and 1 to 2 split air conditioners. By generating 360 to 420 units per month, it covers the majority of domestic bimonthly consumption, shielding families from expensive upper-tier TNPDCL tariff brackets.',
     systemSpecs: [
       { label: 'System Capacity', val: '3.3 kWp (Using 6 x 550W Tier-1 TOPCon Bifacial Modules)' },
       { label: 'Daily Power Generation', val: '12 to 14 Units (kWh) / day (Chennai average)' },
@@ -285,9 +285,9 @@ export const LANDING_PAGES = {
     ],
     processSteps: [
       { step: '01', title: 'Free Roof Survey', desc: 'Assess terrace area, shadow obstructions, and TNEB meter service number.' },
-      { step: '02', title: 'Portal Application', desc: 'Register on PM Surya Ghar portal and secure TANGEDCO technical feasibility.' },
+      { step: '02', title: 'Portal Application', desc: 'Register on PM Surya Ghar portal and secure TNPDCL technical feasibility.' },
       { step: '03', title: '1-Day Installation', desc: 'Mount structure, install 6 high-efficiency panels, inverter, and chemical earthing.' },
-      { step: '04', title: 'Net Metering & ₹78k Credit', desc: 'TANGEDCO bi-directional meter install and direct DBT subsidy credit to your bank account.' },
+      { step: '04', title: 'Net Metering & ₹78k Credit', desc: 'TNPDCL bi-directional meter install and direct DBT subsidy credit to your bank account.' },
     ],
     projectExamples: [
       { title: '3 kW Residential Rooftop', client: 'Private Home', loc: 'Anna Nagar, Chennai', capacity: '3.3 kW' },
@@ -299,7 +299,7 @@ export const LANDING_PAGES = {
       { q: 'How many solar panels are in a 3 kW solar system?', a: 'Using modern 550W high-efficiency panels, a 3 kW system requires only 6 solar panels (totaling 3.3 kWp capacity).' },
       { q: 'How much roof space is required for a 3 kW solar installation?', a: 'A 3 kW system requires approximately 200 to 240 square feet of shadow-free rooftop or terrace area.' },
       { q: 'How much subsidy will I get for a 3 kW solar system in Chennai?', a: 'Under the PM Surya Ghar scheme, you are eligible for the maximum central residential subsidy of ₹78,000, credited directly to your bank account.' },
-      { q: 'How much can I save on my EB bill with a 3 kW solar system in Chennai?', a: 'You can save approximately ₹2,500 to ₹3,500 per month (₹30,000 to ₹42,000 per year) on your TANGEDCO electricity bill.' },
+      { q: 'How much can I save on my EB bill with a 3 kW solar system in Chennai?', a: 'You can save approximately ₹2,500 to ₹3,500 per month (₹30,000 to ₹42,000 per year) on your TNPDCL electricity bill.' },
     ],
     relatedLinks: [
       { label: '5 kW Solar System Chennai', href: '/5kw-solar-system-chennai' },
@@ -316,7 +316,7 @@ export const LANDING_PAGES = {
     h1: '5 kW Solar System in Chennai',
     tagline: 'High-Performance Solar Sizing for Villas, Duplexes & Homes with Multiple Air Conditioners',
     badge: 'PM Surya Ghar ₹78,000 Subsidy Approved · 5 kW Villa Solar',
-    directAnswer: 'A 5 kW rooftop solar system in Chennai costs between ₹2,90,000 and ₹3,50,000 before subsidy. After applying the ₹78,000 PM Surya Ghar central subsidy, your net cost is approximately ₹2,12,000 to ₹2,72,000. It produces 20 to 23 units per day (600–700 units/month), saving ₹4,500 to ₹6,500 monthly on TANGEDCO bills.',
+    directAnswer: 'A 5 kW rooftop solar system in Chennai costs between ₹2,90,000 and ₹3,50,000 before subsidy. After applying the ₹78,000 PM Surya Ghar central subsidy, your net cost is approximately ₹2,12,000 to ₹2,72,000. It produces 20 to 23 units per day (600–700 units/month), saving ₹4,500 to ₹6,500 monthly on TNPDCL bills.',
     heroStats: [
       { label: 'Net Cost', val: '₹2,12,000*' },
       { label: 'Daily Generation', val: '20 – 23 Units' },
@@ -347,7 +347,7 @@ export const LANDING_PAGES = {
     ],
     processSteps: [
       { step: '01', title: 'Terrace Assessment', desc: 'Perform laser shadow mapping and check electrical distribution panel wiring.' },
-      { step: '02', title: 'Portal Filing & Sanction', desc: 'Submit PM Surya Ghar application and coordinate TANGEDCO load sanction upgrade if required.' },
+      { step: '02', title: 'Portal Filing & Sanction', desc: 'Submit PM Surya Ghar application and coordinate TNPDCL load sanction upgrade if required.' },
       { step: '03', title: '2-Day EPC Execution', desc: 'Precision structure erection, panel alignment, inverter integration, and chemical earthing.' },
       { step: '04', title: 'Bi-Directional Net Meter', desc: 'TNEB meter installation, system synchronization, and ₹78,000 subsidy credit.' },
     ],
@@ -378,7 +378,7 @@ export const LANDING_PAGES = {
     h1: 'Solar Panel Price in Chennai (2026 Price List)',
     tagline: 'Transparent Pricing, Government Subsidy Deductions & ROI Breakdown for Rooftop Solar in Chennai',
     badge: 'Updated 2026 Pricing · Transparent Turnkey EPC Rates',
-    directAnswer: 'Rooftop solar panel prices in Chennai range from ₹70,000 for a 1 kW system to ₹6,50,000 for a 10 kW system before subsidy. With the PM Surya Ghar central subsidy (up to ₹78,000), a standard 3 kW system costs approximately ₹1,02,000 net, while a 5 kW system costs ₹2,12,000 net, with full TANGEDCO net metering included.',
+    directAnswer: 'Rooftop solar panel prices in Chennai range from ₹70,000 for a 1 kW system to ₹6,50,000 for a 10 kW system before subsidy. With the PM Surya Ghar central subsidy (up to ₹78,000), a standard 3 kW system costs approximately ₹1,02,000 net, while a 5 kW system costs ₹2,12,000 net, with full TNPDCL net metering included.',
     heroStats: [
       { label: '3 kW Net Price', val: '₹1,02,000*' },
       { label: '5 kW Net Price', val: '₹2,12,000*' },
@@ -404,7 +404,7 @@ export const LANDING_PAGES = {
     },
     chennaiEngineeringHighlights: [
       '**All-Inclusive Turnkey Quotation:** Includes Tier-1 solar panels, inverter, DCDB/ACDB, copper earthing, lightning arresters, and installation labor.',
-      '**Zero Bureaucracy for Homeowners:** IVR Energy coordinates all portal approvals, CEIG drawings, and TANGEDCO net meter installations.',
+      '**Zero Bureaucracy for Homeowners:** IVR Energy coordinates all portal approvals, CEIG drawings, and TNPDCL net meter installations.',
       '**Zero-Cost Site Surveys:** Book a free on-site engineering assessment in Chennai to get an exact custom quotation.',
     ],
     processSteps: [
@@ -421,7 +421,7 @@ export const LANDING_PAGES = {
     ],
     faqs: [
       { q: 'What is the price of a 3 kW solar panel system in Chennai in 2026?', a: 'A 3 kW system in Chennai costs between ₹1,80,000 and ₹2,20,000 gross. With the ₹78,000 PM Surya Ghar subsidy, the effective net price is ₹1,02,000 to ₹1,42,000.' },
-      { q: 'Are there any extra charges for TANGEDCO net metering?', a: 'TANGEDCO charges standard statutory application and meter testing fees (typically ₹2,500 to ₹4,000 depending on single/three-phase meter). IVR Energy itemizes all fees transparently.' },
+      { q: 'Are there any extra charges for TNPDCL net metering?', a: 'TNPDCL charges standard statutory application and meter testing fees (typically ₹2,500 to ₹4,000 depending on single/three-phase meter). IVR Energy itemizes all fees transparently.' },
       { q: 'Can I finance my solar installation with a bank loan in Chennai?', a: 'Yes. Nationalized banks (SBI, Canara Bank, Union Bank, PNB) provide collateral-free PM Surya Ghar solar loans at ~7% interest with EMIs lower than your current electricity bill.' },
     ],
     relatedLinks: [
@@ -447,11 +447,11 @@ export const LANDING_PAGES = {
       { label: 'Disbursement', val: '30–45 Days' },
     ],
     overviewTitle: 'How to Claim the ₹78,000 Solar Subsidy in Tamil Nadu',
-    overviewText: 'The PM Surya Ghar Muft Bijli Yojana has simplified solar adoption across Tamil Nadu. Unlike older state subsidy schemes with long disbursement delays, the new National Portal processes subsidies via Direct Benefit Transfer (DBT) directly into your Aadhaar-linked bank account within 30 to 45 days after TANGEDCO commissions the bi-directional net meter. IVR Energy is an authorized empanelled installer managing the complete submission process.',
+    overviewText: 'The PM Surya Ghar Muft Bijli Yojana has simplified solar adoption across Tamil Nadu. Unlike older state subsidy schemes with long disbursement delays, the new National Portal processes subsidies via Direct Benefit Transfer (DBT) directly into your Aadhaar-linked bank account within 30 to 45 days after TNPDCL commissions the bi-directional net meter. IVR Energy is an authorized empanelled installer managing the complete submission process.',
     systemSpecs: [
       { label: 'Subsidy Scheme', val: 'PM Surya Ghar: Muft Bijli Yojana (Ministry of New and Renewable Energy - MNRE)' },
       { label: 'Applicable Slabs', val: '1 kW: ₹30,000 | 2 kW: ₹60,000 | 3 kW to 10 kW: ₹78,000 max' },
-      { label: 'Eligible Consumers', val: 'Individual Residential Domestic Connections (TANGEDCO Tariff 1A)' },
+      { label: 'Eligible Consumers', val: 'Individual Residential Domestic Connections (TNPDCL Tariff 1A)' },
       { label: 'Group Housing (GHS/RWA)', val: '₹18,000 per kW for common area pumps/lights (up to 500 kW)' },
       { label: 'Mandatory Requirements', val: 'DCR Compliant Tier-1 Solar Modules + National Portal Registration' },
       { label: 'Disbursement Method', val: 'Direct Benefit Transfer (DBT) into homeowner’s bank account' },
@@ -470,7 +470,7 @@ export const LANDING_PAGES = {
     ],
     processSteps: [
       { step: '01', title: 'Portal Signup', desc: 'Register consumer number on the PM Surya Ghar National Portal with mobile number.' },
-      { step: '02', title: 'Technical Feasibility', desc: 'TANGEDCO issues online technical feasibility clearance for rooftop capacity.' },
+      { step: '02', title: 'Technical Feasibility', desc: 'TNPDCL issues online technical feasibility clearance for rooftop capacity.' },
       { step: '03', title: 'System Installation', desc: 'IVR Energy installs the DCR solar plant and uploads geo-tagged completion details.' },
       { step: '04', title: 'Net Meter & DBT Credit', desc: 'TNEB inspects meter; MNRE dispatches ₹78,000 direct to your bank account.' },
     ],
@@ -481,10 +481,10 @@ export const LANDING_PAGES = {
       { title: '3 kW Rooftop Array', client: 'Independent House', loc: 'Porur, Chennai', capacity: '3.3 kW' },
     ],
     faqs: [
-      { q: 'Who is eligible for the PM Surya Ghar solar subsidy in Chennai?', a: 'Any residential homeowner with an active domestic TANGEDCO electricity connection (Tariff 1A) and ownership of a shadow-free roof is eligible.' },
-      { q: 'What documents are required to apply for the solar subsidy in Tamil Nadu?', a: 'You need: 1) Recent TANGEDCO electricity bill, 2) Aadhaar card, 3) Cancelled cheque or bank passbook copy, and 4) Latest property tax receipt or roof ownership proof.' },
-      { q: 'How long does it take for the subsidy to reach my bank account?', a: 'Subsidies are credited via Direct Bank Transfer (DBT) within 30 to 45 days after the TANGEDCO net meter is installed and the commissioning report is uploaded.' },
-      { q: 'Is there a subsidy for commercial or industrial solar in Chennai?', a: 'Direct central subsidies apply only to residential connections. However, commercial and industrial enterprises receive 40% Accelerated Depreciation tax benefits and 18% GST input credits.' },
+      { q: 'Who is eligible for the PM Surya Ghar solar subsidy in Chennai?', a: 'Any residential homeowner with an active domestic TNPDCL electricity connection (Tariff 1A) and ownership of a shadow-free roof is eligible.' },
+      { q: 'What documents are required to apply for the solar subsidy in Tamil Nadu?', a: 'You need: 1) Recent TNPDCL electricity bill, 2) Aadhaar card, 3) Cancelled cheque or bank passbook copy, and 4) Latest property tax receipt or roof ownership proof.' },
+      { q: 'How long does it take for the subsidy to reach my bank account?', a: 'Subsidies are credited via Direct Bank Transfer (DBT) within 30 to 45 days after the TNPDCL net meter is installed and the commissioning report is uploaded.' },
+      { q: 'Is there a subsidy for commercial or industrial solar in Chennai?', a: 'Direct central subsidies apply only to residential connections. However, commercial and industrial enterprises receive 40% Accelerated Depreciation tax benefits and GST input credit where eligible.' },
     ],
     relatedLinks: [
       { label: 'PM Surya Ghar Chennai Guide', href: '/pm-surya-ghar-chennai' },
@@ -515,7 +515,7 @@ export const LANDING_PAGES = {
       { label: 'Module Mandate', val: '100% Domestic Content Requirement (DCR) ALMM Tier-1 Solar Panels' },
       { label: 'Disbursement Timeline', val: '30 to 45 Days via Direct Benefit Transfer (DBT)' },
       { label: 'Bank Finance', val: 'Collateral-free loans up to ₹2 Lakh at ~7% p.a. via SBI, Canara Bank, Union Bank' },
-      { label: 'Net Metering Authority', val: 'TANGEDCO (Tamil Nadu Generation and Distribution Corporation)' },
+      { label: 'Net Metering Authority', val: 'TNPDCL (Tamil Nadu Generation and Distribution Corporation)' },
       { label: 'Target Benefits', val: 'Up to 300 units of free clean solar electricity every month' },
     ],
     pricingData: {
@@ -557,22 +557,22 @@ export const LANDING_PAGES = {
 
   'solar-net-metering-tamil-nadu': {
     slug: 'solar-net-metering-tamil-nadu',
-    metaTitle: 'TANGEDCO Solar Net Metering in Tamil Nadu | Process & Rules Guide | IVR Energy',
-    metaDescription: 'Complete guide to TANGEDCO solar net metering in Tamil Nadu. How bi-directional meters work, roll-over credits, approvals & tariffs by IVR Energy.',
-    h1: 'TANGEDCO Solar Net Metering in Tamil Nadu',
+    metaTitle: 'TNPDCL Solar Net Metering in Tamil Nadu | Process & Rules Guide | IVR Energy',
+    metaDescription: 'Complete guide to TNPDCL solar net metering in Tamil Nadu. How bi-directional meters work, roll-over credits, approvals & tariffs by IVR Energy.',
+    h1: 'TNPDCL Solar Net Metering in Tamil Nadu',
     tagline: 'The Complete Homeowner & Commercial Guide to Bi-Directional Net Metering in Tamil Nadu',
-    badge: 'TANGEDCO / TNEB Net Metering Regulations & Approvals',
-    directAnswer: 'TANGEDCO solar net metering connects your rooftop solar system to the Tamil Nadu power grid via a bi-directional smart meter. Surplus solar units generated during the day are exported to the grid, while nighttime electricity is imported. You are billed only for net consumption, and surplus exported units roll over as bill credits.',
+    badge: 'TNPDCL / TNEB Net Metering Regulations & Approvals',
+    directAnswer: 'TNPDCL solar net metering connects your rooftop solar system to the Tamil Nadu power grid via a bi-directional smart meter. Surplus solar units generated during the day are exported to the grid, while nighttime electricity is imported. You are billed only for net consumption, and surplus exported units roll over as bill credits.',
     heroStats: [
       { label: 'Net Billing Cycle', val: 'Bimonthly (TNEB)' },
       { label: 'Credit Roll-Over', val: 'Banking Allowed' },
       { label: 'Approval Time', val: '20 – 30 Days' },
       { label: 'Bill Offset', val: 'Up to 90%+' },
     ],
-    overviewTitle: 'How TANGEDCO Bi-Directional Net Metering Lowers Your EB Bills',
+    overviewTitle: 'How TNPDCL Bi-Directional Net Metering Lowers Your EB Bills',
     overviewText: 'Under the Tamil Nadu Electricity Regulatory Commission (TNERC) Rooftop Solar Regulations, residential domestic consumers with grid-connected solar power plants are eligible for bi-directional net metering. When your solar panels generate more energy than your home consumes during sunny afternoons, excess units flow into the TNEB grid. Your bi-directional meter spins in reverse, building up valuable energy credits.',
     systemSpecs: [
-      { label: 'Authority', val: 'TANGEDCO (Tamil Nadu Generation and Distribution Corporation Limited)' },
+      { label: 'Authority', val: 'TNPDCL (Tamil Nadu Generation and Distribution Corporation Limited)' },
       { label: 'Meter Type', val: 'Bi-Directional Smart Energy Meter (Records Import kWh & Export kWh)' },
       { label: 'Eligible Consumers', val: 'Domestic (Tariff 1A), Commercial (Tariff V), Industrial (HT/LT)' },
       { label: 'Capacity Limits', val: 'Up to 100% of Sanctioned Load for Domestic Consumers' },
@@ -581,19 +581,19 @@ export const LANDING_PAGES = {
     ],
     pricingData: {
       capacity: 'Net Metering for 1 kW to 500 kW+ Rooftop Plants',
-      priceRange: 'TANGEDCO statutory fee: ~₹2,500 to ₹5,000 (Meter testing & registration)',
+      priceRange: 'TNPDCL statutory fee: ~₹2,500 to ₹5,000 (Meter testing & registration)',
       subsidyAvailable: 'Compatible with PM Surya Ghar ₹78,000 central DBT subsidy',
       effectiveCost: 'Included turnkey in IVR Energy installation packages',
       typicalPayback: '3.2 to 3.8 Years',
     },
     chennaiEngineeringHighlights: [
       '**Full DISCOM Paperwork Handling:** IVR Energy coordinates feasibility study, safety earthing inspection, and meter replacement with your local TNEB section office.',
-      '**Approved Dual-MPPT Inverters:** We supply grid-tie inverters pre-certified for TANGEDCO anti-islanding and grid protection standards.',
+      '**Approved Dual-MPPT Inverters:** We supply grid-tie inverters pre-certified for TNPDCL anti-islanding and grid protection standards.',
       '**Zero Revenue Leakage:** High-precision Class 0.5s / 1.0 smart bi-directional meters prevent billing discrepancies.',
     ],
     processSteps: [
-      { step: '01', title: 'Sanction Load Verification', desc: 'Verify your existing TANGEDCO sanctioned load matches your proposed solar kW capacity.' },
-      { step: '02', title: 'Online Feasibility Application', desc: 'Submit technical feasibility request on TANGEDCO / National Portal.' },
+      { step: '01', title: 'Sanction Load Verification', desc: 'Verify your existing TNPDCL sanctioned load matches your proposed solar kW capacity.' },
+      { step: '02', title: 'Online Feasibility Application', desc: 'Submit technical feasibility request on TNPDCL / National Portal.' },
       { step: '03', title: 'Safety Inspection & Meter Testing', desc: 'TNEB field engineer inspects installation, dual earthing pits, and AC/DC isolators.' },
       { step: '04', title: 'Bi-Directional Meter Commissioning', desc: 'Old meter replaced with bi-directional net meter; system synced to grid.' },
     ],
@@ -604,10 +604,10 @@ export const LANDING_PAGES = {
       { title: '3 kW Subsidy Net Meter', client: 'Homeowner', loc: 'Velachery, Chennai', capacity: '3.3 kW' },
     ],
     faqs: [
-      { q: 'How does the TANGEDCO bi-directional meter work?', a: 'A bi-directional meter has two primary registers: Register 1 records power imported from the TNEB grid, and Register 2 records solar power exported to the grid. Your bill is calculated on Net Consumption = (Import - Export).' },
+      { q: 'How does the TNPDCL bi-directional meter work?', a: 'A bi-directional meter has two primary registers: Register 1 records power imported from the TNEB grid, and Register 2 records solar power exported to the grid. Your bill is calculated on Net Consumption = (Import - Export).' },
       { q: 'What happens if I export more solar power than I consume in a month?', a: 'Surplus exported units are banked and carried forward to your next bimonthly billing cycle, continuously offsetting future electricity consumption.' },
-      { q: 'Do I need to increase my TANGEDCO sanctioned load before installing solar?', a: 'Under TANGEDCO rules, your rooftop solar capacity cannot exceed your sanctioned load. If your current load is 3 kW and you wish to install 5 kW solar, IVR Energy assists you in applying for a sanctioned load upgrade.' },
-      { q: 'How long does TANGEDCO net meter installation take?', a: 'The entire approval and meter installation process typically takes 20 to 30 working days from the date of application submission.' },
+      { q: 'Do I need to increase my TNPDCL sanctioned load before installing solar?', a: 'Under TNPDCL rules, your rooftop solar capacity cannot exceed your sanctioned load. If your current load is 3 kW and you wish to install 5 kW solar, IVR Energy assists you in applying for a sanctioned load upgrade.' },
+      { q: 'How long does TNPDCL net meter installation take?', a: 'The entire approval and meter installation process typically takes 20 to 30 working days from the date of application submission.' },
     ],
     relatedLinks: [
       { label: 'Solar Panel Installation Chennai', href: '/solar-panel-installation-chennai' },
@@ -624,7 +624,7 @@ export const LANDING_PAGES = {
     h1: 'Best Solar Company in Chennai',
     tagline: 'Trusted by 300+ Homes, Institutions & Industries Across Chennai & Tamil Nadu for Turnkey Solar EPC',
     badge: '15+ MW Installed · 300+ Projects · 14+ Years Experience',
-    directAnswer: 'IVR Energy is one of the best solar companies in Chennai with over 14+ years of field engineering experience, 15+ MW installed capacity, and 300+ commissioned rooftop and ground-mounted solar plants. We deliver Tier-1 N-Type TOPCon modules, wind-certified galvanized structures, complete TANGEDCO net metering, and PM Surya Ghar ₹78,000 subsidy processing.',
+    directAnswer: 'IVR Energy is one of the best solar companies in Chennai with over 14+ years of field engineering experience, 15+ MW installed capacity, and 300+ commissioned rooftop and ground-mounted solar plants. We deliver Tier-1 N-Type TOPCon modules, wind-certified galvanized structures, complete TNPDCL net metering, and PM Surya Ghar ₹78,000 subsidy processing.',
     heroStats: [
       { label: 'Installed Capacity', val: '15+ MW' },
       { label: 'Delivered Projects', val: '300+' },
@@ -632,14 +632,14 @@ export const LANDING_PAGES = {
       { label: 'Experience', val: '14+ Years' },
     ],
     overviewTitle: 'What Makes IVR Energy the Best Solar Company in Chennai',
-    overviewText: 'Choosing the right solar company in Chennai determines your system’s energy yield and safety for the next 25 years. Unlike unverified aggregators who subcontract installations, IVR Energy executes every project with our in-house engineering, structural, and TANGEDCO liaison teams—ensuring leak-proof waterproofing, 160+ km/h cyclone wind resistance, and responsive after-sales O&M support across Chennai and Tamil Nadu.',
+    overviewText: 'Choosing the right solar company in Chennai determines your system’s energy yield and safety for the next 25 years. Unlike unverified aggregators who subcontract installations, IVR Energy executes every project with our in-house engineering, structural, and TNPDCL liaison teams—ensuring leak-proof waterproofing, 160+ km/h cyclone wind resistance, and responsive after-sales O&M support across Chennai and Tamil Nadu.',
     systemSpecs: [
       { label: 'Solar Modules', val: 'ALMM & DCR Certified Tier-1 N-Type TOPCon / Mono PERC (550Wp–580Wp)' },
       { label: 'Grid-Tie Inverters', val: 'Dual-MPPT Smart Inverters with Real-Time Mobile WiFi Telemetry' },
       { label: 'Structural Engineering', val: 'Hot-Dip Galvanized (HDG 80µm) Corrosion-Proof Steel for Coastal Chennai' },
       { label: 'Electrical Safety', val: 'Dual Chemical Earthing, Class-1 Lightning Arrestor & Type-II AC/DC SPDs' },
       { label: 'Warranty Coverage', val: '25–30 Years Linear Power Warranty + 5 Years Comprehensive Workmanship' },
-      { label: 'Government Approvals', val: 'PM Surya Ghar National Portal, TANGEDCO Net Metering & CEIG Safety' },
+      { label: 'Government Approvals', val: 'PM Surya Ghar National Portal, TNPDCL Net Metering & CEIG Safety' },
     ],
     pricingData: {
       capacity: '3 kW – 10 kW Residential · 10 kW – 1 MW+ Commercial & Industrial',
@@ -654,10 +654,10 @@ export const LANDING_PAGES = {
       '**Proven Institutional Track Record:** Trusted by Muthukumaran Medical College (330 kW), Thyrocare (82 kW), and 300+ Chennai & Tamil Nadu clients.',
     ],
     processSteps: [
-      { step: '01', title: 'Free Engineering Survey', desc: 'On-site roof measurement, 3D shading simulation, and TANGEDCO bill audit.' },
+      { step: '01', title: 'Free Engineering Survey', desc: 'On-site roof measurement, 3D shading simulation, and TNPDCL bill audit.' },
       { step: '02', title: 'Custom Proposal & ROI', desc: 'Transparent BOM with Tier-1 module/inverter brands, subsidy, and payback projection.' },
       { step: '03', title: '1–3 Day Installation', desc: 'Clean, non-invasive mounting, DC/AC cabling, earthing, and lightning protection.' },
-      { step: '04', title: 'Net Metering & Subsidy', desc: 'TANGEDCO bi-directional meter commissioning and PM Surya Ghar DBT tracking.' },
+      { step: '04', title: 'Net Metering & Subsidy', desc: 'TNPDCL bi-directional meter commissioning and PM Surya Ghar DBT tracking.' },
     ],
     projectExamples: [
       { title: '330 kW Institutional Solar', client: 'Muthukumaran Medical College', loc: 'Chennai', capacity: '330 kW' },
@@ -666,10 +666,10 @@ export const LANDING_PAGES = {
       { title: '5 kW Villa Solar System', client: 'Independent Residence', loc: 'Anna Nagar, Chennai', capacity: '5 kW' },
     ],
     faqs: [
-      { q: 'Which is the best solar company in Chennai for home and commercial rooftops?', a: 'IVR Energy is a leading Chennai-based Solar EPC company with 14+ years of experience, 15+ MW installed capacity, and 300+ completed projects, offering end-to-end Tier-1 installation, TANGEDCO net metering, and PM Surya Ghar subsidy support.' },
+      { q: 'Which is the best solar company in Chennai for home and commercial rooftops?', a: 'IVR Energy is a leading Chennai-based Solar EPC company with 14+ years of experience, 15+ MW installed capacity, and 300+ completed projects, offering end-to-end Tier-1 installation, TNPDCL net metering, and PM Surya Ghar subsidy support.' },
       { q: 'Does IVR Energy use ALMM-approved solar panels for PM Surya Ghar subsidy?', a: 'Yes. All residential subsidy installations use ALMM-approved and DCR (Domestic Content Requirement) Tier-1 solar modules required for the ₹78,000 PM Surya Ghar DBT subsidy.' },
       { q: 'Do you provide after-sales maintenance and warranty support in Chennai?', a: 'Yes. Our Chennai and Hosur service teams provide remote telemetry monitoring, preventive maintenance, panel cleaning guidance, and OEM warranty coordination.' },
-      { q: 'How do I book a free solar site survey in Chennai?', a: 'Call +91 90477 77936 or submit your recent TANGEDCO electricity bill through our contact form for a same-day sizing estimate and free site inspection.' },
+      { q: 'How do I book a free solar site survey in Chennai?', a: 'Call +91 90477 77936 or submit your recent TNPDCL electricity bill through our contact form for a same-day sizing estimate and free site inspection.' },
     ],
     relatedLinks: [
       { label: 'Solar Panel Installation Chennai', href: '/solar-panel-installation-chennai' },
@@ -682,10 +682,10 @@ export const LANDING_PAGES = {
   'rooftop-solar-chennai': {
     slug: 'rooftop-solar-chennai',
     metaTitle: 'Rooftop Solar in Chennai | Residential & Commercial Systems – IVR Energy',
-    metaDescription: 'Install high-yield rooftop solar in Chennai with IVR Energy. Elevated pergola & flush-mount systems, ₹78,000 PM Surya Ghar subsidy & TANGEDCO net metering.',
+    metaDescription: 'Install high-yield rooftop solar in Chennai with IVR Energy. Elevated pergola & flush-mount systems, ₹78,000 PM Surya Ghar subsidy & TNPDCL net metering.',
     h1: 'Rooftop Solar in Chennai',
     tagline: 'High-Yield On-Grid & Elevated Pergola Rooftop Solar Systems Built for Chennai Terraces',
-    badge: 'Elevated Terrace-Friendly Structures · TANGEDCO Approved',
+    badge: 'Elevated Terrace-Friendly Structures · TNPDCL Approved',
     directAnswer: 'Rooftop solar in Chennai converts idle RCC terraces and metal factory roofs into clean power plants generating 4 to 4.5 units per kW daily. IVR Energy offers both flush-mount and 8–10 ft elevated pergola rooftop solar structures so homeowners keep full terrace usability while claiming up to ₹78,000 PM Surya Ghar subsidy.',
     heroStats: [
       { label: 'Daily Generation', val: '4 – 4.5 Units/kW' },
@@ -701,7 +701,7 @@ export const LANDING_PAGES = {
       { label: 'Structure Options', val: 'Flush Mount (Low Profile) or Elevated Walkable Pergola (8–10 ft clearance)' },
       { label: 'Waterproofing Safety', val: 'Zero-leakage chemical anchoring with elastomeric PU/epoxy sealing' },
       { label: 'Thermal Advantage', val: 'Shades the terrace slab, lowering top-floor indoor temperatures by 3–4°C' },
-      { label: 'Net Metering', val: 'Complete TANGEDCO bi-directional meter approval & synchronization' },
+      { label: 'Net Metering', val: 'Complete TNPDCL bi-directional meter approval & synchronization' },
     ],
     pricingData: {
       capacity: '3 kW to 100 kW+ Rooftop Solar',
@@ -719,7 +719,7 @@ export const LANDING_PAGES = {
       { step: '01', title: 'Terrace & Shade Audit', desc: 'Measure shadow-free roof area and check parapet/water-tank obstructions.' },
       { step: '02', title: '3D Structural Design', desc: 'Select flush-mount or elevated pergola layout engineered for 160+ km/h winds.' },
       { step: '03', title: 'Turnkey Installation', desc: 'Install modules, string inverter, AC/DC DBs, and dual earthing in 1–3 days.' },
-      { step: '04', title: 'Grid Sync & Monitoring', desc: 'TANGEDCO net meter activation and smartphone generation tracking.' },
+      { step: '04', title: 'Grid Sync & Monitoring', desc: 'TNPDCL net meter activation and smartphone generation tracking.' },
     ],
     projectExamples: [
       { title: '5 kW Elevated Pergola', client: 'Villa Residence', loc: 'ECR, Chennai', capacity: '5 kW' },
@@ -731,13 +731,13 @@ export const LANDING_PAGES = {
       { q: 'How much roof area is needed for rooftop solar in Chennai?', a: 'Modern 550Wp–580Wp TOPCon panels require roughly 80 to 90 sq. ft. per kW. A 3 kW system needs ~240–270 sq. ft., and a 5 kW system needs ~400–450 sq. ft. of shadow-free terrace.' },
       { q: 'Can I still use my terrace after installing rooftop solar?', a: 'Yes! With our elevated solar pergola structure (8 to 10 ft clearance), the entire terrace beneath the panels remains open, shaded, and usable.' },
       { q: 'Does rooftop solar work during Chennai power cuts?', a: 'Standard on-grid rooftop systems shut down during grid outages for lineman safety (anti-islanding). If you need backup power during outages, we offer hybrid solar + lithium battery systems.' },
-      { q: 'How much does a rooftop solar system save on TNEB bills?', a: 'A 3 kW rooftop plant saves ₹2,500–₹3,500/month and a 5 kW plant saves ₹4,500–₹6,500/month under TANGEDCO domestic slabs.' },
+      { q: 'How much does a rooftop solar system save on TNEB bills?', a: 'A 3 kW rooftop plant saves ₹2,500–₹3,500/month and a 5 kW plant saves ₹4,500–₹6,500/month under TNPDCL domestic slabs.' },
     ],
     relatedLinks: [
       { label: 'Residential Solar Chennai', href: '/residential-solar-chennai' },
       { label: '3 kW Solar System Chennai', href: '/3kw-solar-system-chennai' },
       { label: '5 kW Solar System Chennai', href: '/5kw-solar-system-chennai' },
-      { label: 'TANGEDCO Net Metering', href: '/solar-net-metering-tamil-nadu' },
+      { label: 'TNPDCL Net Metering', href: '/solar-net-metering-tamil-nadu' },
     ]
   },
 
@@ -747,8 +747,8 @@ export const LANDING_PAGES = {
     metaDescription: 'Premier Solar EPC contractor in Chennai delivering end-to-end engineering, procurement & construction for commercial & MW-scale industrial solar plants.',
     h1: 'Solar EPC Company in Chennai',
     tagline: 'End-to-End Engineering, Procurement & Construction for Commercial & Industrial Solar Plants',
-    badge: '15+ MW EPC Track Record · CEIG & TANGEDCO Certified',
-    directAnswer: 'IVR Energy is a full-service Solar EPC company in Chennai managing site feasibility, PVsyst yield modeling, Tier-1 procurement, civil/structural construction, CEIG electrical safety certification, and TANGEDCO HT/LT grid synchronization. We deliver 10 kW to multi-MW rooftop and ground-mounted solar power plants.',
+    badge: '15+ MW EPC Track Record · CEIG & TNPDCL Certified',
+    directAnswer: 'IVR Energy is a full-service Solar EPC company in Chennai managing site feasibility, PVsyst yield modeling, Tier-1 procurement, civil/structural construction, CEIG electrical safety certification, and TNPDCL HT/LT grid synchronization. We deliver 10 kW to multi-MW rooftop and ground-mounted solar power plants.',
     heroStats: [
       { label: 'EPC Capacity', val: '15+ MW' },
       { label: 'Completed Plants', val: '300+' },
@@ -761,19 +761,19 @@ export const LANDING_PAGES = {
       { label: 'Engineering & Design', val: 'PVsyst Generation Simulation, 3D Shadow Study, SLD & Structural PE Sign-Off' },
       { label: 'Procurement Standards', val: 'Tier-1 N-Type TOPCon Bifacial Modules & Industrial String/Central Inverters' },
       { label: 'Balance of System (BOS)', val: 'CEIG-Compliant AC/DC Panels, Armored XLPE Cabling & LA/Earthing Grid' },
-      { label: 'Statutory Liaison', val: 'TANGEDCO Net Metering / Gross Metering, HT Synchronization & CEIG Approval' },
-      { label: 'Financial Structuring', val: 'CAPEX Turnkey EPC with 40% Accelerated Depreciation & 18% GST Input Credit' },
+      { label: 'Statutory Liaison', val: 'TNPDCL Net Metering / Gross Metering, HT Synchronization & CEIG Approval' },
+      { label: 'Financial Structuring', val: 'CAPEX Turnkey EPC with 40% Accelerated Depreciation & GST input credit where eligible' },
       { label: 'Monitoring & O&M', val: 'Cloud SCADA Dashboards, String-Level Fault Alerts & Preventive Maintenance' },
     ],
     pricingData: {
       capacity: '50 kW to 5 MW+ Turnkey Solar EPC',
       priceRange: '₹38,000 – ₹48,000 per kW (Scale Dependent, Excl. GST)',
-      subsidyAvailable: '40% Accelerated Depreciation + 18% GST Input Tax Credit',
+      subsidyAvailable: '40% Accelerated Depreciation + GST input credit where eligible',
       effectiveCost: 'Net IRR 28% – 36% for Commercial & Industrial Tariffs',
       typicalPayback: '2.5 to 3.4 Years',
     },
     chennaiEngineeringHighlights: [
-      '**Single-Point EPC Accountability:** One partner for design, civil/structural work, electricals, CEIG inspection, and TANGEDCO commissioning.',
+      '**Single-Point EPC Accountability:** One partner for design, civil/structural work, electricals, CEIG inspection, and TNPDCL commissioning.',
       '**Industrial Corridor Coverage:** Rapid mobilization across Ambattur, Guindy, Sriperumbudur, Oragadam, Maraimalai Nagar, and Hosur.',
       '**Bankable Performance:** Engineered for maximum Performance Ratio (PR > 80%) and 25+ year asset life.',
     ],
@@ -781,7 +781,7 @@ export const LANDING_PAGES = {
       { step: '01', title: 'Feasibility & PVsyst Study', desc: 'Load profile analysis, roof/land survey, and bankable kWh yield report.' },
       { step: '02', title: 'Detailed Engineering', desc: 'Structural GA drawings, electrical SLD, earthing layout, and CEIG submission.' },
       { step: '03', title: 'EPC Construction', desc: 'Procurement of Tier-1 BOM, precision erection, cabling, and protection testing.' },
-      { step: '04', title: 'CEIG & Grid Commissioning', desc: 'Safety certification, TANGEDCO meter synchronization, and O&M handover.' },
+      { step: '04', title: 'CEIG & Grid Commissioning', desc: 'Safety certification, TNPDCL meter synchronization, and O&M handover.' },
     ],
     projectExamples: [
       { title: '330 kW Campus Solar EPC', client: 'Muthukumaran Medical College', loc: 'Chennai', capacity: '330 kW' },
@@ -790,10 +790,10 @@ export const LANDING_PAGES = {
       { title: '200 kW Industrial Captive', client: 'Precision Components Plant', loc: 'Hosur / Tamil Nadu', capacity: '200 kW' },
     ],
     faqs: [
-      { q: 'What is included in a turnkey Solar EPC contract in Chennai?', a: 'Turnkey Solar EPC covers site survey, engineering design, Tier-1 panels, inverters, mounting structures, cabling, earthing, lightning protection, installation, CEIG safety approval, TANGEDCO grid synchronization, and commissioning.' },
-      { q: 'How long does it take to commission a 100 kW – 500 kW EPC plant?', a: 'Engineering and procurement take 2–3 weeks, physical installation takes 15–25 days, and CEIG/TANGEDCO approvals take 3–5 weeks depending on LT or HT voltage level.' },
+      { q: 'What is included in a turnkey Solar EPC contract in Chennai?', a: 'Turnkey Solar EPC covers site survey, engineering design, Tier-1 panels, inverters, mounting structures, cabling, earthing, lightning protection, installation, CEIG safety approval, TNPDCL grid synchronization, and commissioning.' },
+      { q: 'How long does it take to commission a 100 kW – 500 kW EPC plant?', a: 'Engineering and procurement take 2–3 weeks, physical installation takes 15–25 days, and CEIG/TNPDCL approvals take 3–5 weeks depending on LT or HT voltage level.' },
       { q: 'Do you handle CEIG inspection for commercial and industrial solar plants?', a: 'Yes. For commercial and industrial installations requiring Chief Electrical Inspector to Government (CEIG) approval, IVR Energy prepares all drawings, test reports, and manages the inspection.' },
-      { q: 'What tax benefits apply to commercial Solar EPC projects?', a: 'Businesses can claim 40% Accelerated Depreciation (AD) in Year 1 under the Income Tax Act along with 18% GST input tax credit.' },
+      { q: 'What tax benefits apply to commercial Solar EPC projects?', a: 'Businesses can claim 40% Accelerated Depreciation (AD) in Year 1 under the Income Tax Act along with GST input credit where eligible.' },
     ],
     relatedLinks: [
       { label: '100 kW Solar Plant Cost', href: '/100kw-solar-plant-cost' },
@@ -818,7 +818,7 @@ export const LANDING_PAGES = {
       { label: 'Payback Period', val: '2.6 – 3.2 Years' },
     ],
     overviewTitle: '100 kW Solar Power Plant Financial & Technical Breakdown',
-    overviewText: 'For factories, hospitals, colleges, cold storages, and IT buildings in Chennai, a 100 kW rooftop solar plant is the sweet spot for LT/HT commercial tariff offset. Combining 40% Accelerated Depreciation (AD) tax savings and 18% GST input credit reduces effective net capital outlay by over 30%, delivering 25+ years of near-free daytime power.',
+    overviewText: 'For factories, hospitals, colleges, cold storages, and IT buildings in Chennai, a 100 kW rooftop solar plant is the sweet spot for LT/HT commercial tariff offset. Combining 40% Accelerated Depreciation (AD) tax savings and GST input credit where eligible reduces effective net capital outlay by over 30%, delivering 25+ years of near-free daytime power.',
     systemSpecs: [
       { label: 'Solar Modules', val: '175–182 Nos. × 550Wp–580Wp Tier-1 N-Type TOPCon Bifacial / Mono PERC' },
       { label: 'Inverter Configuration', val: '1 × 100 kW (or 2 × 50 kW) Industrial String Inverters with Dual/Multi MPPT' },
@@ -830,20 +830,20 @@ export const LANDING_PAGES = {
     pricingData: {
       capacity: '100 kW On-Grid Commercial / Industrial Plant',
       priceRange: '₹38,00,000 – ₹46,00,000 (Excl. GST, Site & Structure Dependent)',
-      subsidyAvailable: '40% Accelerated Depreciation (Income Tax) + 18% GST Input Credit',
+      subsidyAvailable: '40% Accelerated Depreciation (Income Tax) + GST input credit where eligible',
       effectiveCost: 'Effective Net Outlay ~₹28L – ₹33L after Year-1 Tax & Depreciation Benefits',
       typicalPayback: '2.6 to 3.2 Years (25+ Years Total Asset Life)',
     },
     chennaiEngineeringHighlights: [
       '**Tin-Shed vs. RCC Pricing Transparency:** Metal shed installations using non-penetrative aluminum rail clamps sit at the lower end (₹38L–₹41L); elevated RCC structures sit at ₹42L–₹46L.',
-      '**CEIG & TANGEDCO Turnkey:** Full statutory drawings, earthing test reports, and bi-directional/net-feed metering handled in-house.',
+      '**CEIG & TNPDCL Turnkey:** Full statutory drawings, earthing test reports, and bi-directional/net-feed metering handled in-house.',
       '**Zero-Downtime Cutover:** Scheduled weekend/non-production LT/HT panel synchronization.',
     ],
     processSteps: [
-      { step: '01', title: 'Load & Roof Assessment', desc: 'Review 12-month TANGEDCO bills, transformer/sanctioned load, and roof structural drawings.' },
+      { step: '01', title: 'Load & Roof Assessment', desc: 'Review 12-month TNPDCL bills, transformer/sanctioned load, and roof structural drawings.' },
       { step: '02', title: 'PVsyst & Financial Model', desc: 'Detailed BOM, monthly kWh projection, Accelerated Depreciation & IRR sheet.' },
       { step: '03', title: 'EPC Installation (2–3 Weeks)', desc: 'Structure erection, module mounting, inverter wall, armored cabling & earthing.' },
-      { step: '04', title: 'CEIG & Net Metering', desc: 'Safety inspection clearance, TANGEDCO grid sync, and SCADA monitoring setup.' },
+      { step: '04', title: 'CEIG & Net Metering', desc: 'Safety inspection clearance, TNPDCL grid sync, and SCADA monitoring setup.' },
     ],
     projectExamples: [
       { title: '330 kW Institutional Plant', client: 'Muthukumaran Medical College', loc: 'Chennai', capacity: '330 kW' },
@@ -855,7 +855,7 @@ export const LANDING_PAGES = {
       { q: 'What is the exact 100 kW solar plant cost in Chennai?', a: 'A turnkey 100 kW solar plant costs ₹38 lakh to ₹46 lakh (excluding GST). Metal-shed installations are typically ₹38L–₹41L, while RCC rooftop installations with elevated structures range from ₹42L–₹46L.' },
       { q: 'How many units does a 100 kW solar plant generate per day in Chennai?', a: 'In Chennai’s solar irradiance, a 100 kW plant generates an average of 400 to 460 units (kWh) per day, or roughly 12,000 to 14,000 units per month.' },
       { q: 'How much roof area is required for a 100 kW solar plant?', a: 'You need approximately 8,500 to 10,000 sq. ft. of shadow-free RCC terrace or industrial metal shed area.' },
-      { q: 'Can a 100 kW solar plant run on a 112 kVA or 150 kVA sanctioned load?', a: 'Yes. Under TANGEDCO norms, your solar capacity can be installed up to your sanctioned demand/load (subject to transformer and feeder feasibility).' },
+      { q: 'Can a 100 kW solar plant run on a 112 kVA or 150 kVA sanctioned load?', a: 'Yes. Under TNPDCL norms, your solar capacity can be installed up to your sanctioned demand/load (subject to transformer and feeder feasibility).' },
     ],
     relatedLinks: [
       { label: 'Commercial Solar Chennai', href: '/commercial-solar-chennai' },
@@ -870,17 +870,17 @@ export const LANDING_PAGES = {
     metaTitle: 'Solar Company Near Me in Chennai | Local Areas Served – IVR Energy',
     metaDescription: 'Searching for a reliable solar company near you in Chennai? IVR Energy serves Anna Nagar, Velachery, OMR, ECR, Tambaram, Porur, Adyar & Ambattur with fast site visits.',
     h1: 'Local Solar Panel Installation Across Chennai',
-    tagline: 'Same-Week Site Surveys, TANGEDCO Section Liaison & Local After-Sales Support Across All Chennai Suburbs',
+    tagline: 'Same-Week Site Surveys, TNPDCL Section Liaison & Local After-Sales Support Across All Chennai Suburbs',
     badge: 'Gerugambakkam HQ · Rapid Chennai & Hosur Dispatch',
-    directAnswer: 'Headquartered in Gerugambakkam, Chennai (600128) with a regional branch in Hosur, IVR Energy provides fast local site surveys, turnkey solar installation, and TANGEDCO section-office approvals across every Chennai neighborhood—including Anna Nagar, Velachery, OMR, ECR, Porur, Tambaram, Adyar, T. Nagar, Ambattur, and Avadi.',
+    directAnswer: 'Headquartered in Gerugambakkam, Chennai (600128) with a regional branch in Hosur, IVR Energy provides fast local site surveys, turnkey solar installation, and TNPDCL section-office approvals across every Chennai neighborhood—including Anna Nagar, Velachery, OMR, ECR, Porur, Tambaram, Adyar, T. Nagar, Ambattur, and Avadi.',
     heroStats: [
       { label: 'Chennai HQ', val: 'Gerugambakkam' },
       { label: 'Survey Turnaround', val: '24 – 48 Hours' },
       { label: 'Local Projects', val: '300+' },
       { label: 'Service SLA', val: 'Same/Next Day' },
     ],
-    overviewTitle: 'Local Chennai Solar Engineering & TANGEDCO Section Expertise',
-    overviewText: 'Working with a local Chennai solar company matters: from coordinating physical inspections with your local TANGEDCO section office (CEDC North, Central, South-I & South-II) to reaching your rooftop within hours for maintenance. Our engineering teams operate daily across West, South, Central, and North Chennai, plus Sriperumbudur, Kanchipuram, Chengalpattu, and Hosur.',
+    overviewTitle: 'Local Chennai Solar Engineering & TNPDCL Section Expertise',
+    overviewText: 'Working with a local Chennai solar company matters: from coordinating physical inspections with your local TNPDCL section office (CEDC North, Central, South-I & South-II) to reaching your rooftop within hours for maintenance. Our engineering teams operate daily across West, South, Central, and North Chennai, plus Sriperumbudur, Kanchipuram, Chengalpattu, and Hosur.',
     systemSpecs: [
       { label: 'South & OMR / ECR Belt', val: 'Velachery, Adyar, Thiruvanmiyur, Sholinganallur, Medavakkam, Pallikaranai, Perungudi, ECR' },
       { label: 'West Chennai & Suburbs', val: 'Porur, Gerugambakkam, Valasaravakkam, Mogappair, Maduravoyal, Poonamallee, Kundrathur' },
@@ -897,13 +897,13 @@ export const LANDING_PAGES = {
       typicalPayback: '3.0 to 3.8 Years',
     },
     chennaiEngineeringHighlights: [
-      '**Local TANGEDCO Coordination:** Experienced with section offices across CEDC South, Central, North, and Chengalpattu circles.',
+      '**Local TNPDCL Coordination:** Experienced with section offices across CEDC South, Central, North, and Chengalpattu circles.',
       '**Coastal & Inland Engineering:** Tailored anti-corrosion hardware for ECR/Adyar/Thiruvanmiyur coastal homes and dust-shedding tilts for Ambattur/Porur.',
       '**Transparent Local Visits:** Walk-in consultations welcome at our Gerugambakkam, Chennai HQ or Hosur regional office.',
     ],
     processSteps: [
       { step: '01', title: 'Call or Request Visit', desc: 'Schedule a 24–48 hour local engineer visit anywhere in Chennai.' },
-      { step: '02', title: 'On-Site Terrace Check', desc: 'Exact shadow study, inverter location check, and TANGEDCO meter inspection.' },
+      { step: '02', title: 'On-Site Terrace Check', desc: 'Exact shadow study, inverter location check, and TNPDCL meter inspection.' },
       { step: '03', title: '1–2 Day Installation', desc: 'Local Chennai crew completes mounting, wiring, and earthing cleanly.' },
       { step: '04', title: 'Local Service & Warranty', desc: 'Ongoing support from our Gerugambakkam service desk.' },
     ],
@@ -917,7 +917,7 @@ export const LANDING_PAGES = {
       { q: 'Which areas in Chennai does IVR Energy cover for solar installation?', a: 'We cover all of Chennai and neighboring districts—including Anna Nagar, Velachery, OMR, ECR, Porur, Gerugambakkam, Tambaram, Chromepet, Adyar, T. Nagar, Ambattur, Avadi, Sriperumbudur, and Chengalpattu.' },
       { q: 'Where is IVR Energy’s Chennai office located?', a: 'Our head office is at 3rd Floor, Door No. 1, Plot A, Manasarovar Nagar, Gerugambakkam, Chennai, Tamil Nadu 600128. Call +91 90477 77936 to book a visit.' },
       { q: 'How quickly can an engineer visit my home in Chennai?', a: 'Our local engineering team typically conducts free site surveys within 24 to 48 hours of your request.' },
-      { q: 'Is the PM Surya Ghar ₹78,000 subsidy available across all Chennai areas?', a: 'Yes, all residential TANGEDCO domestic connections in Chennai and Tamil Nadu are eligible for up to ₹78,000 central subsidy under PM Surya Ghar.' },
+      { q: 'Is the PM Surya Ghar ₹78,000 subsidy available across all Chennai areas?', a: 'Yes, all residential TNPDCL domestic connections in Chennai and Tamil Nadu are eligible for up to ₹78,000 central subsidy under PM Surya Ghar.' },
     ],
     relatedLinks: [
       { label: 'Best Solar Company Chennai', href: '/best-solar-company-chennai' },

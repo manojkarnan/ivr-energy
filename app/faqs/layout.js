@@ -2,7 +2,7 @@ import { siteUrl } from '@/lib/site'
 
 export const metadata = {
   title: 'Solar FAQs & PM Surya Ghar Subsidy Questions | IVR Energy',
-  description: 'Frequently asked questions about rooftop solar installation, PM Surya Ghar subsidy rates (₹78,000 max), TANGEDCO net metering, payback timeline, and maintenance by IVR Energy.',
+  description: 'Frequently asked questions about rooftop solar installation, PM Surya Ghar subsidy rates (₹78,000 max), TNPDCL (formerly TNPDCL) net metering, payback timeline, and maintenance by IVR Energy.',
   keywords: [
     'Solar FAQs Tamil Nadu',
     'PM Surya Ghar Muft Bijli Yojana Questions',

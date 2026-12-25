@@ -339,7 +339,7 @@ export default function LandingPageTemplate({ page: initialPage }) {
               Technical Specifications & System Sizing
             </h2>
             <p className="mt-3 text-sm sm:text-base text-neutral-600">
-              Tier-1 engineering standards built to withstand Tamil Nadu weather conditions and TANGEDCO grid parameters.
+              Tier-1 engineering standards built to withstand Tamil Nadu weather conditions and TNPDCL (formerly TNPDCL) grid parameters.
             </p>
           </div>
 
@@ -438,7 +438,7 @@ export default function LandingPageTemplate({ page: initialPage }) {
               End-to-End Turnkey Execution Workflow
             </h2>
             <p className="mt-3 text-sm sm:text-base text-neutral-400">
-              From site survey to TANGEDCO net meter synchronization, IVR Energy manages every milestone.
+              From site survey to TNPDCL net meter synchronization, IVR Energy manages every milestone.
             </p>
           </div>
 
@@ -491,7 +491,7 @@ export default function LandingPageTemplate({ page: initialPage }) {
               Frequently Asked Questions
             </h2>
             <p className="mt-3 text-sm sm:text-base text-neutral-600">
-              Clear answers on pricing, subsidies, roof sizing, and TANGEDCO net metering.
+              Clear answers on pricing, subsidies, roof sizing, and TNPDCL net metering.
             </p>
           </div>
 
