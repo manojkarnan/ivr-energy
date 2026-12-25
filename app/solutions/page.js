@@ -50,7 +50,7 @@ const SOLUTIONS = [
     title: 'Residential Rooftop Solar',
     subtitle: 'Villas, Gated Communities & Independent Homes',
     badge: 'PM Surya Ghar Subsidy Eligible',
-    desc: 'Turnkey on-grid rooftop solar systems engineered to eliminate bi-monthly power bills. Fast-tracked with TANGEDCO bi-directional net-metering and direct central government DBT subsidy assistance.',
+    desc: 'Turnkey on-grid rooftop solar systems engineered to eliminate bi-monthly power bills. Fast-tracked with TNPDCL (formerly TNPDCL) bi-directional net-metering and direct central government DBT subsidy assistance.',
     specs: [
       { label: 'System Range', val: '3 kW – 10 kW' },
       { label: 'Monthly Generation', val: '360 – 1,200 Units' },
@@ -527,7 +527,7 @@ export default function SolutionsPage() {
               Specialized <span className="font-normal bg-gradient-to-r from-[#ff4b55] via-[#D71920] to-orange-500 bg-clip-text text-transparent">Solar Solutions</span> for Chennai &amp; Tamil Nadu
             </h2>
             <p className="text-neutral-500 text-xs sm:text-sm mt-2 font-light max-w-2xl mx-auto">
-              Direct technical guides, PM Surya Ghar subsidy details, pricing breakdowns, and TANGEDCO net metering procedures.
+              Direct technical guides, PM Surya Ghar subsidy details, pricing breakdowns, and TNPDCL net metering procedures.
             </p>
           </div>
 
@@ -618,7 +618,7 @@ export default function SolutionsPage() {
               },
               {
                 q: 'What is the difference between On-Grid, Hybrid (BESS), and Off-Grid systems?',
-                a: 'On-Grid solar connects directly with TANGEDCO to export daytime surplus power via a bi-directional net meter, delivering the fastest 2.5–3 year ROI. Hybrid systems incorporate lithium battery storage (BESS) for seamless instant power during grid cuts. Off-Grid systems operate 100% autonomously in remote farms or agricultural facilities without grid connectivity.'
+                a: 'On-Grid solar connects directly with TNPDCL to export daytime surplus power via a bi-directional net meter, delivering the fastest 2.5–3 year ROI. Hybrid systems incorporate lithium battery storage (BESS) for seamless instant power during grid cuts. Off-Grid systems operate 100% autonomously in remote farms or agricultural facilities without grid connectivity.'
               },
               {
                 q: 'What corporate tax benefits apply to Commercial & Industrial solar in India?',
@@ -629,7 +629,7 @@ export default function SolutionsPage() {
                 a: 'We deploy Tier-1 TOPCon and Mono-PERC bi-facial modules backed by a 25 to 30-year linear performance warranty (>85% output guaranteed at Year 25), paired with IP65 smart grid-tied string inverters with 5 to 10-year standard manufacturer replacement warranties and hot-dip galvanized mounting structures tested for 160 km/h wind gusts.'
               },
               {
-                q: 'How does TANGEDCO Bi-Directional Net Metering work in Tamil Nadu?',
+                q: 'How does TNPDCL Bi-Directional Net Metering work in Tamil Nadu?',
                 a: 'Your existing electricity meter is replaced with a bi-directional digital net meter. Solar power generated during peak daylight powers your active premises first. Any surplus electricity is exported to the grid and credited against your nighttime units, reducing your bi-monthly bill to the minimum fixed charge.'
               }
             ].map((faq, idx) => {

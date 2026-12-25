@@ -261,7 +261,7 @@ export default function CapacityDetailPage({ params }) {
                 <div className="w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center mb-4">
                   <FileCheck className="h-6 w-6" />
                 </div>
-                <h3 className="font-extrabold text-base text-neutral-900">TANGEDCO Net Metering</h3>
+                <h3 className="font-extrabold text-base text-neutral-900">TNPDCL (formerly TNPDCL) Net Metering</h3>
                 <p className="text-xs text-neutral-500 mt-1">100% Turnkey Government Liaison</p>
                 <div className="mt-3 font-semibold text-sm text-neutral-800">Bi-Directional Meter & CEIG</div>
                 <div className="text-xs text-neutral-500 mt-0.5">End-to-End Paperwork Handled by IVR</div>

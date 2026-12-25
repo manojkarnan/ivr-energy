@@ -42,7 +42,7 @@ export const SOLAR_CAPACITIES_DATA = [
       'Hot-Dip Galvanized (HDG) GI Rooftop Mounting Structure (150 km/h wind tested)',
       'Dual Copper Bonded Chemical Earthing Pits + Class-1 Lightning Arrestor Kit',
       'ACDB & DCDB Distribution Boxes with Type-2 Surge Protection Devices (SPD)',
-      'End-to-End TANGEDCO Net Metering Liaison & CEIG Safety Approval Processing',
+      'End-to-End TNPDCL (formerly TNPDCL) Net Metering Liaison & CEIG Safety Approval Processing',
       'PM Surya Ghar National Portal Registration & Direct Subsidy Disbursal Support',
       '5 Years Comprehensive Maintenance & Free Performance Checkups'
     ],
@@ -232,7 +232,7 @@ export const SOLAR_CAPACITIES_DATA = [
       'Industrial Custom Structural Steel Framing (160 km/h wind load tested)',
       'Heavy-Duty AC & DC Combiner Boxes with Class-1 Surge Arrestors',
       'Dedicated Quad Chemical Earthing Grid with Low Earth Resistance Certificate',
-      'Full CEIG Electrical Safety Inspection & TANGEDCO HT/LT Net Metering',
+      'Full CEIG Electrical Safety Inspection & TNPDCL HT/LT Net Metering',
       'Accelerated Depreciation Documentation for Income Tax Filing Support',
       'Annual Maintenance Contract (AMC) & Remote Generation Analytics'
     ],

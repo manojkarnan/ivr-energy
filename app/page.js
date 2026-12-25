@@ -86,7 +86,7 @@ const SERVICES = [
 
   { icon: PanelsTopLeft, title: 'Ground Mounted Solar', desc: 'Utility-scale solar farms with grid tie-in and net metering.' },
 
-  { icon: Handshake, title: 'Government Approvals', desc: 'Subsidy applications, TANGEDCO net-metering & policy compliance.' },
+  { icon: Handshake, title: 'Government Approvals', desc: 'Subsidy applications, TNPDCL (formerly TNPDCL) net-metering & policy compliance.' },
 
   { icon: Wrench, title: 'O&M Services', desc: 'Inverter, transformer & MV switchgear preventive maintenance.' },
 
@@ -100,7 +100,7 @@ const INDUSTRIES = {
 
     icon: Home,
 
-    image: 'https://images.unsplash.com/flagged/photo-1566838616631-f2618f74a6a2?w=900&q=80',
+    image: '/projects/naganallur-8kw/1.jpeg',
 
     items: ['Homes', 'Villas', 'Apartments', 'Farm Houses', 'Duplex Houses', 'Bungalows'],
 
@@ -112,7 +112,7 @@ const INDUSTRIES = {
 
     icon: Building2,
 
-    image: 'https://images.unsplash.com/photo-1726776230760-ae81dc9d4e55?w=900&q=80',
+    image: '/projects/bm-hospital-30kw/1.jpeg',
 
     items: ['Offices', 'Hospitals', 'Schools', 'Colleges', 'Hotels', 'Shopping Complexes', 'IT Parks', 'Showrooms'],
 
@@ -124,7 +124,7 @@ const INDUSTRIES = {
 
     icon: Factory,
 
-    image: 'https://images.unsplash.com/photo-1642950863398-1fc3600a5313?w=900&q=80',
+    image: '/projects/svs-1mw/1.jpg',
 
     items: ['Textile', 'Steel', 'Cement', 'Chemical', 'Dairy', 'Sugar', 'Pharmaceutical', 'Manufacturing', 'Refineries'],
 
@@ -136,13 +136,13 @@ const INDUSTRIES = {
 
 const WHY_US = [
 
-  { icon: ShieldCheck, title: 'Government Approved', desc: 'Empanelled with nodal agencies & TANGEDCO for subsidy.' },
+  { icon: ShieldCheck, title: 'Government Approved', desc: 'Empanelled with nodal agencies & TNPDCL for subsidy.' },
 
   { icon: Award, title: 'Tier-1 Panels Only', desc: 'Premium modules with 25-year performance warranty.' },
 
   { icon: Users, title: 'Experienced EPC Team', desc: 'Solar-only specialists with 14+ years of field expertise.' },
 
-  { icon: TrendingUp, title: 'High ROI', desc: '3 - 4 year payback and 25+ years of free electricity.' },
+  { icon: TrendingUp, title: 'High ROI', desc: 'Payback depends on tariff, subsidy and usage — see calculator assumptions.' },
 
   { icon: Handshake, title: 'End-to-End Execution', desc: 'From feasibility to O&M  — one accountable partner.' },
 
@@ -176,31 +176,31 @@ const PROCESS = [
 
 const SEED_PROJECTS = [
 
-  { title: '1 MW Industrial Solar Plant', client: 'SVS', location: 'Vandavasi, Tamilnadu', capacity: '', year: 2024, type: 'Industrial', img: '/projects/svs-1mw/1.jpg', gallery: ['/projects/svs-1mw/1.jpg', '/projects/svs-1mw/2.jpg', '/projects/svs-1mw/3.jpg'] },
+  { id: 'svs-1mw-industrial-solar', title: '1 MW Industrial Solar Plant', client: 'SVS', location: 'Vandavasi, Tamilnadu', capacity: '1 MW', year: 2024, type: 'Industrial', img: '/projects/svs-1mw/1.jpg', gallery: ['/projects/svs-1mw/1.jpg', '/projects/svs-1mw/2.jpg', '/projects/svs-1mw/3.jpg'] },
 
-  { title: '1 MW Solar Rooftop', client: 'TPI', location: 'Avadi, Chennai', capacity: 1000, year: 2021, type: 'Industrial', img: '/projects/tpi-1mw/1.jpeg', gallery: ['/projects/tpi-1mw/1.jpeg', '/projects/tpi-1mw/2.jpeg', '/projects/tpi-1mw/3.jpeg', '/projects/tpi-1mw/4.jpg', '/projects/tpi-1mw/5.jpg'] },
+  { id: 'eba20a19-609a-45f7-964b-ef1789c792a8', title: '1 MW Solar Rooftop', client: 'TPI', location: 'Avadi, Chennai', capacity: 1000, year: 2021, type: 'Industrial', img: '/projects/tpi-1mw/1.jpeg', gallery: ['/projects/tpi-1mw/1.jpeg', '/projects/tpi-1mw/2.jpeg', '/projects/tpi-1mw/3.jpeg', '/projects/tpi-1mw/4.jpg', '/projects/tpi-1mw/5.jpg'] },
 
-  { title: '500 KW Solar Rooftop', client: 'TPI', location: 'Thiruthani', capacity: 500, year: 2021, type: 'Industrial', img: '/projects/tpi-500kw/1.jpg', gallery: ['/projects/tpi-500kw/1.jpg', '/projects/tpi-500kw/2.jpg', '/projects/tpi-500kw/3.jpg', '/projects/tpi-500kw/4.jpg', '/projects/tpi-500kw/5.jpg'] },
+  { id: '6a9a4e69-a28d-4292-b87e-183a657c93fc', title: '500 KW Solar Rooftop', client: 'TPI', location: 'Thiruthani', capacity: 500, year: 2021, type: 'Industrial', img: '/projects/tpi-500kw/1.jpg', gallery: ['/projects/tpi-500kw/1.jpg', '/projects/tpi-500kw/2.jpg', '/projects/tpi-500kw/3.jpg', '/projects/tpi-500kw/4.jpg', '/projects/tpi-500kw/5.jpg'] },
 
-  { title: '330 KW Solar Rooftop', client: 'Muthukumaran Medical College', location: 'Chennai', capacity: 330, year: 2019, type: 'Commercial', img: '/projects/muthukumaran-330kw/1.jpg', gallery: ['/projects/muthukumaran-330kw/1.jpg', '/projects/muthukumaran-330kw/2.png', '/projects/muthukumaran-330kw/3.png', '/projects/muthukumaran-330kw/4.png'] },
+  { id: '112f26e8-25b3-4a3a-b0e8-83f4d99fb0dd', title: '330 KW Solar Rooftop', client: 'Muthukumaran Medical College', location: 'Chennai', capacity: 330, year: 2019, type: 'Commercial', img: '/projects/muthukumaran-330kw/1.jpg', gallery: ['/projects/muthukumaran-330kw/1.jpg', '/projects/muthukumaran-330kw/2.png', '/projects/muthukumaran-330kw/3.png', '/projects/muthukumaran-330kw/4.png'] },
 
-  { title: '170 KW Solar Rooftop', client: 'Muthukumaran College', location: 'Mangadu, Chennai', capacity: 170, year: 2019, type: 'Commercial', img: '/projects/muthukumaran-170kw/1.png', gallery: ['/projects/muthukumaran-170kw/1.png', '/projects/muthukumaran-170kw/2.png', '/projects/muthukumaran-170kw/3.png', '/projects/muthukumaran-170kw/4.png'] },
+  { id: '523029e6-606f-4dbc-b337-eeb719a1c777', title: '170 KW Solar Rooftop', client: 'Muthukumaran College', location: 'Mangadu, Chennai', capacity: 170, year: 2019, type: 'Commercial', img: '/projects/muthukumaran-170kw/1.png', gallery: ['/projects/muthukumaran-170kw/1.png', '/projects/muthukumaran-170kw/2.png', '/projects/muthukumaran-170kw/3.png', '/projects/muthukumaran-170kw/4.png'] },
 
-  { title: '100 KW Solar Rooftop', client: 'T&I Projects', location: 'Coimbatore', capacity: 100, year: 2021, type: 'Industrial', img: '/projects/ti-100kw/1.jpg', gallery: ['/projects/ti-100kw/1.jpg', '/projects/ti-100kw/2.jpg', '/projects/ti-100kw/3.jpg', '/projects/ti-100kw/4.jpg', '/projects/ti-100kw/5.jpg'] },
+  { id: '4e79c6fb-e2f4-4e47-8949-8d9e30758716', title: '100 KW Solar Rooftop', client: 'T&I Projects', location: 'Coimbatore', capacity: 100, year: 2021, type: 'Industrial', img: '/projects/ti-100kw/1.jpg', gallery: ['/projects/ti-100kw/1.jpg', '/projects/ti-100kw/2.jpg', '/projects/ti-100kw/3.jpg', '/projects/ti-100kw/4.jpg', '/projects/ti-100kw/5.jpg'] },
 
-  { title: '82 KW Solar Rooftop', client: 'Thyrocare', location: 'Delhi', capacity: 82, year: 2021, type: 'Commercial', img: '/projects/thyrocare-82kw/1.jpeg', gallery: ['/projects/thyrocare-82kw/1.jpeg', '/projects/thyrocare-82kw/2.jpg', '/projects/thyrocare-82kw/3.jpeg', '/projects/thyrocare-82kw/4.jpeg'] },
+  { id: '64cb6bfe-6713-4175-a0d1-075603c8b666', title: '82 KW Solar Rooftop', client: 'Thyrocare', location: 'Delhi', capacity: 82, year: 2021, type: 'Commercial', img: '/projects/thyrocare-82kw/1.jpeg', gallery: ['/projects/thyrocare-82kw/1.jpeg', '/projects/thyrocare-82kw/2.jpg', '/projects/thyrocare-82kw/3.jpeg', '/projects/thyrocare-82kw/4.jpeg'] },
 
-  { title: '50 KW Solar Rooftop', client: 'NU-TECH Industrial Parts', location: 'Sriperumbathur', capacity: 50, year: 2021, type: 'Industrial', img: '/projects/nutech-50kw/1.jpeg', gallery: ['/projects/nutech-50kw/1.jpeg', '/projects/nutech-50kw/2.jpeg', '/projects/nutech-50kw/3.jpeg'] },
+  { id: '0f9b20bf-4744-401d-bff7-7530c51215b8', title: '50 KW Solar Rooftop', client: 'NU-TECH Industrial Parts', location: 'Sriperumbathur', capacity: 50, year: 2021, type: 'Industrial', img: '/projects/nutech-50kw/1.jpeg', gallery: ['/projects/nutech-50kw/1.jpeg', '/projects/nutech-50kw/2.jpeg', '/projects/nutech-50kw/3.jpeg'] },
 
-  { title: '40 KW Solar Rooftop', client: 'NU-TECH Industrial Parts', location: 'Gerugambakkam, Chennai', capacity: 40, year: 2021, type: 'Industrial', img: '/projects/nutech-40kw/1.jpeg', gallery: ['/projects/nutech-40kw/1.jpeg', '/projects/nutech-40kw/2.jpeg', '/projects/nutech-40kw/3.jpeg', '/projects/nutech-40kw/4.jpeg'] },
+  { id: '54d0a323-39c6-4aec-a56e-fe3b0f788ab3', title: '40 KW Solar Rooftop', client: 'NU-TECH Industrial Parts', location: 'Gerugambakkam, Chennai', capacity: 40, year: 2021, type: 'Industrial', img: '/projects/nutech-40kw/1.jpeg', gallery: ['/projects/nutech-40kw/1.jpeg', '/projects/nutech-40kw/2.jpeg', '/projects/nutech-40kw/3.jpeg', '/projects/nutech-40kw/4.jpeg'] },
 
-  { title: '30 KW Bi-Facial Rooftop', client: 'B.M Hospital', location: 'Ambathur', capacity: 30, year: 2021, type: 'Commercial', img: '/projects/bm-hospital-30kw/1.jpeg', gallery: ['/projects/bm-hospital-30kw/1.jpeg', '/projects/bm-hospital-30kw/2.jpeg', '/projects/bm-hospital-30kw/3.jpeg'] },
+  { id: '8b337c32-4008-42d1-b643-5a8d9cd3a80f', title: '30 KW Bi-Facial Rooftop', client: 'B.M Hospital', location: 'Ambathur', capacity: 30, year: 2021, type: 'Commercial', img: '/projects/bm-hospital-30kw/1.jpeg', gallery: ['/projects/bm-hospital-30kw/1.jpeg', '/projects/bm-hospital-30kw/2.jpeg', '/projects/bm-hospital-30kw/3.jpeg'] },
 
-  { title: '25 KW Solar Rooftop', client: 'Akshaya Builders', location: 'Kovur, Chennai', capacity: 25, year: 2021, type: 'Commercial', img: '/projects/akshaya-25kw/1.jpg', gallery: ['/projects/akshaya-25kw/1.jpg', '/projects/akshaya-25kw/2.jpg', '/projects/akshaya-25kw/3.jpeg', '/projects/akshaya-25kw/4.jpg', '/projects/akshaya-25kw/5.jpg'] },
+  { id: '836a864f-d6ed-4644-86e2-e9afd1152f18', title: '25 KW Solar Rooftop', client: 'Akshaya Builders', location: 'Kovur, Chennai', capacity: 25, year: 2021, type: 'Commercial', img: '/projects/akshaya-25kw/1.jpg', gallery: ['/projects/akshaya-25kw/1.jpg', '/projects/akshaya-25kw/2.jpg', '/projects/akshaya-25kw/3.jpeg', '/projects/akshaya-25kw/4.jpg', '/projects/akshaya-25kw/5.jpg'] },
 
-  { title: '20 KW Solar Rooftop', client: 'Tennis Academy', location: 'Pallavaram', capacity: 20, year: 2021, type: 'Commercial', img: '/projects/tennis-20kw/1.jpeg', gallery: ['/projects/tennis-20kw/1.jpeg', '/projects/tennis-20kw/2.jpeg', '/projects/tennis-20kw/3.jpeg', '/projects/tennis-20kw/4.jpeg'] },
+  { id: '9e513442-16a3-48e6-aaf2-15d2c2e0cbc8', title: '20 KW Solar Rooftop', client: 'Tennis Academy', location: 'Pallavaram', capacity: 20, year: 2021, type: 'Commercial', img: '/projects/tennis-20kw/1.jpeg', gallery: ['/projects/tennis-20kw/1.jpeg', '/projects/tennis-20kw/2.jpeg', '/projects/tennis-20kw/3.jpeg', '/projects/tennis-20kw/4.jpeg'] },
 
-  { title: '10 KW Solar Rooftop', client: 'Jilaba Software', location: 'Chennai', capacity: 10, year: 2021, type: 'Commercial', img: '/projects/jilaba-10kw/1.jpg', gallery: ['/projects/jilaba-10kw/1.jpg', '/projects/jilaba-10kw/2.jpg', '/projects/jilaba-10kw/3.jpg'] },
+  { id: '970af242-3749-4861-8176-3ae7cd7b242a', title: '10 KW Solar Rooftop', client: 'Jilaba Software', location: 'Chennai', capacity: 10, year: 2021, type: 'Commercial', img: '/projects/jilaba-10kw/1.jpg', gallery: ['/projects/jilaba-10kw/1.jpg', '/projects/jilaba-10kw/2.jpg', '/projects/jilaba-10kw/3.jpg'] },
 
 ]
 
@@ -781,7 +781,7 @@ function Hero({ onQuote, content }) {
 
     { icon: 'rupee', text: 'PM Surya Ghar Subsidy' },
 
-    { icon: 'star', text: '4.9/5 Google Rating' },
+    { icon: 'star', text: '4.9/5 Google Rating (20 reviews)' },
 
   ]
 
@@ -822,10 +822,10 @@ function Hero({ onQuote, content }) {
       <motion.div style={{ y: isMobile ? 0 : y }} className="absolute inset-0 z-0">
 
         <img
-          src={content?.heroImage || "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=1600&q=80"}
-          srcSet={content?.heroImage ? undefined : "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=768&q=75 768w, https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=1200&q=80 1200w, https://images.unsplash.com/photo-1613665813446-82a78c468a1d?w=1600&q=80 1600w"}
+          src={content?.heroImage && !content.heroImage.includes("unsplash.com") ? content.heroImage : "/projects/akshaya-25kw/1.jpg"}
+          srcSet={undefined}
           sizes="100vw"
-          alt="Rooftop solar panels installed by IVR Energy in Chennai"
+          alt="IVR Energy rooftop solar installation at Akshaya Builders, Kovur, Chennai"
           className="w-full h-full object-cover"
           fetchPriority="high"
           loading="eager"
@@ -880,7 +880,8 @@ function Hero({ onQuote, content }) {
 
               const I = iconMap[b.icon] || CheckCircle2
 
-              return <div key={i} className="flex items-center gap-2" ><I className={`h-4.5 w-4.5 sm:h-5 sm:w-5 text-[#D71920] ${b.icon === 'star' ? 'fill-[#D71920]' : ''}`} /> {b.text}</div>
+              const badge = <><I className={`h-4.5 w-4.5 sm:h-5 sm:w-5 text-[#D71920] ${b.icon === 'star' ? 'fill-[#D71920]' : ''}`} /> {b.text}</>
+              return b.icon === 'star' ? <a key={i} href="https://www.google.com/maps/place/IVR+energy+-+Solar+Partner,+Plot+No+A,+Manasraovar+Nagar,+Gerugambakkam,+Tamil+Nadu+600128/@13.0139766,80.1366699,15z/data=!4m6!3m5!1s0x3a5260eed87e0d2d:0xb3711f91a403431c!8m2!3d13.0139766!4d80.1366699!16s%2Fg%2F11tdqwjxmc" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 underline decoration-red-300 underline-offset-4" >{badge}</a> : <div key={i} className="flex items-center gap-2" >{badge}</div>
 
             })}
 
@@ -1038,7 +1039,7 @@ function AboutMobileStackedCards() {
 
 function About({ content }) {
 
-  const aboutImage = content?.aboutImage || 'https://images.unsplash.com/photo-1668097613572-40b7c11c8727?w=1200&q=80'
+  const aboutImage = content?.aboutImage && !content.aboutImage.includes('unsplash.com') ? content.aboutImage : '/projects/muthukumaran-330kw/1.jpg'
 
   const [isMobile, setIsMobile] = useState(false)
 
@@ -1617,7 +1618,7 @@ function Projects({ content }) {
 
           {list.map((p, i) => (
 
-            <Link key={p.title + p.location} href={`/projects/${p.id}`} className="block group" >
+            <Link key={p.title + p.location} href={p.id ? `/projects/${p.id}` : '/projects'} className="block group" >
 
               <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-50px' }} transition={{ duration: 0.5, delay: (i % 3) * 0.08 }} className="relative overflow-hidden rounded-3xl bg-white shadow-soft border border-neutral-100 cursor-pointer gpu-accelerate" >
 
@@ -1645,7 +1646,7 @@ function Projects({ content }) {
 
                   <div className="absolute bottom-4 left-4 right-4 text-white" >
 
-                    <div className="text-2xl font-bold" >{p.capacity}</div>
+                    <div className="text-2xl font-bold" >{typeof p.capacity === 'number' ? `${p.capacity} kW` : p.capacity}</div>
 
                   </div>
 
@@ -1657,7 +1658,7 @@ function Projects({ content }) {
 
                   <div className="mt-2 flex items-center gap-1.5 text-sm text-neutral-500" ><Users className="h-4 w-4" /> {p.client}</div>
 
-                  <div className="mt-1 flex items-center gap-1.5 text-sm text-neutral-500" ><MapPin className="h-4 w-4" /> {p.location}</div>
+                  <div className="mt-1 flex items-center gap-1.5 text-sm text-neutral-500" ><MapPin className="h-4 w-4" /> {p.location}{p.year ? ` · ${p.year}` : ''}</div>
 
                   {p.gallery && (
 
@@ -1867,8 +1868,10 @@ function Calc({ content }) {
 
   const recommendedKW = Math.max(1, Math.round((bill / billPerKw) * 10) / 10)
   const annualGeneration = recommendedKW * unitsPerKwYear
-  const annualSavings = Math.round(annualGeneration * tariff)
-  const systemCost = Math.round(recommendedKW * costPerKw)
+  const annualSavings = Math.round(Math.min(annualGeneration * tariff, bill * 12 * 0.92))
+  const grossSystemCost = Math.round(recommendedKW * costPerKw)
+  const subsidy = recommendedKW >= 3 ? 78000 : recommendedKW >= 2 ? 60000 : recommendedKW >= 1 ? 30000 : 0
+  const systemCost = Math.max(grossSystemCost - subsidy, 0)
   const paybackYears = Math.round((systemCost / Math.max(annualSavings, 1)) * 10) / 10
   const lifetimeSavings = Math.round(annualSavings * lifespan - systemCost)
   const co2Reduction = Math.round(annualGeneration * co2PerKwh)
@@ -2038,7 +2041,7 @@ function Calc({ content }) {
 
             {/* Bottom Tip Badge */}
             <div className="mt-6 pt-4 border-t border-neutral-100 flex items-center justify-between text-[11px] text-neutral-400">
-              <span>Based on TANGEDCO / TNEB rates</span>
+              <span>Estimate: ₹{tariff}/unit, {unitsPerKwYear} units/kW/year, after eligible PM Surya Ghar subsidy. Actual payback varies.</span>
               <span className="text-[#D71920] font-semibold">Instant Quote</span>
             </div>
           </motion.div>
@@ -2075,7 +2078,7 @@ function Calc({ content }) {
                 <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-blue-50 shrink-0 flex items-center justify-center">
                   <IndianRupee className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-blue-600" />
                 </div>
-                <span className="text-[10px] sm:text-xs uppercase tracking-wider text-neutral-400 font-semibold truncate">System Cost</span>
+                <span className="text-[10px] sm:text-xs uppercase tracking-wider text-neutral-400 font-semibold truncate">Net Cost After Subsidy</span>
               </div>
               <div className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold text-neutral-900 tabular-nums flex items-baseline gap-0.5">
                 ₹{(systemCost / 100000).toFixed(2)}

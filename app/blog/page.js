@@ -179,7 +179,7 @@ export default function BlogIndexPage() {
 
           {/* Subtitle */}
           <p className="mt-5 text-base sm:text-lg text-neutral-400 leading-relaxed max-w-2xl mx-auto font-normal">
-            {content?.blogPageSubtitle || 'Actionable technical breakdowns, TANGEDCO policy updates, commercial ROI modeling, and PM Surya Ghar step-by-step guides authored by IVR Energy engineers.'}
+            {content?.blogPageSubtitle || 'Actionable technical breakdowns, TNPDCL (formerly TNPDCL) policy updates, commercial ROI modeling, and PM Surya Ghar step-by-step guides authored by IVR Energy engineers.'}
           </p>
 
           {/* Live Search Bar */}

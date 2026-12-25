@@ -12,7 +12,7 @@ export const BLOG_POSTS = [
     id: 'pm-surya-ghar-subsidy-guide-tamilnadu-2025',
     slug: 'pm-surya-ghar-subsidy-guide-tamilnadu-2025',
     title: 'PM Surya Ghar Muft Bijli Yojana: Complete Subsidy & Application Guide (2025–2026)',
-    excerpt: 'Detailed step-by-step roadmap to claim up to ₹78,000 government subsidy under PM Surya Ghar Yojana in Tamil Nadu with TANGEDCO net-metering.',
+    excerpt: 'Detailed step-by-step roadmap to claim up to ₹78,000 government subsidy under PM Surya Ghar Yojana in Tamil Nadu with TNPDCL (formerly TNPDCL) net-metering.',
     category: 'Subsidy & Policy',
     readTime: '6 min read',
     publishedAt: '2026-02-18',
@@ -28,7 +28,7 @@ export const BLOG_POSTS = [
     keyTakeaways: [
       'Central government subsidy covers up to ₹78,000 for residential rooftop solar systems up to 3 kW.',
       'Applications must be processed through the official National Portal for Rooftop Solar (pmsuryaghar.gov.in).',
-      'Net-metering integration with TANGEDCO is required for zero-bill credit adjustments.',
+      'Net-metering integration with TNPDCL is required for zero-bill credit adjustments.',
       'IVR Energy provides complete end-to-end documentation, vendor coordination, and CEIG/TNEB commissioning support.'
     ],
     sections: [
@@ -53,10 +53,10 @@ Under this scheme, residential homeowners, housing societies, and residential we
       },
       {
         heading: 'Step-by-Step Application Process for Tamil Nadu Residents',
-        content: `1. **Registration on National Portal:** Visit [pmsuryaghar.gov.in](https://pmsuryaghar.gov.in), select Tamil Nadu, choose **TANGEDCO** as your DISCOM, and enter your Consumer Service Number (as printed on your EB bill).
-2. **Feasibility Approval & Vendor Selection:** Once TANGEDCO verifies transformer capacity, select **IVR Energy** as your certified EPC partner.
+        content: `1. **Registration on National Portal:** Visit [pmsuryaghar.gov.in](https://pmsuryaghar.gov.in), select Tamil Nadu, choose **TNPDCL** as your DISCOM, and enter your Consumer Service Number (as printed on your EB bill).
+2. **Feasibility Approval & Vendor Selection:** Once TNPDCL verifies transformer capacity, select **IVR Energy** as your certified EPC partner.
 3. **Site Engineering & Installation:** Our engineering team conducts shadow analysis, installs Tier-1 Mono PERC/TOPCon modules, inverters, and lightning arrestors conforming to MNRE specifications.
-4. **Net Meter Commissioning & Inspection:** TANGEDCO officials inspect the setup and replace the existing single/three-phase meter with a bi-directional net-meter.
+4. **Net Meter Commissioning & Inspection:** TNPDCL officials inspect the setup and replace the existing single/three-phase meter with a bi-directional net-meter.
 5. **Subsidy Disbursal:** Upon uploading the commissioning report and cancelled cheque on the portal, the central subsidy is directly transferred to your bank account within 30 working days.`
       },
       {
@@ -107,7 +107,7 @@ IVR Energy manages the entire liaison process with local TNEB section offices, e
     sections: [
       {
         heading: 'The Rising Cost of Industrial Power in Tamil Nadu',
-        content: `With TANGEDCO revising HT (High Tension) and LT Commercial tariffs, businesses in Tamil Nadu are experiencing rising monthly operational expenditures. From textile mills in Tirupur and Coimbatore to automotive component factories in Sriperumbudur and Avadi, electricity represents **25% to 40% of total operating expenses**.
+        content: `With TNPDCL revising HT (High Tension) and LT Commercial tariffs, businesses in Tamil Nadu are experiencing rising monthly operational expenditures. From textile mills in Tirupur and Coimbatore to automotive component factories in Sriperumbudur and Avadi, electricity represents **25% to 40% of total operating expenses**.
 
 Installing an on-site captive rooftop or ground-mounted solar plant allows business owners to hedge against future tariff hikes for the next 25 years.`
       },
@@ -209,8 +209,8 @@ Because TOPCon has a lower temperature power loss coefficient (-0.30%/°C vs -0.
   {
     id: 'tangedco-solar-net-metering-approval-process',
     slug: 'tangedco-solar-net-metering-approval-process',
-    title: 'TANGEDCO Solar Net Metering: Step-by-Step Approval & Bi-Directional Meter Setup',
-    excerpt: 'Everything you need to know about TANGEDCO HT/LT solar connectivity, safety inspections (CEIG/TNEB), online registration portal, and bi-directional meter commissioning.',
+    title: 'TNPDCL Solar Net Metering: Step-by-Step Approval & Bi-Directional Meter Setup',
+    excerpt: 'Everything you need to know about TNPDCL HT/LT solar connectivity, safety inspections (CEIG/TNEB), online registration portal, and bi-directional meter commissioning.',
     category: 'Subsidy & Policy',
     readTime: '7 min read',
     publishedAt: '2026-01-15',
@@ -224,7 +224,7 @@ Because TOPCon has a lower temperature power loss coefficient (-0.30%/°C vs -0.
     featured: false,
     tags: ['TANGEDCO', 'Net Metering', 'Bi-directional Meter', 'TNEB', 'Solar Grid Interconnection'],
     keyTakeaways: [
-      'Net metering allows solar owners to export surplus daytime power to the TANGEDCO grid and consume it at night.',
+      'Net metering allows solar owners to export surplus daytime power to the TNPDCL grid and consume it at night.',
       'The approved solar capacity cannot exceed 100% of the customer sanctioned demand/load.',
       'Bi-directional smart meters record both Import (units taken from grid) and Export (units pushed to grid).',
       'IVR Energy prepares single-line diagrams (SLD), earthing certification, and manages CEIG/TNEB submissions.'
@@ -232,20 +232,20 @@ Because TOPCon has a lower temperature power loss coefficient (-0.30%/°C vs -0.
     sections: [
       {
         heading: 'What is Net Metering and How Does It Work in Tamil Nadu?',
-        content: `Under TANGEDCO’s Solar Net Metering framework, your solar system is interconnected with the local electricity distribution grid. 
+        content: `Under TNPDCL’s Solar Net Metering framework, your solar system is interconnected with the local electricity distribution grid. 
 
 During the daytime, your rooftop solar plant powers your appliances first. Any excess energy is automatically pushed into the grid through a specialized **bi-directional meter (Net Meter)**. At night, you draw power from the grid as normal. Your bi-monthly electricity bill reflects only the **Net Units consumed** (Import minus Export).`
       },
       {
-        heading: 'Key Eligibility Criteria for TANGEDCO Net Metering',
+        heading: 'Key Eligibility Criteria for TNPDCL Net Metering',
         content: `1. **Sanctioned Load Match:** The proposed solar DC capacity must be within the sanctioned service connection load.
 2. **Distribution Transformer (DT) Capacity:** Total rooftop solar connected to a local distribution transformer should not exceed 75% to 80% of the transformer rating.
 3. **Approved Inverter Protection:** The grid-tie inverter must include automatic anti-islanding, over/under-voltage protection, and fault trip mechanisms conforming to CEA (Central Electricity Authority) Technical Standards.`
       },
       {
-        heading: 'Required Documents for TANGEDCO Solar Connection',
+        heading: 'Required Documents for TNPDCL Solar Connection',
         content: `To avoid delays, property owners should keep the following records ready:
-- Recent copy of TANGEDCO electricity bill (with paid receipt)
+- Recent copy of TNPDCL electricity bill (with paid receipt)
 - Property Tax receipt / Ownership deed
 - Applicant identity proof (Aadhaar / PAN card / GST certificate)
 - Single Line Diagram (SLD) and technical data sheets prepared by certified EPC contractor (IVR Energy)`

@@ -92,7 +92,7 @@ const solutionsJsonLd = {
           '@type': 'Service',
           name: 'Residential Rooftop Solar',
           serviceType: 'Solar Panel Installation',
-          description: 'On-grid rooftop solar systems (3kW–10kW) with PM Surya Ghar subsidy eligibility, TANGEDCO bi-directional net-metering, and Tier-1 TOPCon modules.',
+          description: 'On-grid rooftop solar systems (3kW–10kW) with PM Surya Ghar subsidy eligibility, TNPDCL (formerly TNPDCL) bi-directional net-metering, and Tier-1 TOPCon modules.',
           provider: { '@id': `${siteUrl}/#organization` },
           areaServed: { '@type': 'State', name: 'Tamil Nadu' },
         },
@@ -166,7 +166,7 @@ const solutionsJsonLd = {
           name: 'How long does a turnkey solar EPC installation take with IVR Energy?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Standard residential installations (3kW–10kW) are completed in 3 to 5 working days, followed by TANGEDCO meter installation in 2 to 3 weeks. Commercial and MW industrial installations range from 30 to 90 days including CEIG clearances.',
+            text: 'Standard residential installations (3kW–10kW) are completed in 3 to 5 working days, followed by TNPDCL meter installation in 2 to 3 weeks. Commercial and MW industrial installations range from 30 to 90 days including CEIG clearances.',
           },
         },
       ],

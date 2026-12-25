@@ -210,7 +210,7 @@ export default function ContactPage() {
           )}
 
           <p className="text-neutral-600 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl font-normal">
-            {content?.contactPageSubtitle || 'Have questions about rooftop feasibility, TANGEDCO net-metering, or PM Surya Ghar subsidies? Our engineering desk in Chennai is ready to assist with custom 3D layouts and zero-obligation site surveys.'}
+            {content?.contactPageSubtitle || 'Have questions about rooftop feasibility, TNPDCL (formerly TNPDCL) net-metering, or PM Surya Ghar subsidies? Our engineering desk in Chennai is ready to assist with custom 3D layouts and zero-obligation site surveys.'}
           </p>
         </div>
       </section>
