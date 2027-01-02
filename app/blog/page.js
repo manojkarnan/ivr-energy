@@ -26,7 +26,12 @@ export default function BlogIndexPage() {
       .then((r) => r.json())
       .then((data) => {
         if (data.blogs && Array.isArray(data.blogs) && data.blogs.length > 0) {
-          setPosts(data.blogs)
+          const merged = [...data.blogs]
+          for (const post of BLOG_POSTS) {
+            if (!merged.some((p) => (p.slug || p.id) === (post.slug || post.id))) merged.push(post)
+          }
+          merged.sort((a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0))
+          setPosts(merged)
         }
       })
       .catch(() => {})
