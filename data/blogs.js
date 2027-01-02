@@ -9,6 +9,81 @@ export const BLOG_CATEGORIES = [
 
 export const BLOG_POSTS = [
   {
+    id: 'pm-surya-ghar-registrations-reopen-january-2027',
+    slug: 'pm-surya-ghar-registrations-reopen-january-2027',
+    title: 'PM Surya Ghar Registrations Reopen Monday 4 January 2027 at 4 PM: What Chennai Homeowners Must Do',
+    excerpt: 'Fresh PM Surya Ghar registrations reopen on Monday 4 January 2027 at 4 PM for freed-up slots. Central subsidy up to ₹78,000 for eligible homes — here is how to be ready and select IVR Energy as your vendor.',
+    category: 'Subsidy & Policy',
+    readTime: '4 min read',
+    publishedAt: '2027-01-02',
+    formattedDate: 'Jan 2, 2027',
+    author: {
+      name: 'IVR Energy',
+      role: 'Rooftop Solar Team, Chennai',
+      avatar: '/projects/naganallur-8kw/1.jpeg'
+    },
+    coverImage: '/blog/pm-surya-ghar-registrations-reopen-jan-2027.jpg',
+    featured: true,
+    tags: ['PM Surya Ghar', 'Solar Subsidy', 'Rooftop Solar', 'Chennai', 'Tamil Nadu'],
+    keyTakeaways: [
+      'Fresh registrations reopen on Monday 4 January 2027 at 4 PM, for freed-up slots only.',
+      'Central subsidy is ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW and above, for eligible homes.',
+      'After registering, select your vendor within 7 days — IVR Energy is a registered PM Surya Ghar vendor.',
+      'Send IVR Energy your latest EB bill before Monday for a free rooftop solar estimate and correct system sizing.'
+    ],
+    sections: [
+      {
+        heading: 'What Is Happening on Monday 4 January?',
+        content: `Fresh registrations under the **PM Surya Ghar** scheme reopen on **Monday 4 January 2027 at 4 PM**. This window is for freed-up slots only, so eligible homeowners in Chennai and across Tamil Nadu should be ready before the portal opens rather than starting after it.
+
+If your two-month EB bill is regularly above 500 units, rooftop solar is worth sizing properly now — the right system capacity decides both your savings and the subsidy you can claim.`
+      },
+      {
+        heading: 'Central Subsidy for Eligible Homes',
+        content: `The central government subsidy under PM Surya Ghar depends on the rooftop solar capacity installed:`,
+        table: {
+          headers: ['System Capacity', 'Central Subsidy'],
+          rows: [
+            ['1 kW', '₹30,000'],
+            ['2 kW', '₹60,000'],
+            ['3 kW and above', '₹78,000']
+          ]
+        }
+      },
+      {
+        heading: 'How to Be Ready Before 4 PM on Monday',
+        content: `1. **Keep your latest EB bill ready** — your consumer service number and consumption decide your application and system size.
+2. **Register on the national portal** when registrations reopen on Monday 4 January at 4 PM.
+3. **Select your vendor within 7 days** of registering. IVR Energy is a registered PM Surya Ghar vendor, so you can select **IVR Energy** for design, installation, net-metering and paperwork support.
+4. **Book a free site survey** so roof space, shadow and sanctioned load are checked before installation.`
+      },
+      {
+        heading: 'Why Choose IVR Energy?',
+        content: `IVR Energy has completed **300+ projects** and **15+ MW** of installations across Chennai and Tamil Nadu, for homes, businesses and industry. Our team handles the complete process: free site survey, correct system sizing from your EB bill, subsidy and paperwork guidance, installation, and TNPDCL (formerly TANGEDCO) net-metering support.
+
+Send us your latest EB bill today on WhatsApp at **+91 90477 77936** and we will calculate the right rooftop solar size for your home — free — so you are ready the moment registrations reopen.`
+      }
+    ],
+    faqs: [
+      {
+        q: 'When do PM Surya Ghar registrations reopen?',
+        a: 'Fresh registrations reopen on Monday 4 January 2027 at 4 PM, for freed-up slots only. Be ready with your EB bill and consumer details before the portal opens.'
+      },
+      {
+        q: 'How much central subsidy can I get?',
+        a: 'For eligible homes, the central subsidy is ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW and above.'
+      },
+      {
+        q: 'Can I select IVR Energy as my vendor?',
+        a: 'Yes. IVR Energy is a registered PM Surya Ghar vendor. After registering, select IVR Energy within 7 days and our team will handle survey, installation, net-metering and paperwork.'
+      },
+      {
+        q: 'What should I send IVR Energy first?',
+        a: 'Send your latest EB bill and your area on WhatsApp to +91 90477 77936. We will calculate the right system size and give you a free estimate.'
+      }
+    ]
+  },
+  {
     id: 'pm-surya-ghar-subsidy-guide-tamilnadu-2025',
     slug: 'pm-surya-ghar-subsidy-guide-tamilnadu-2025',
     title: 'PM Surya Ghar Muft Bijli Yojana: Complete Subsidy & Application Guide (2025–2026)',
